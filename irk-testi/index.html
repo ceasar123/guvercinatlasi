@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangi güvercin ırkısın? | Güvercin Atlası</title>
+<meta name="description" content="Yedi kısa soruya cevap ver, Türkiye'nin yerli güvercin ırklarından hangisine benzediğini öğren. Veri toplanmaz, çerez yok.">
+<meta name="theme-color" content="#F4EBDC">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/jost-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.test{width:min(36.75rem,100% - 2*var(--pay,24px));margin:0 auto;padding:32px 0 72px}
+.test h1{color:var(--kemik);font-size:34px;line-height:38px;letter-spacing:.02em;text-align:center;margin:12px 0 0}
+.test .orta{text-align:center}
+.test .giris{max-width:var(--olcu);margin:20px auto 28px;text-align:center}
+.test .kucuk{font-style:italic;font-size:14px;line-height:20px;color:var(--gumus)}
+.ilerleme{display:flex;gap:6px;margin:8px 0 24px}
+.ilerleme i{flex:1;height:4px;background:var(--cizgi)}
+.ilerleme i.tam{background:var(--kemik)}
+.ilerleme i.su{background:var(--kirmizi)}
+.sayac{font:500 12px/16px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);margin:0}
+.soru{font:700 24px/30px var(--levha);letter-spacing:.02em;text-transform:none;color:var(--kemik);margin:10px 0 22px}
+.sik{display:block;width:100%;text-align:left;background:var(--gece-isik);color:var(--kemik-koyu);border:1px solid var(--kul);padding:16px 18px;margin:0 0 12px;font:400 18px/26px var(--metin);cursor:pointer;min-height:56px;transition:background .15s,border-color .15s}
+.sik:hover{border-color:var(--kemik)}
+.sik:active,.sik[aria-pressed=true]{background:var(--kemik);color:var(--kagit-acik);border-color:var(--kemik)}
+.geri{background:none;border:0;padding:12px 0;font:500 12px/16px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);cursor:pointer}
+.geri:hover{color:var(--kemik)}
+.geri[hidden]{display:none}
+.dugme{background:transparent;cursor:pointer;font-family:var(--levha)}
+.dugme.dolu{background:var(--kemik);color:var(--kagit-acik)}
+.dugme.dolu:hover{background:var(--kirmizi);border-color:var(--kirmizi)}
+.sonuc-kart{background:var(--gece-isik);border:2px solid var(--kemik);outline:1px solid var(--kemik);outline-offset:6px;margin:12px 6px 0;padding:0 0 24px;text-align:center}
+.sonuc-kart img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--gece);border-bottom:1px solid var(--kul)}
+.sonuc-kart .etiket{margin-top:22px}
+.sonuc-kart h2{font-size:32px;line-height:36px;letter-spacing:.03em;color:var(--kemik);margin:12px 18px 6px}
+.sonuc-kart .yer{font:500 12px/18px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);margin:0 18px 16px}
+.sonuc-kart p.ozet{margin:0 22px 12px;text-align:left}
+.sonuc-kart .kaynak{margin:0 22px;text-align:left}
+.eylem{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.eylem .dugme{flex:1 1 200px;text-align:center}
+.durum{min-height:24px;text-align:center;margin:16px 0 0;font-size:15px;color:var(--gumus)}
+.tekrar{text-align:center;margin:20px 0 0}
+.gizli{position:absolute;left:-9999px}
+.not{border-top:1px solid var(--cizgi);margin-top:40px;padding-top:16px}
+[tabindex="-1"]:focus,[tabindex="-1"]:focus-visible{outline:none}
+[hidden]{display:none!important}
+@media (min-width:768px){.test{padding-top:56px}.test h1{font-size:44px;line-height:48px}.soru{font-size:28px;line-height:34px}.sonuc-kart{margin-inline:0}}
+</style>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <nav class="menu" aria-label="Ana menü">
+    <ul class="sol"><li class="ev"><a href="/">Ana sayfa</a></li><li><a href="/irklar/">Irk Atlası</a></li><li><a href="/levhalar/">Levhalar</a></li></ul>
+    <a class="logo" href="/">Güvercin Atlası</a>
+    <ul class="sag"><li><a href="/rehber/">Rehber</a></li><li><a href="/hakkinda/">Hakkında</a></li></ul>
+  </nav>
+</header>
+<main id="icerik" class="test">
+  <section id="giris" aria-labelledby="bas">
+    <p class="orta"><span class="etiket">Irk Atlası testi</span></p>
+    <h1 id="bas">Hangi güvercin ırkısın?</h1>
+    <p class="giris">Yedi kısa soru, dört seçenek. Cevaplarına göre Atlas'taki on iki yerli ırktan hangisine benzediğini söyleriz. Eğlence amaçlı bir oyundur, bilimsel bir ölçüm değildir.</p>
+    <p class="orta"><button class="dugme dolu" id="basla" type="button">Teste başla</button></p>
+    <p class="kucuk orta">Cevapların bu sayfada kalır. Hiçbir veri toplanmaz, çerez kullanılmaz.</p>
+  </section>
+
+  <section id="soru-alani" hidden aria-live="polite">
+    <div class="ilerleme" id="ilerleme" aria-hidden="true"></div>
+    <p class="sayac" id="sayac"></p>
+    <h2 class="soru" id="soru-metni" tabindex="-1"></h2>
+    <div id="siklar"></div>
+    <button class="geri" id="geri" type="button">‹ Önceki soru</button>
+  </section>
+
+  <section id="sonuc" hidden aria-labelledby="sonuc-ad">
+    <p class="orta sayac">Senin ırkın</p>
+    <article class="sonuc-kart" id="kart">
+      <img id="s-img" alt="" width="1024" height="1024">
+      <p class="etiket">Sonuç</p>
+      <h2 id="sonuc-ad" tabindex="-1"></h2>
+      <p class="yer" id="s-yer"></p>
+      <p class="ozet" id="s-txt"></p>
+      <p class="kucuk kaynak">Irk sayfasındaki kaynaklı anlatımdan kısaltılmıştır. Ayrıntı ve kaynaklar ırk sayfasında.</p>
+    </article>
+    <div class="eylem">
+      <a class="dugme dolu" id="s-link" href="#">Irk sayfasına git</a>
+      <button class="dugme" id="indir" type="button">Kartı PNG indir</button>
+      <button class="dugme" id="paylas" type="button" hidden>Paylaş</button>
+      <button class="dugme" id="kopyala" type="button">Metni kopyala</button>
+    </div>
+    <p class="durum" id="durum" role="status" aria-live="polite"></p>
+    <p class="tekrar"><button class="geri" id="yeniden" type="button">Testi baştan çöz</button></p>
+    <p class="kucuk not">Bu test eğlence içindir. Irk bilgileri, kaynaklarıyla birlikte ırk sayfalarındadır. Çizimler yapay zekâ ile üretilmiş gravür tarzı resimlerdir; fotoğraf değildir.</p>
+  </section>
+</main>
+<footer class="alt">
+  <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Gizlilik</a> · <a href="/iletisim/">İletişim</a></span></p>
+</footer>
+<script>
+(function(){
+"use strict";
+var Q=[{"q": "Cumartesi sabahı hangi plan seni çağırır?", "a": [{"t": "Kalabalık bir pazar yeri. Ne kadar gürültü, o kadar iyi", "p": {"sivas-taklacisi": 2, "mardin-takla": 2, "ankara-taklacisi": 1, "tavuskuyruk": 1}}, {"t": "Erkenden kalkıp tek başıma uzun bir yürüyüşe çıkmak", "p": {"bursa-oynari": 3, "ankut": 1, "iskenderun": 1}}, {"t": "Evde güzel bir kahvaltı sofrası kurmak, herkes bize gelsin", "p": {"sebap": 2, "urfa-taklacisi": 1, "misiri": 1, "ankut": 1}}, {"t": "Yeni bir oyun ya da hobi denemek", "p": {"kelebek": 2, "adana-dalicisi": 1, "mardin-takla": 1, "urfa-taklacisi": 1}}]}, {"q": "Bir odaya girdin. İlk ne yaparsın?", "a": [{"t": "Dikkatleri üzerime toplarım, sahne benimdir", "p": {"tavuskuyruk": 3, "sebap": 1, "iskenderun": 1}}, {"t": "Köşeye çekilip herkesi izlerim", "p": {"ankut": 2, "misiri": 2, "bursa-oynari": 1}}, {"t": "Hemen biriyle sohbete dalarım", "p": {"sivas-taklacisi": 2, "ankara-taklacisi": 2, "urfa-taklacisi": 1, "mardin-takla": 1}}, {"t": "Müzik varsa ilk dans eden ben olurum", "p": {"kelebek": 2, "adana-dalicisi": 1, "mardin-takla": 1, "urfa-taklacisi": 1}}]}, {"q": "Hayalindeki manzara hangisi?", "a": [{"t": "Deniz kıyısında bir liman kenti ya da İstanbul'un yalıları", "p": {"iskenderun": 2, "misiri": 2, "adana-dalicisi": 1}}, {"t": "Uçsuz bucaksız bir bozkır ya da yayla", "p": {"ankara-taklacisi": 2, "sivas-taklacisi": 2, "bursa-oynari": 1}}, {"t": "Taş evli, avlulu, dar sokaklı eski bir şehir", "p": {"urfa-taklacisi": 2, "mardin-takla": 2, "sebap": 1, "ankut": 1}}, {"t": "Zeytin ağaçlarıyla ve bahçelerle dolu yemyeşil bir ova", "p": {"adana-dalicisi": 2, "kelebek": 2, "bursa-oynari": 1}}]}, {"q": "Arkadaşların seni nasıl anlatır?", "a": [{"t": "Hiç yorulmaz, bir işe başladı mı saatlerce sürdürür", "p": {"bursa-oynari": 3, "adana-dalicisi": 1, "iskenderun": 1}}, {"t": "Neşeli, her an bir sürpriz yapabilir", "p": {"kelebek": 2, "mardin-takla": 2, "urfa-taklacisi": 1, "ankara-taklacisi": 1}}, {"t": "Zarif ve kendine özenli", "p": {"misiri": 2, "iskenderun": 2, "sebap": 1}}, {"t": "Gösterişli ve bakımlı, hep göz önünde", "p": {"tavuskuyruk": 3, "sebap": 2, "kelebek": 1}}]}, {"q": "Beklenmedik bir şey olunca ilk tepkin?", "a": [{"t": "Hiç düşünmeden atılırım", "p": {"adana-dalicisi": 3, "mardin-takla": 1}}, {"t": "Bir tur dönüp ne olduğunu anlamaya çalışırım", "p": {"kelebek": 2, "urfa-taklacisi": 1, "ankara-taklacisi": 1}}, {"t": "Sakin kalırım, belli etmem", "p": {"ankut": 3, "misiri": 1, "sebap": 1}}, {"t": "Çevremdekilere bakıp birlikte karar veririz", "p": {"sivas-taklacisi": 3, "ankara-taklacisi": 2, "mardin-takla": 1}}]}, {"q": "Dolabında en çok hangisi var?", "a": [{"t": "Siyah beyaz zıt kombinler", "p": {"bursa-oynari": 2, "misiri": 2, "kelebek": 1}}, {"t": "Düz, tek renk, sade parçalar", "p": {"ankut": 2, "iskenderun": 1, "sivas-taklacisi": 1, "adana-dalicisi": 1}}, {"t": "Bembeyaz ve açık tonlar", "p": {"urfa-taklacisi": 3, "ankara-taklacisi": 2, "tavuskuyruk": 1}}, {"t": "Kabarık, dokulu, süslü parçalar", "p": {"sebap": 3, "tavuskuyruk": 1, "kelebek": 1}}]}, {"q": "Seni en iyi hangi hobi anlatır?", "a": [{"t": "Yarışmak ve kendimi sahnede kanıtlamak", "p": {"mardin-takla": 2, "adana-dalicisi": 2, "bursa-oynari": 1}}, {"t": "Koleksiyon yapmak, her şeyi güzelce yerleştirmek", "p": {"sebap": 2, "misiri": 1, "ankut": 1, "tavuskuyruk": 1}}, {"t": "Mahalleyle, topluluklarla, derneklerle ilgilenmek", "p": {"sivas-taklacisi": 3, "ankara-taklacisi": 2, "urfa-taklacisi": 1}}, {"t": "Gezmek, yeni yerler görmek", "p": {"iskenderun": 2, "bursa-oynari": 1, "kelebek": 1, "adana-dalicisi": 1, "ankut": 1}}]}];
+var B={"adana-dalicisi": {"ad": "Adana dalıcısı", "yer": "Çukurova (Adana, Ceyhan, Mersin, Tarsus)", "img": "/assets/img/portre-adana-dalicisi.webp", "txt": "Çukurova'nın gerdanlı dalıcısı. Kümesinin önünde bir pırıltı gördüğünde yere neredeyse dik dalıyor; Özbek'e göre rengi için değil, uçuşu için yetiştiriliyor.", "alt": "Adana dalıcısı portresi", "url": "/irklar/adana-dalicisi/"}, "ankara-taklacisi": {"ad": "Ankara taklacısı", "yer": "Ankara", "img": "/assets/img/portre-ankara-taklacisi.webp", "txt": "Ankara'da yetiştirilen, havada takla atan paçalı bir uçuş güvercini. Adı bir ırkı değil bir yeri anlatıyor.", "alt": "Ankara taklacısı portresi", "url": "/irklar/ankara-taklacisi/"}, "ankut": {"ad": "Ankut (Angut)", "yer": "Şanlıurfa (Angut adıyla)", "img": "/assets/img/portre-ankut.webp", "txt": "Başının arkasında kulaktan kulağa uzanan dik tüylü bir tepe taşıyan, düz renkli, orta boylu bir güvercin. Kaynaklar Angut ile Ankut adlarının aynı kuş olduğunu açıkça söylemiyor.", "alt": "Ankut güvercini portresi", "url": "/irklar/ankut/"}, "bursa-oynari": {"ad": "Bursa Oynarı", "yer": "Bursa ve yöresi", "img": "/assets/img/portre-bursa-oynari.webp", "txt": "Siyah gövdeli, ak kanatlı, ak kuyruklu uçuş güvercini. Sürüye karışmadan dağınık uçuyor, saatlerce havada kalıyor ve Savaş ile Erdem'e göre Tarım Bakanlığınca tescil edilen ilk güvercin ırkı.", "alt": "Bursa Oynarı portresi", "url": "/irklar/bursa-oynari/"}, "iskenderun": {"ad": "İskenderun güvercini", "yer": "Hatay'da yaygın; kökeni tartışmalı", "img": "/assets/img/portre-iskenderun.webp", "txt": "Adını Akdeniz kıyısındaki bir liman kentinden alan, iri ve uzun boyunlu bir güvercin. Avrupa'da Scandaroon diye bilinir; nereden geldiği tartışmalı.", "alt": "İskenderun güvercini portresi", "url": "/irklar/iskenderun/"}, "kelebek": {"ad": "Kelebek güvercini", "yer": "Edremit, Balıkesir", "img": "/assets/img/portre-kelebek.webp", "txt": "Uçarken gagasından kuyruğuna uzanan eksen etrafında kendi çevresinde dönen bir Anadolu güvercini. Edremit Kelebeği Resmî Gazete'de tescil edildi.", "alt": "Kelebek güvercini portresi", "url": "/irklar/kelebek/"}, "mardin-takla": {"ad": "Mardin (Takla) güvercini", "yer": "Mardin; Türkiye'nin hemen her yerinde yetişir", "img": "/assets/img/portre-mardin-takla.webp", "txt": "Kümesine dalıp takla atarak yeniden göğe fırlayan bir oyun güvercini. Uluslararası adıyla Takla; yurt içinde en yaygın adlarından biri bir şehrin adı: Mardin.", "alt": "Mardin güvercini portresi", "url": "/irklar/mardin-takla/"}, "misiri": {"ad": "Mısıri güvercini", "yer": "İstanbul ve çevresi", "img": "/assets/img/portre-misiri.webp", "txt": "İstanbul ve çevresinde uzun zamandır yetiştirilen küçük ve narin bir süs güvercini. Küp biçimli başı, iri gözleri ve araştırmacılara göre Türkiye'de kaydedilmiş en kısa gagasıyla tanınıyor.", "alt": "Mısıri güvercini portresi", "url": "/irklar/misiri/"}, "sebap": {"ad": "Şebap güvercini", "yer": "Şanlıurfa", "img": "/assets/g3d/levha-sebap.webp", "txt": "İri başlı ve kabarık tüylü bir süs güvercini. Bugün gökyüzündeki hareketiyle değil, yerdeki görünüşüyle değerlendiriliyor; yetiştiriciler ona masa kuşu diyor.", "alt": "Şebap güvercini çizimi", "url": "/irklar/sebap/"}, "urfa-taklacisi": {"ad": "Urfa taklacısı (Yapışan)", "yer": "Şanlıurfa", "img": "/assets/img/portre-urfa-taklacisi.webp", "txt": "Şanlıurfa'da Yapışan adıyla bilinen, ayakları tüylü bir taklacı güvercin. Kentin kuşçuları onu düz uçan Halis kuşlardan ayrı tutuyor.", "alt": "Urfa taklacısı portresi", "url": "/irklar/urfa-taklacisi/"}, "sivas-taklacisi": {"ad": "Sivas taklacısı", "yer": "Sivas", "img": "/assets/img/portre-sivas-taklacisi.webp", "txt": "Adını taşıdığı kentte binlerce kişinin beslediği söylenen bir taklacı. Hakkında haberler yazılmış, bilimsel yayınlardaki izi ise sınırlı.", "alt": "Sivas taklacısı portresi", "url": "/irklar/sivas-taklacisi/"}, "tavuskuyruk": {"ad": "Tavuskuyruk güvercini", "yer": "Yurdun hemen her bölgesi", "img": "/assets/img/tarihi-selby-1835-pl13.webp", "txt": "Yelpaze kuyruklu, yani İngilizcedeki fantail güvercinlerin karşılığı olarak verilen bir süs güvercini. Yılmaz ve Boz'un 2012 derlemesine göre yurdun hemen her yerinde yetiştiriliyor.", "alt": "1835 tarihli Selby gravürü: kuyruğunu yelpaze gibi açmış güvercin", "url": "/irklar/tavuskuyruk/"}};
+var ORDER=["adana-dalicisi", "ankara-taklacisi", "ankut", "bursa-oynari", "iskenderun", "kelebek", "mardin-takla", "misiri", "sebap", "sivas-taklacisi", "tavuskuyruk", "urfa-taklacisi"];
+var TEST_URL="https://guvercinatlasi.com/irk-testi/";
+var $=function(id){return document.getElementById(id)};
+var ans=[],cur=0,sonucId=null;
+
+function hesapla(a){
+  var t={},i,q,k;
+  ORDER.forEach(function(b){t[b]=0});
+  for(q=0;q<a.length;q++){var p=Q[q].a[a[q]].p;for(k in p)t[k]+=p[k]}
+  var m=Math.max.apply(null,ORDER.map(function(b){return t[b]}));
+  var tied=ORDER.filter(function(b){return t[b]===m});
+  var h=0;for(i=0;i<a.length;i++)h+=(a[i]+1)*(i+1);
+  return tied[h%tied.length];
+}
+window.__hesapla=hesapla;
+
+function ilerlemeCiz(){
+  var h="";for(var i=0;i<Q.length;i++)h+='<i class="'+(i<cur?"tam":i===cur?"su":"")+'"></i>';
+  $("ilerleme").innerHTML=h;
+}
+function soruGoster(){
+  var q=Q[cur];
+  ilerlemeCiz();
+  $("sayac").textContent="Soru "+(cur+1)+" / "+Q.length;
+  $("soru-metni").textContent=q.q;
+  var box=$("siklar");box.innerHTML="";
+  q.a.forEach(function(o,i){
+    var b=document.createElement("button");b.type="button";b.className="sik";b.textContent=o.t;
+    b.setAttribute("aria-pressed",ans[cur]===i?"true":"false");
+    b.addEventListener("click",function(){sec(i)});
+    box.appendChild(b);
+  });
+  $("geri").hidden=cur===0;
+}
+function sec(i){
+  ans[cur]=i;
+  if(cur<Q.length-1){cur++;soruGoster();$("soru-metni").focus({preventScroll:true});window.scrollTo(0,0)}
+  else bitir();
+}
+function bitir(){
+  sonucId=hesapla(ans);var b=B[sonucId];
+  $("soru-alani").hidden=true;$("sonuc").hidden=false;
+  var im=$("s-img");im.src=b.img;im.alt=b.alt;
+  $("sonuc-ad").textContent=b.ad;$("s-yer").textContent="Memleketi: "+b.yer;$("s-txt").textContent=b.txt;
+  $("s-link").href=b.url;$("durum").textContent="";
+  document.title=b.ad+" çıktın | Güvercin Atlası";
+  window.scrollTo(0,0);$("sonuc-ad").focus({preventScroll:true});
+}
+function baslat(){
+  ans=[];cur=0;sonucId=null;document.title="Hangi güvercin ırkısın? | Güvercin Atlası";
+  $("giris").hidden=true;$("sonuc").hidden=true;$("soru-alani").hidden=false;soruGoster();window.scrollTo(0,0);
+}
+$("basla").addEventListener("click",baslat);
+$("yeniden").addEventListener("click",baslat);
+$("geri").addEventListener("click",function(){if(cur>0){cur--;soruGoster()}});
+
+function metin(){var b=B[sonucId];return "Güvercin Atlası testine göre ben bir "+b.ad+" çıktım. Sen hangi güvercin ırkısın? "+TEST_URL}
+function durum(s){$("durum").textContent=s}
+
+function sar(ctx,text,x,y,w,lh,maxLines){
+  var words=text.split(" "),line="",lines=[],i;
+  for(i=0;i<words.length;i++){
+    var t=line?line+" "+words[i]:words[i];
+    if(ctx.measureText(t).width>w&&line){lines.push(line);line=words[i]}else line=t;
+  }
+  if(line)lines.push(line);
+  if(lines.length>maxLines){lines=lines.slice(0,maxLines);var l=lines[maxLines-1];while(ctx.measureText(l+"...").width>w)l=l.slice(0,-1);lines[maxLines-1]=l.replace(/[ ,;.]+$/,"")+"..."}
+  lines.forEach(function(s,j){ctx.fillText(s,x,y+j*lh)});
+  return y+lines.length*lh;
+}
+function kartCiz(){
+  return Promise.all([document.fonts.load('700 40px Jost'),document.fonts.load('500 20px Jost'),document.fonts.load('400 30px "Source Serif 4"')].map(function(p){return p.catch(function(){})})).then(function(){
+    return new Promise(function(res,rej){
+      var b=B[sonucId],img=new Image();
+      img.onload=function(){
+        var W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d");
+        var SANS='Jost,"Jost yedek",Arial,sans-serif',SERIF='"Source Serif 4",Georgia,serif';
+        x.fillStyle="#F4EBDC";x.fillRect(0,0,W,H);
+        x.strokeStyle="#2A2119";x.lineWidth=4;x.strokeRect(30,30,W-60,H-60);x.lineWidth=1.5;x.strokeRect(44,44,W-88,H-88);
+        x.textAlign="center";x.fillStyle="#6B5B4B";x.font="500 26px "+SANS;
+        if("letterSpacing" in x)x.letterSpacing="5px";
+        x.fillText("HANGİ GÜVERCİN IRKISIN?",W/2,106);
+        var bx=150,by=136,bs=780;
+        x.fillStyle="#FBF5E8";x.fillRect(bx,by,bs,bs);
+        var sc=Math.min(bs/img.naturalWidth,bs/img.naturalHeight),dw=img.naturalWidth*sc,dh=img.naturalHeight*sc;
+        x.drawImage(img,bx+(bs-dw)/2,by+(bs-dh)/2,dw,dh);
+        x.strokeStyle="#2A2119";x.lineWidth=3;x.strokeRect(bx,by,bs,bs);
+        if("letterSpacing" in x)x.letterSpacing="0px";
+        x.fillStyle="#C41E26";x.fillRect(W/2-90,by+bs+34,180,38);
+        x.fillStyle="#FBF5E8";x.font="500 22px "+SANS;if("letterSpacing" in x)x.letterSpacing="4px";
+        x.fillText("BENİM IRKIM",W/2,by+bs+61);
+        if("letterSpacing" in x)x.letterSpacing="1px";
+        x.fillStyle="#2A2119";var fs=64;x.font="700 "+fs+"px "+SANS;
+        while(x.measureText(b.ad.toUpperCase()).width>W-160&&fs>36){fs-=2;x.font="700 "+fs+"px "+SANS}
+        x.fillText(b.ad.toUpperCase(),W/2,by+bs+150);
+        if("letterSpacing" in x)x.letterSpacing="3px";
+        x.fillStyle="#6B5B4B";x.font="500 24px "+SANS;
+        var yer=("MEMLEKETİ: "+b.yer).toUpperCase();
+        while(x.measureText(yer).width>W-140&&yer.length>10)yer=yer.slice(0,-2);
+        x.fillText(yer,W/2,by+bs+196);
+        if("letterSpacing" in x)x.letterSpacing="0px";
+        x.fillStyle="#3A2F25";x.font="400 28px "+SERIF;
+        sar(x,b.txt,W/2,by+bs+250,W-200,38,3);
+        x.fillStyle="#6B5B4B";x.font="500 24px "+SANS;if("letterSpacing" in x)x.letterSpacing="4px";
+        x.fillText("GUVERCINATLASI.COM",W/2,H-70);
+        c.toBlob(function(bl){bl?res(bl):rej(new Error("png"))},"image/png");
+      };
+      img.onerror=function(){rej(new Error("img"))};
+      img.src=b.img;
+    });
+  });
+}
+function dosyaAdi(){return "guvercin-atlasi-"+sonucId+".png"}
+$("indir").addEventListener("click",function(){
+  durum("Kart hazırlanıyor...");
+  kartCiz().then(function(bl){
+    var u=URL.createObjectURL(bl),a=document.createElement("a");a.href=u;a.download=dosyaAdi();document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u)},4000);durum("Kart indirildi.");
+  }).catch(function(){durum("Kart oluşturulamadı.")});
+});
+function kopyaYedek(t){
+  return new Promise(function(res,rej){
+    var ta=document.createElement("textarea");ta.value=t;ta.className="gizli";ta.setAttribute("readonly","");document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,t.length);
+    var ok=false;try{ok=document.execCommand("copy")}catch(e){}ta.remove();ok?res():rej();
+  });
+}
+function kopya(t){
+  if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t).catch(function(){return kopyaYedek(t)});
+  return kopyaYedek(t);
+}
+$("kopyala").addEventListener("click",function(){
+  kopya(metin()).then(function(){durum("Metin kopyalandı.")},function(){durum("Kopyalanamadı. Metni elle seçip kopyalayabilirsin.")});
+});
+(function(){
+  if(!navigator.share)return;
+  var probe=false;
+  try{probe=!navigator.canShare||navigator.canShare({text:"x"})}catch(e){}
+  if(!probe)return;
+  var btn=$("paylas");btn.hidden=false;
+  btn.addEventListener("click",function(){
+    kartCiz().then(function(bl){
+      var data={title:"Hangi güvercin ırkısın?",text:metin()};
+      try{var f=new File([bl],dosyaAdi(),{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]}))data.files=[f]}catch(e){}
+      return navigator.share(data);
+    }).then(function(){durum("Paylaşıldı.")},function(e){if(!e||e.name!=="AbortError")durum("Paylaşım açılamadı.")});
+  });
+})();
+})();
+</script>
+</body>
+</html>

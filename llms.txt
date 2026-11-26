@@ -10,8 +10,8 @@
 ## Irk Atlası
 
 - [Irk Atlası: Türk güvercin ırkları](https://guvercinatlasi.com/irklar/): Türk güvercin ırkları, kullanım amacına göre gruplanmış dizin: taklacı, dalıcı, makaracı, dönücü, posta, form ve süs ırkları.
-- [Şebap güvercini: kökeni, renk çeşitleri ve özellikleri](https://guvercinatlasi.com/irklar/sebap/): Şanlıurfa'ya özgü Şebap güvercini: tarihi, nasıl tanındığı, beş renk çeşidi, federasyon puan tablosu ve mitokondri DNA'sı. Akademik kaynaklarıyla.
-- [Mısıri güvercini: kısa gagalı süs kuşu](https://guvercinatlasi.com/irklar/misiri/): İstanbul'un kısa gagalı süs güvercini Mısıri: adları, tarihi, nasıl tanındığı, desenleri ve kısa gaganın üremeye etkisi. Akademik kaynaklarıyla.
+- [Şebap güvercini (Şebap kuşu): özellikleri ve renkleri](https://guvercinatlasi.com/irklar/sebap/): Şebap kuşu Şanlıurfa'ya özgü, iri başlı, paçalı süs güvercini. Özellikleri, beş renk çeşidi, puan tablosu ve DNA'sı; akademik kaynaklarıyla.
+- [Mısıri güvercini: özellikleri ve çok kısa gagası](https://guvercinatlasi.com/irklar/misiri/): Mısıri güvercini İstanbul'un küçük, küp başlı süs kuşu. Gagası ortalama 9,8 mm; araştırmacılara göre Türkiye'de kayıtlı en kısa gaga.
 - [Ankara taklacısı güvercini: adı, ölçüleri](https://guvercinatlasi.com/irklar/ankara-taklacisi/): Ankara'da yetiştirilen taklacı güvercin: hangi ırk olduğu, 199 kuşluk ölçüm, paça ve renk, Kırıkkale karşılaştırması ve tescil durumu. Kaynaklı.
 - [Kelebek güvercini: Edremit Kelebeği](https://guvercinatlasi.com/irklar/kelebek/): Edremit Kelebeği: 2012'de Resmî Gazete'de tescil, gaga-kuyruk ekseninde dönüş, renk çeşitleri ve resmî tanımın sayıları. Akademik kaynaklarıyla.
 - [Mardin güvercini: takla, fişekleme ve adı](https://guvercinatlasi.com/irklar/mardin-takla/): Takla, oyun kuşu ya da damcı diye de bilinen Mardin güvercini: adı, fişekleyen uçuşu, beyin çalışması, 22 ırk arasındaki yeri ve tescil durumu. Kaynaklı.
@@ -19,7 +19,7 @@
 - [Sivas taklacısı güvercini: tarif ve tescil](https://guvercinatlasi.com/irklar/sivas-taklacisi/): Sivas taklacısı güvercini: yerli ırk listelerindeki yeri, araştırmacıların basına verdiği tarif ve tescil konusunda belgelenenler. Kaynaklı.
 - [Adana güvercini: dalışı ve gerdanı](https://guvercinatlasi.com/irklar/adana-dalicisi/): Çukurova'nın gerdanlı dalıcısı Adana güvercini: pırıltıya dik dalışı, renk ve işaret adları, beden ölçüleri, akrabalığı ve tescil durumu. Kaynaklı.
 - [Bursa Oynarı güvercini: tescil ve tipler](https://guvercinatlasi.com/irklar/bursa-oynari/): Bursa'nın ak kanatlı ak kuyruklu uçuş güvercini: 2010 tescili, Karabaş'tan Kalaça'ya tipleri, iki ölçüm çalışması ve makaracı uçuşu. Kaynaklı.
-- [Ankut (Angut) güvercini: iki ad, iki tarif](https://guvercinatlasi.com/irklar/ankut/): Şanlıurfa'da ölçülen Angut ile derlemelerdeki ötücü Ankut aynı kuş mu? 146 kuşluk ölçüm, renkler ve kaynakların ayrıldığı yer.
+- [Angut (Ankut) güvercini: özellikleri ve renkleri](https://guvercinatlasi.com/irklar/ankut/): Angut güvercini Şanlıurfa'ya özgü, ensesi tepeli, paçalı bir form kuşu. Özellikleri, dört rengi, 146 kuşluk ölçüm ve Ankut adıyla farkı.
 - [İskenderun güvercini: kökeni ve ölçüleri](https://guvercinatlasi.com/irklar/iskenderun/): Avrupa'da Scandaroon diye bilinen İskenderun güvercini: tartışmalı kökeni, Hatay ölçümleri, Avrupa tarifi ve ırk sorunu. Akademik kaynaklarıyla.
 - [Tavuskuyruk güvercini: dokuz adlı süs kuşu](https://guvercinatlasi.com/irklar/tavuskuyruk/): Fantail karşılığı süs güvercini Tavuskuyruk: yerel adları, Avrupa kitaplarındaki yelpaze kuyruk ve Türk kaynaklarındaki boşluklar. Kaynaklarıyla.
 

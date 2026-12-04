@@ -444,3 +444,9 @@ section.belgesel{margin-top:40px}
 .alt .bulten-kutu p.kucuk{font-size:14px;line-height:22px;color:var(--gumus);margin:0}
 .alt .bulten-kutu p.etiket{font-family:var(--levha);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--kagit-acik);margin:0 0 4px;display:inline-block}
 .alt .bulten-kutu .bulten-durum{font-weight:600;color:var(--kemik)}
+
+/* 4 Ara 2026: ırk sayfası kısa video listesi, levhalar diğer ürünler */
+.sinema h3{color:var(--kemik);margin-top:32px}
+.kisa-videolar{list-style:none;padding:0;margin:8px auto 0}
+.kisa-videolar li{margin:10px 0;line-height:24px}
+.urun-liste li{margin:6px 0}

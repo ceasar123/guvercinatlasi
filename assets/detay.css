@@ -1,0 +1,91 @@
+/* Detay katmanı (Şebap pilotu): ölçüm tablosu, karşılaştırma kartları, dokunulabilir levha, uçuş çizimi.
+   Yalnız yeni sınıflar; site.css'e dokunmaz. */
+
+/* 1. Dokunulabilir levha */
+.detay-levha{position:relative;display:block}
+.detay-nokta{display:none}
+.js .detay-nokta{position:absolute;display:grid;place-items:center;width:24px;height:24px;margin:-12px 0 0 -12px;padding:0;border:2px solid var(--kagit-acik);border-radius:50%;
+  background:var(--kirmizi);color:var(--kagit-acik);font:700 12px/1 var(--levha);cursor:pointer;box-shadow:0 0 0 1px var(--murekkep),0 2px 6px rgba(42,33,25,.35);touch-action:manipulation}
+.js .detay-nokta::after{content:"";position:absolute;inset:-8px;border-radius:50%}
+.js .detay-nokta[aria-expanded="true"]{background:var(--murekkep);transform:scale(1.12)}
+.js .detay-nokta:focus-visible{outline:3px solid var(--murekkep);outline-offset:3px}
+.detay-ipucu{display:none}
+.js .detay-ipucu{display:block;font:500 13px/20px var(--levha);letter-spacing:.08em;text-transform:uppercase;color:var(--gumus);margin:20px 0 0}
+.detay-liste{list-style:none;margin:22px auto 0;padding:0;text-align:left;max-width:var(--olcu)}
+.detay-liste li{position:relative;padding:14px 0 14px 40px;border-top:1px solid var(--kul);font-size:16px;line-height:25px}
+.detay-liste li:last-child{border-bottom:1px solid var(--kul)}
+.detay-liste li::before{content:attr(data-n);position:absolute;left:0;top:15px;width:26px;height:26px;border-radius:50%;background:var(--kirmizi);color:var(--kagit-acik);font:700 12px/26px var(--levha);text-align:center}
+.detay-liste .detay-baslik{margin:0 0 4px;font:700 14px/22px var(--levha);letter-spacing:.12em;text-transform:uppercase;color:var(--kemik)}
+.detay-liste p{margin:0}
+.js .detay-liste li{display:none}
+.js .detay-liste li.acik{display:block;border-bottom:1px solid var(--kul);background:var(--kagit-acik);padding-right:12px}
+.js .detay-liste li.acik:focus{outline:none}
+.detay-kapat{display:none}
+.js .detay-kapat{display:inline-block;margin-top:10px;padding:8px 14px;background:none;border:1px solid var(--gumus);color:var(--kemik);font:500 12px/16px var(--levha);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+
+/* 2. Ölçüm tablosu: masaüstünde tablo, telefonda kart yığını */
+.oda>.olcum-tablo{width:min(var(--genis),100% - 2*var(--pay))}
+.olcum-tablo{border-collapse:collapse;font-size:16px;line-height:24px;margin:8px auto var(--satir)}
+.olcum-tablo caption{caption-side:top;text-align:left;font:700 13px/20px var(--levha);letter-spacing:.12em;text-transform:uppercase;color:var(--gumus);padding-bottom:10px}
+.olcum-tablo th,.olcum-tablo td{text-align:left;vertical-align:top;padding:10px 10px 10px 0;border-top:1px solid var(--kul)}
+.olcum-tablo thead th{font:700 12px/16px var(--levha);letter-spacing:.12em;text-transform:uppercase;color:var(--gumus);border-top:2px solid var(--gumus)}
+.olcum-tablo tbody th{font:700 13px/22px var(--levha);letter-spacing:.06em;color:var(--kemik);width:24%}
+.olcum-tablo td.deger{font-weight:700;color:var(--kemik);white-space:nowrap}
+.olcum-tablo td.kay{white-space:nowrap;width:1%}
+.olcum-tablo tbody tr:last-child>*{border-bottom:2px solid var(--gumus)}
+@media (max-width:700px){
+  .olcum-tablo thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .olcum-tablo,.olcum-tablo tbody,.olcum-tablo tr,.olcum-tablo th,.olcum-tablo td{display:block}
+  .olcum-tablo tbody,.olcum-tablo tr,.olcum-tablo th,.olcum-tablo td{width:auto}
+  .olcum-tablo tr{border:1px solid var(--kul);border-bottom:4px solid var(--kul);background:var(--kagit-acik);padding:12px 14px;margin-bottom:12px}
+  .olcum-tablo tbody tr:last-child>*{border-bottom:0}
+  .olcum-tablo th,.olcum-tablo td{border:0;padding:2px 0}
+  .olcum-tablo caption{display:block}
+  .olcum-tablo tbody th{width:auto;font-size:14px;margin-bottom:4px}
+  .olcum-tablo td.deger{white-space:normal;font-size:20px;line-height:28px}
+  .olcum-tablo td[data-e]::before{content:attr(data-e) ": ";font:500 11px/16px var(--levha);letter-spacing:.1em;text-transform:uppercase;color:var(--gumus)}
+  .olcum-tablo td.deger::before{content:none}
+  .olcum-tablo td.kay{width:auto;white-space:normal;font-size:14px}
+}
+
+/* 3. Karşılaştırma kartları */
+.oda>.kiyas{width:min(var(--bant),100% - 2*var(--pay));display:grid;gap:16px;margin-block:8px var(--satir)}
+@media (min-width:768px){.oda>.kiyas{grid-template-columns:1fr 1fr;gap:20px}}
+.kiyas-kart{border:1px solid var(--murekkep);border-bottom-width:4px;background:var(--kagit-acik);padding:18px 18px 14px;margin:0}
+.kiyas-kart h4{margin:0 0 12px;font:700 13px/20px var(--levha);letter-spacing:.12em;text-transform:uppercase;color:var(--kemik)}
+.kiyas-kart ul{list-style:none;margin:0;padding:0}
+.kiyas-kart li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin:0 0 10px;font-size:15px;line-height:20px}
+.kiyas-kart li b{font:700 14px/20px var(--levha);color:var(--kemik);white-space:nowrap}
+.kiyas-kart .cubuk{grid-column:1/-1;height:10px;background:var(--cizgi-gece)}
+.kiyas-kart .cubuk i{display:block;height:100%;background:var(--gumus)}
+.kiyas-kart li.bu .cubuk i{background:var(--kirmizi)}
+.kiyas-kart li.bu{font-weight:700}
+.kiyas-kart p{margin:6px 0 0;font-size:14px;line-height:20px;color:var(--gumus)}
+
+/* 4. Uçuş çizimi */
+.ucus{margin:8px auto var(--satir)}
+.ucus svg{display:block;width:100%;height:auto;background:var(--kagit-acik);border:1px solid var(--kul)}
+.ucus .yol{fill:none;stroke:var(--murekkep);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ucus .ref{fill:none;stroke:var(--gumus);stroke-width:1;stroke-dasharray:3 4}
+.ucus .aci{fill:none;stroke:var(--kirmizi);stroke-width:1.5}
+.ucus text{font:500 11px var(--levha);letter-spacing:.06em;fill:var(--kemik)}
+.ucus text.kr{fill:var(--kirmizi)}
+.ucus .kus{fill:var(--kirmizi);visibility:hidden}
+.ucus.oyna .kus{visibility:visible}
+.ucus figcaption{font-size:14px;line-height:20px;color:var(--gumus);margin-top:10px;text-align:center}
+.ucus-dugme{display:none}
+.js .ucus-dugme{display:inline-block;margin-top:8px;padding:6px 12px;background:none;border:1px solid var(--gumus);color:var(--kemik);font:500 12px/16px var(--levha);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.js .ucus-dugme[hidden]{display:none}
+@media (min-width:768px){.js .detay-nokta{width:30px;height:30px;margin:-15px 0 0 -15px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.ucus .kus{display:none}.js .detay-nokta[aria-expanded="true"]{transform:none}}
+
+/* 5. Levhanın arkasındaki hikâye (tur 2): her levhanın altında üç satır */
+.levha-oyku{max-width:var(--olcu);margin:20px auto 0;padding:0;text-align:left;border-top:1px solid var(--kul);border-bottom:1px solid var(--kul)}
+.levha-oyku>div{padding:10px 0;border-top:1px solid var(--kul)}
+.levha-oyku>div:first-child{border-top:0}
+.levha-oyku dt{font:700 11px/16px var(--levha);letter-spacing:.12em;text-transform:uppercase;color:var(--gumus)}
+.levha-oyku dd{margin:3px 0 0;font:400 15px/22px var(--metin);color:var(--kemik-koyu);font-style:normal}
+.sahne .levha-oyku{margin-top:24px}
+.bant .levha-oyku,.tarihi-levha .levha-oyku{width:min(var(--olcu),100% - 2*var(--pay))}
+.tarihi-levha figcaption .levha-oyku{width:auto;margin-top:16px}
+.etsy-kutu .levha-oyku{margin:0 0 16px;max-width:none}

@@ -65,3 +65,4 @@
 - [Hakkında](https://guvercinatlasi.com/hakkinda/): Güvercin Atlası nedir, bilgileri nereden alır, görselleri nasıl hazırlanır: kaynak ilkemiz ve kanalımız.
 - [Gizlilik ve Çerez Politikası](https://guvercinatlasi.com/gizlilik/): Güvercin Atlası gizlilik ve çerez politikası: çerez ve analitik kullanmıyoruz; tek form e-posta bülteni. Barındırma ve gömülü videolar hakkında bilgiler.
 - [İletişim](https://guvercinatlasi.com/iletisim/): Güvercin Atlası ile iletişim: düzeltme ve kaynak önerileri için e-posta adresimiz ve YouTube kanalımız.
+- [Güvercin terimleri sözlüğü: takla, paça, pul ve fazlası](https://guvercinatlasi.com/sozluk/): Türk güvercinciliğinin 135 terimi; İngilizce karşılık, okunuş ve kaynakla. Takla, fişekleme, paça, pul, şal, Bango.

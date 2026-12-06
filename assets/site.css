@@ -450,3 +450,5 @@ section.belgesel{margin-top:40px}
 .kisa-videolar{list-style:none;padding:0;margin:8px auto 0}
 .kisa-videolar li{margin:10px 0;line-height:24px}
 .urun-liste li{margin:6px 0}
+.tuy-sayfalar{grid-template-columns:repeat(2,1fr);width:min(760px,100% - 2*var(--pay))}
+@media (max-width:640px){.tuy-sayfalar figure:last-child{grid-column:auto;width:auto}}

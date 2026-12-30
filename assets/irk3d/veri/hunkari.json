@@ -33,8 +33,8 @@
       "no": 2,
       "ad": "Tepe",
       "secici": "[data-durak='tepe']",
-      "yaw": 1.48,
-      "hedef": [0.0, 0.70, 0.28],
+      "yaw": 1.82,
+      "hedef": [0.0, 0.70, 0.26],
       "mesafe": 0.58,
       "yukseklik": 0.02,
       "kirpilmis": true
@@ -44,9 +44,9 @@
       "no": 3,
       "ad": "Baş ve gaga",
       "secici": "[data-durak='bas-gaga']",
-      "yaw": 1.05,
+      "yaw": 0.82,
       "hedef": [0.0, 0.69, 0.29],
-      "mesafe": 0.62,
+      "mesafe": 0.70,
       "yukseklik": 0.02,
       "kirpilmis": true
     },
@@ -55,9 +55,9 @@
       "no": 4,
       "ad": "Göz",
       "secici": "[data-durak='goz']",
-      "yaw": 1.32,
+      "yaw": 1.44,
       "hedef": [0.0, 0.71, 0.29],
-      "mesafe": 0.52,
+      "mesafe": 0.44,
       "yukseklik": 0.02,
       "kirpilmis": true
     },
@@ -66,8 +66,8 @@
       "no": 5,
       "ad": "Gövde ve duruş",
       "secici": "[data-durak='govde-durus']",
-      "yaw": 1.05,
-      "hedef": [0.0, 0.32, -0.02],
+      "yaw": 1.57,
+      "hedef": [0.0, 0.32, -0.04],
       "mesafe": 1.94,
       "yukseklik": 0.07,
       "tamKus": true
@@ -77,11 +77,11 @@
       "no": 6,
       "ad": "Kanat ve kuyruk",
       "secici": "[data-durak='kanat-kuyruk']",
-      "yaw": 1.62,
-      "hedef": [0.0, 0.32, -0.04],
-      "mesafe": 1.94,
-      "yukseklik": 0.07,
-      "tamKus": true
+      "yaw": 2.45,
+      "hedef": [0.0, 0.22, -0.06],
+      "mesafe": 1.30,
+      "yukseklik": -0.02,
+      "kirpilmis": true
     },
     {
       "id": "paca-tirnak",

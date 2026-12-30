@@ -71,14 +71,14 @@
       "no": 4,
       "ad": "Kuyruk",
       "secici": ".i3d-paragraf-tur",
-      "yaw": 2.38,
+      "yaw": 2.32,
       "hedef": [
         0.0,
-        0.19,
-        -0.05
+        0.12,
+        -0.1
       ],
-      "mesafe": 1.48,
-      "yukseklik": 0.14,
+      "mesafe": 1.28,
+      "yukseklik": 0.06,
       "kirpilmis": true
     },
     {

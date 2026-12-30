@@ -1,0 +1,148 @@
+{
+  "slug": "mardin-takla",
+  "ad": "Mardin (Takla) güvercini",
+  "model": {
+    "web": "/guvercinlik/modeller/mardin-takla.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.62,
+    "derinlik": 0.62,
+    "kalinlik": 0.062
+  },
+  "acilis": {
+    "yaw": 0.62,
+    "hedef": [
+      0.0,
+      0.34,
+      0.0
+    ],
+    "mesafe": 1.96,
+    "yukseklik": 0.07
+  },
+  "duraklar": [
+    {
+      "id": "gaga-bas",
+      "no": 1,
+      "ad": "Gaga ve baş",
+      "secici": ".i3d-paragraf-tur",
+      "yaw": 1.38,
+      "hedef": [
+        0.0,
+        0.71,
+        0.32
+      ],
+      "mesafe": 0.7,
+      "yukseklik": 0.02,
+      "kirpilmis": true
+    },
+    {
+      "id": "boy-boyun",
+      "no": 2,
+      "ad": "Boy ve boyun",
+      "secici": ".i3d-paragraf-tur",
+      "yaw": 1.57,
+      "hedef": [
+        0.0,
+        0.34,
+        0.0
+      ],
+      "mesafe": 1.96,
+      "yukseklik": 0.07,
+      "tamKus": true
+    },
+    {
+      "id": "ayak",
+      "no": 3,
+      "ad": "Ayak",
+      "secici": ".i3d-paragraf-tur",
+      "yaw": 0.52,
+      "hedef": [
+        0.0,
+        0.08,
+        0.02
+      ],
+      "mesafe": 1.34,
+      "yukseklik": 0.14,
+      "kirpilmis": true
+    },
+    {
+      "id": "kuyruk",
+      "no": 4,
+      "ad": "Kuyruk",
+      "secici": ".i3d-paragraf-tur",
+      "yaw": 2.38,
+      "hedef": [
+        0.0,
+        0.19,
+        -0.05
+      ],
+      "mesafe": 1.48,
+      "yukseklik": 0.14,
+      "kirpilmis": true
+    },
+    {
+      "id": "renk",
+      "no": 5,
+      "ad": "Renk",
+      "secici": ".i3d-paragraf-tur",
+      "yaw": 0.88,
+      "hedef": [
+        0.0,
+        0.34,
+        0.0
+      ],
+      "mesafe": 1.96,
+      "yukseklik": 0.22,
+      "tamKus": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-mardin-takla.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "urfa-taklacisi",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "sivas-taklacisi",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "ankara-taklacisi",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "urfa-taklacisi",
+      "yaw": 0.76
+    },
+    {
+      "slug": "sivas-taklacisi",
+      "yaw": -0.82
+    },
+    {
+      "slug": "ankara-taklacisi",
+      "yaw": 0.62
+    }
+  ]
+}

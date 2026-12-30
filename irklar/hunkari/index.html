@@ -22,10 +22,13 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/img/portre-hunkari.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/irk3d/acilis-hunkari.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/hunkari/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/hunkari/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
@@ -37,15 +40,37 @@
     <ul class="sag"><li><a href="/rehber/">Rehber</a></li><li><a href="/sozluk/">Sözlük</a></li><li><a href="/hakkinda/">Hakkında</a></li><li class="dil"><a href="/en/breeds/" hreflang="en" lang="en">English</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="hunkari" data-irk-veri="/assets/irk3d/veri/hunkari.json">
 <section class="sahne irk-bas" aria-label="Giriş">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Form ve süs ırkları</p>
-<h1>Hünkâri güvercini</h1>
-<span class="etiket">Irk Atlası</span>
-<figure class="irk-levha"><img src="/assets/img/portre-hunkari.webp" width="1024" height="1024" fetchpriority="high" alt="Gravür tarzı çizim: beyaz gövdeli, siyah kanat örtüsünde iki beyaz çizgi ve beyaz uzun uçuş tüyleri bulunan, kuyruğu siyah ve beyaz noktalı, başının arkası sivri tepeli, göğsünde tüyden gül, ten rengi kısa gagalı, iri koyu gözlü ve gür beyaz paçalı bir Hünkâri güvercini yandan."></figure>
-<p class="giris">Göğsünde tüyden bir gül, başının arkasında sivri bir tepe, ayaklarında gür bir paça. Resmî yerel adıyla Klasik Manisa Hünkârisi, küçük ya da orta boy bir gösteri güvercini <a href="#k2">[2]</a>. Yurt dışında Classic ya da Old Fashioned Oriental Frill adıyla da tanınıyor <a href="#k1">[1]</a>.</p>
-<p class="kucuk">Kanat işlemeli, siyah bir Çavuşlu Hünkâri. Yapay zekâ ile üretilmiş gravür tarzı çizim; fotoğraf değildir.</p>
+<div class="i3d-acilis-izgara">
+  <div class="i3d-acilis-metin">
+    <div class="i3d-ust-bar">
+      <a class="i3d-don-bag i3d-yalniz" href="/guvercinlik/#hunkari" data-i3d-don>← Güvercinliğe dön</a>
+      <p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Form ve süs ırkları</p>
+    </div>
+    <h1>Hünkâri güvercini</h1>
+    <span class="etiket">Irk Atlası</span>
+  </div>
+  <div class="i3d-acilis-sahne i3d-yalniz" id="i3d-acilis-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-hunkari.webp" width="760" height="760" fetchpriority="high" alt="Hünkâri güvercini 3D modeli, kendi ahşap tüneğinde">
+    </div>
+  </div>
+  <div class="i3d-acilis-alt">
+    <p class="giris">Göğsünde tüyden bir gül, başının arkasında sivri bir tepe, ayaklarında gür bir paça. Resmî yerel adıyla Klasik Manisa Hünkârisi, küçük ya da orta boy bir gösteri güvercini <a href="#k2">[2]</a>. Yurt dışında Classic ya da Old Fashioned Oriental Frill adıyla da tanınıyor <a href="#k1">[1]</a>.</p>
+    <div class="i3d-acilis-eylem i3d-yalniz">
+      <span class="i3d-ipucu">Çevir, kuşa dokun</span>
+      <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>Gravürünü gör</a>
+    </div>
+    <p class="i3d-model-not i3d-yalniz">Yapay zekâ ile üretilmiş 3D model; fotoğraf değildir.</p>
+  </div>
+</div>
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Duvardaki gravür</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-hunkari.webp" width="1024" height="1024" loading="lazy" alt="Gravür tarzı çizim: beyaz gövdeli, siyah kanat örtüsünde iki beyaz çizgi ve beyaz uzun uçuş tüyleri bulunan, kuyruğu siyah ve beyaz noktalı, başının arkası sivri tepeli, göğsünde tüyden gül, ten rengi kısa gagalı, iri koyu gözlü ve gür beyaz paçalı bir Hünkâri güvercini yandan."></figure>
+  <p class="kucuk">Kanat işlemeli, siyah bir Çavuşlu Hünkâri. Yapay zekâ ile üretilmiş gravür tarzı çizim; fotoğraf değildir.</p>
+</div>
 </div>
 </section>
 
@@ -68,6 +93,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-hunkari.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>Tarih: Manisa'dan Avrupa'ya</h2>
 <p>Türkeş ve Gündüz'e göre "Sultan Güvercini" anlamındaki yaygın kullanımıyla Hünkâri denen bu kuşlar, Türkiye'nin bilinen eski güvercin ırklarından biri <a href="#k1">[1]</a>. Resmî tarif, "bilindiği kadarıyla" kaydıyla, ırkın renk ve desenlerinin Osmanlı Devleti'nden günümüze başta Manisa'da, zamanla Ege illerinde ve Türkiye'nin birçok yöresinde yayıldığını yazıyor <a href="#k2">[2]</a>.</p>
 <p>Saray bağlantısı ise aktarma bilgi. Türkeş ve Gündüz, Üneri'nin 2017 tarihli kitabında bu güvercinlerin 17. yüzyılın başında Manisa'daki Şehzade Sarayı'nda "üretildiğini" bildirdiğini aktarıyor; kitabı okumadık <a href="#k1">[1]</a>. 2012 tarihli bir derleme de ırkın ilk kez Osmanlı saraylarında yetiştirilmeye başlandığının "zannedildiğini" yazıyor ve bir internet sayfasını kaynak gösteriyor <a href="#k6">[6]</a>.</p>
@@ -80,15 +106,41 @@
 
 <section class="oda bolum" data-no="02">
 <h2>Nasıl tanınır: Hünkâri'nin özellikleri</h2>
-<p>Gül, göğsü saran küçük vücut tüylerinden ayrılan ve kuşa fırfırlı bir görünüm veren tüylerden oluşuyor; gırtlağın orta kısmından göğse kadar yaklaşık 5 cm devam ediyor. İyi bir kuşta belirgin ve sık olması, iki yana eşit açılması isteniyor. Kısa ama sık gül, uzun ama seyrek güle tercih ediliyor; tek yana yatan gül kusur sayılıyor <a href="#k2">[2]</a>.</p>
-<ul>
-  <li><strong>Tepe:</strong> Kafanın tam arkasında; en az kafanın en yüksek noktası kadar yükseliyor <a href="#k2">[2]</a>.</li>
-  <li><strong>Baş ve gaga:</strong> Baş yuvarlağa yakından ovala ve geniş. Alın, gaganın ucundan kafanın üstüne kesintisiz bir kavisle akıyor. Gaga kanat işlemelilerde deri renginde; gövde işlemelilerde tüy rengine göre grimsi siyaha kadar koyulaşabiliyor <a href="#k2">[2]</a>.</li>
-  <li><strong>Göz:</strong> İri ve parlak; çevresi temiz ve deri renginde. Kanat işlemelilerde koyu kahverengi; gövde işlemelilerde renge göre koyu sarıdan kızıl kahve ve kırmızıya kadar <a href="#k2">[2]</a>.</li>
-  <li><strong>Gövde ve duruş:</strong> Boyun kısa ve güçlü, göğüs geniş ve ileride, gövde arkaya doğru inceliyor. Vücut yere 45 derece açı yapıyor <a href="#k2">[2]</a>.</li>
-  <li><strong>Kanat ve kuyruk:</strong> Kanatlar vücuda yapışık. Kuyruk orta uzunlukta ve kapalı; gösteri duruşunda yere değmiyor <a href="#k2">[2]</a>.</li>
-  <li><strong>Paça ve tırnak:</strong> Paça gür, parmaklara kadar iniyor; iyi örneklerde tırnaklara kadar kapatması isteniyor. Kanat işlemelilerde tırnaklar beyaz <a href="#k2">[2]</a>.</li>
-</ul>
+<div class="i3d-tani">
+  <div class="i3d-tani-sahne i3d-yalniz" id="i3d-tani-sahne">
+    <div class="i3d-tani-ust">
+      <span class="i3d-ipucu">Çevir, kuşa dokun</span>
+    </div>
+    <div class="i3d-tani-tuval-cerceve">
+      <div class="i3d-tuval-kap">
+        <img class="i3d-poster" src="/assets/irk3d/acilis-hunkari.webp" width="760" height="760" alt="" loading="lazy">
+      </div>
+      <div class="i3d-pin-kat" aria-hidden="true"></div>
+    </div>
+    <div class="i3d-durak-cubuk" role="navigation" aria-label="Bölgeler">
+      <button type="button" class="i3d-durak-ok i3d-durak-once" aria-label="Önceki bölge">‹</button>
+      <div class="i3d-durak-sec-kap">
+        <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+          <span class="i3d-durak-metin" id="i3d-durak-gosterge">Gül · 1 / 7</span>
+          <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+        </button>
+        <ul class="i3d-durak-liste" role="listbox" aria-label="Bölge listesi" hidden></ul>
+      </div>
+      <button type="button" class="i3d-durak-ok i3d-durak-sonra" aria-label="Sonraki bölge">›</button>
+    </div>
+  </div>
+  <div class="i3d-tani-metin">
+    <p data-durak="gul" class="i3d-aktif">Gül, göğsü saran küçük vücut tüylerinden ayrılan ve kuşa fırfırlı bir görünüm veren tüylerden oluşuyor; gırtlağın orta kısmından göğse kadar yaklaşık 5 cm devam ediyor. İyi bir kuşta belirgin ve sık olması, iki yana eşit açılması isteniyor. Kısa ama sık gül, uzun ama seyrek güle tercih ediliyor; tek yana yatan gül kusur sayılıyor <a href="#k2">[2]</a>.</p>
+    <ul>
+      <li data-durak="tepe"><strong>Tepe:</strong> Kafanın tam arkasında; en az kafanın en yüksek noktası kadar yükseliyor <a href="#k2">[2]</a>.</li>
+      <li data-durak="bas-gaga"><strong>Baş ve gaga:</strong> Baş yuvarlağa yakından ovala ve geniş. Alın, gaganın ucundan kafanın üstüne kesintisiz bir kavisle akıyor. Gaga kanat işlemelilerde deri renginde; gövde işlemelilerde tüy rengine göre grimsi siyaha kadar koyulaşabiliyor <a href="#k2">[2]</a>.</li>
+      <li data-durak="goz"><strong>Göz:</strong> İri ve parlak; çevresi temiz ve deri renginde. Kanat işlemelilerde koyu kahverengi; gövde işlemelilerde renge göre koyu sarıdan kızıl kahve ve kırmızıya kadar <a href="#k2">[2]</a>.</li>
+      <li data-durak="govde-durus"><strong>Gövde ve duruş:</strong> Boyun kısa ve güçlü, göğüs geniş ve ileride, gövde arkaya doğru inceliyor. Vücut yere 45 derece açı yapıyor <a href="#k2">[2]</a>.</li>
+      <li data-durak="kanat-kuyruk"><strong>Kanat ve kuyruk:</strong> Kanatlar vücuda yapışık. Kuyruk orta uzunlukta ve kapalı; gösteri duruşunda yere değmiyor <a href="#k2">[2]</a>.</li>
+      <li data-durak="paca-tirnak"><strong>Paça ve tırnak:</strong> Paça gür, parmaklara kadar iniyor; iyi örneklerde tırnaklara kadar kapatması isteniyor. Kanat işlemelilerde tırnaklar beyaz <a href="#k2">[2]</a>.</li>
+    </ul>
+  </div>
+</div>
 
 <h3>Ölçüler</h3>
 <p>Türkeş ve Gündüz, çoğu Manisa kökenli 100 erişkin klasik Hünkâri'yi ölçtü. Ortalama vücut uzunluğu 31,4 cm, kanat açıklığı 61,2 cm, kuyruk 11,6 cm, ağırlık 319,3 g. Erkekler ortalama 327,8 g, dişiler 312,4 g. Vücut uzunluğu, kanat açıklığı, göğüs genişliği, kuyruk uzunluğu ve ağırlıkta dişiler anlamlı biçimde küçük; gaga, ayak bileği ve orta parmak uzunluğunda anlamlı fark yok. Makale kuyrukta 12 telek sayıyor <a href="#k1">[1]</a>.</p>
@@ -165,6 +217,7 @@
   <li><a href="/irklar/tavuskuyruk/">Tavuskuyruk</a></li>
   <li><a href="/irklar/kelebek/">Kelebek</a></li>
 </ul>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/guvercinlik/#hunkari" data-i3d-don>Güvercinliğe dön</a></p>
 <p class="dugme-satir"><a href="/irklar/">Tüm ırklar için Irk Atlası</a></p>
 </section>
 </main>

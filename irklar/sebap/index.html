@@ -22,14 +22,17 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/g3d/levha-sebap.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/irk3d/acilis-sebap.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sebap/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sebap/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sebap/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
 <link rel="stylesheet" href="/assets/detay.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
 <script>document.documentElement.className+=" js"</script>
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
 <script src="/assets/detay.js" defer></script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Şebap güvercini nereli?","acceptedAnswer":{"@type":"Answer","text":"Şanlıurfa bölgesine özgü bir ırk; 20. yüzyılın başından beri Türkiye'nin güneyinde yaygın."}},{"@type":"Question","name":"Şebap güvercininin özellikleri neler?","acceptedAnswer":{"@type":"Answer","text":"Orta boylu (ortalama 355 g, yaklaşık 37 cm), başı iri, boynu kalın, tüyleri kabarık ve yumuşak; ayağı örten kıvrık bir paçası var. Kuyruğunun ortasında dörde kadar beyaz telek bulunur."}},{"@type":"Question","name":"Şebap'ın renk çeşitleri neler?","acceptedAnswer":{"@type":"Answer","text":"Miski, Kürenk, Çakmaklı, Gök ve Arap. Federasyon kriterlerinde ayrıca Abalı Miski ve Abalı Çakmaklı geçiyor."}},{"@type":"Question","name":"Şebap kuşu uçar mı?","acceptedAnswer":{"@type":"Answer","text":"Şebap \"masa kuşu\" olarak anılır. Çelik'e göre Şebap oyun kuşlarından ağır ve uzun kanatlı; orta boyutlu bedeni oyun ve manevra hareketlerini kısıtlıyor; yazar bu yüzden onu bir \"kostüm kuşu\" sayıyor."}}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
@@ -42,15 +45,37 @@
     <ul class="sag"><li><a href="/rehber/">Rehber</a></li><li><a href="/sozluk/">Sözlük</a></li><li><a href="/hakkinda/">Hakkında</a></li><li class="dil"><a href="/en/breeds/sebap/" hreflang="en" lang="en">English</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="sebap" data-irk-veri="/assets/irk3d/veri/sebap.json">
 <section class="sahne irk-bas" aria-label="Giriş">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Form ve süs ırkları</p>
-<h1>Şebap güvercini</h1>
-<span class="etiket">Irk Dosyası · Cilt 1</span>
+<div class="i3d-acilis-izgara">
+  <div class="i3d-acilis-metin">
+    <div class="i3d-ust-bar">
+      <a class="i3d-don-bag i3d-yalniz" href="/guvercinlik/#sebap" data-i3d-don>← Güvercinliğe dön</a>
+      <p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Form ve süs ırkları</p>
+    </div>
+    <h1>Şebap güvercini</h1>
+    <span class="etiket">Irk Dosyası · Cilt 1</span>
+  </div>
+  <div class="i3d-acilis-sahne i3d-yalniz" id="i3d-acilis-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-sebap.webp" width="760" height="760" fetchpriority="high" alt="Şebap güvercini 3D modeli, kendi ahşap tüneğinde">
+    </div>
+  </div>
+  <div class="i3d-acilis-alt">
+    <p class="giris">Şanlıurfa'ya özgü, iri başlı ve kabarık tüylü bir süs güvercini. "Masa kuşu" olarak anılıyor; yarışmalarda federasyonun puan tablosuyla değerlendiriliyor.</p>
+    <div class="i3d-acilis-eylem i3d-yalniz">
+      <span class="i3d-ipucu">Çevir, kuşa dokun</span>
+      <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>Gravürünü gör</a>
+    </div>
+    <p class="i3d-model-not i3d-yalniz">Yapay zekâ ile üretilmiş 3D model; fotoğraf değildir.</p>
+  </div>
+</div>
+<div class="i3d-duvar-bolum" id="gravur-levha">
+<p class="i3d-duvar-baslik i3d-yalniz">Duvardaki gravür</p>
 <figure class="irk-levha">
 <div class="detay-levha">
-  <img src="/assets/g3d/levha-sebap.webp" width="1024" height="1024" fetchpriority="high" alt="Gravür tarzı çizim: krem-beyaz gövdeli, göğsü yumuşak turuncu, kanadı kahverengi pullu, pembe gagalı, açık gözlü, uzun beyaz paçalı bir güvercin otlu zemin üzerinde yandan.">
+  <img src="/assets/g3d/levha-sebap.webp" width="1024" height="1024" loading="lazy" alt="Gravür tarzı çizim: krem-beyaz gövdeli, göğsü yumuşak turuncu, kanadı kahverengi pullu, pembe gagalı, açık gözlü, uzun beyaz paçalı bir güvercin otlu zemin üzerinde yandan.">
   <button type="button" class="detay-nokta" style="left:75.5%;top:23.0%" aria-expanded="false" aria-controls="dn-gaga" aria-label="Gaga: ayrıntıyı aç">1</button>
   <button type="button" class="detay-nokta" style="left:61.5%;top:12.8%" aria-expanded="false" aria-controls="dn-bas" aria-label="Baş ve göz: ayrıntıyı aç">2</button>
   <button type="button" class="detay-nokta" style="left:70.0%;top:46.0%" aria-expanded="false" aria-controls="dn-gogus" aria-label="Göğüs ve boyun: ayrıntıyı aç">3</button>
@@ -60,17 +85,43 @@
 </div>
 </figure>
 <p class="detay-ipucu">Numaralara dokunun: her biri kaynaklı bir ayrıntı açar.</p>
-<ol class="detay-liste" aria-label="Levhadaki noktaların açıklamaları">
-  <li id="dn-gaga" data-n="1" tabindex="-1"><p class="detay-baslik"><strong>Gaga</strong></p><p>Ortalama uzunluk 17,80 mm. Renk çeşide göre değişir: Miski, Kürenk ve Arap'ta canlı pembe; Çakmaklı ve Gök'te mavimsi gri <a href="#k1">[1]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-  <li id="dn-bas" data-n="2" tabindex="-1"><p class="detay-baslik"><strong>Baş ve göz</strong></p><p>Baş iri; baş uzunluğu ve genişliği erkeklerde anlamlı olarak daha büyük <a href="#k1">[1]</a>. Göz Miski ve Çakmaklı'da inciden saman sarısına, Kürenk ve Gök'te kehribar tonunda, Arap'ta inci beyazı <a href="#k1">[1]</a>. Federasyon Miski'de beyaza yakın göz ister ve göze 150 puanın 15'ini ayırır; tepe, perçem ya da bıyık eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-  <li id="dn-gogus" data-n="3" tabindex="-1"><p class="detay-baslik"><strong>Göğüs ve boyun</strong></p><p>Boyun kalın <a href="#k1">[1]</a>. Federasyon Miski'de göğsün kırmızımsı, canlı bir portakal renginde olmasını, erkekte bu rengin ayaklara doğru uzamasını ister; göğüs rengine 20 puan ayrılır. Ensede sarı ya da mor renk eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-  <li id="dn-kanat" data-n="4" tabindex="-1"><p class="detay-baslik"><strong>Kanat ve pul</strong></p><p>Miski'de kanatta koyu, canlı kahverengi, iri ve simetrik pul <a href="#k1">[1]</a>; pula 20 puan ayrılır <a href="#k5">[5]</a>. Kanat teleği formülü kuşların %80,3'ünde 10-1-10 <a href="#k1">[1]</a>. Kanatta ana renk dışında beyazlık ve kanat düşürme eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-  <li id="dn-kuyruk" data-n="5" tabindex="-1"><p class="detay-baslik"><strong>Kuyruk telekleri</strong></p><p>Çoğunda 12 telek (%78,8), aralık 12 ile 14 <a href="#k1">[1]</a>; federasyon kriterinde 16'yı geçen elenir <a href="#k5">[5]</a>. Ortada dörde kadar beyaz telek, yanlarda simetrik renkli telekler; kuyruğun tamamı beyaz olamaz, Arap'ta tamamen siyahtır <a href="#k1">[1]</a>. Çelik kuyruk tarifinde "toka" terimini kullanır <a href="#k1">[1]</a>. Federasyon kuyruğu "ayna" başlığında puanlar; dengeli ayna 10 puan alır <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-  <li id="dn-paca" data-n="6" tabindex="-1"><p class="detay-baslik"><strong>Paça</strong></p><p>Bütün Şebap'larda ayağı örten, yumuşak, kıvrık ve üst üste binen tüyler var. Paça Arap çeşidinde siyah, diğerlerinde beyaz <a href="#k1">[1]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
-</ol>
-<p class="giris">Şanlıurfa'ya özgü, iri başlı ve kabarık tüylü bir süs güvercini. "Masa kuşu" olarak anılıyor; yarışmalarda federasyonun puan tablosuyla değerlendiriliyor.</p>
 <p class="kucuk">Miski çeşidi bir Şebap. Yapay zekâ ile üretilmiş gravür tarzı çizim; fotoğraf değildir.</p>
 <dl class="levha-oyku" aria-label="Levhanın arkasındaki hikâye"><div><dt>Bu levhada ne görüyorsunuz</dt><dd>Miski çeşidi bir Şebap: krem zemin, kanatta koyu kahverengi pul, turuncu göğüs, pembe gaga, ayağı örten beyaz paça. Toprak ve otlar sahnelemedir; kaynaklardan gelmez.</dd></div><div><dt>Hangi kaynağa dayanıyor</dt><dd>Ş1 <a href="#k1">[1]</a>: pul, paça, gaga rengi. F <a href="#k5">[5]</a>: Miski'de kırmızımsı portakal göğüs. Çizim, Şebap anatomi referansımıza göre yapay zekâ ile üretildi (Aralık 2026).</dd></div><div><dt>Neyi düzelttik</dt><dd>Levha Aralık 2026'da yenilendi. Önceki çizimde kuyruğun tamamı açık renkti; yenisinde dış telekler koyu uçlu (Ş1 <a href="#k1">[1]</a>). Açık kalan iki sapma: gaga ucu hafif aşağı dönük; paçanın önünde tırnak uçları görünüyor.</dd></div></dl>
+</div>
+<div class="i3d-tani">
+  <div class="i3d-tani-sahne i3d-yalniz" id="i3d-tani-sahne">
+    <div class="i3d-tani-ust">
+      <span class="i3d-ipucu">Çevir, kuşa dokun</span>
+    </div>
+    <div class="i3d-tani-tuval-cerceve">
+      <div class="i3d-tuval-kap">
+        <img class="i3d-poster" src="/assets/irk3d/acilis-sebap.webp" width="760" height="760" alt="" loading="lazy">
+      </div>
+      <div class="i3d-pin-kat"></div>
+    </div>
+    <div class="i3d-durak-cubuk" role="navigation" aria-label="Bölgeler">
+      <button type="button" class="i3d-durak-ok i3d-durak-once" aria-label="Önceki bölge">‹</button>
+      <div class="i3d-durak-sec-kap">
+        <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+          <span class="i3d-durak-metin" id="i3d-durak-gosterge">Gaga · 1 / 6</span>
+          <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+        </button>
+        <ul class="i3d-durak-liste" role="listbox" aria-label="Bölge listesi" hidden></ul>
+      </div>
+      <button type="button" class="i3d-durak-ok i3d-durak-sonra" aria-label="Sonraki bölge">›</button>
+    </div>
+  </div>
+  <div class="i3d-tani-metin">
+    <ol class="detay-liste" aria-label="Levhadaki noktaların açıklamaları">
+      <li id="dn-gaga" data-n="1" tabindex="-1" class="i3d-aktif"><p class="detay-baslik"><strong>Gaga</strong></p><p>Ortalama uzunluk 17,80 mm. Renk çeşide göre değişir: Miski, Kürenk ve Arap'ta canlı pembe; Çakmaklı ve Gök'te mavimsi gri <a href="#k1">[1]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+      <li id="dn-bas" data-n="2" tabindex="-1"><p class="detay-baslik"><strong>Baş ve göz</strong></p><p>Baş iri; baş uzunluğu ve genişliği erkeklerde anlamlı olarak daha büyük <a href="#k1">[1]</a>. Göz Miski ve Çakmaklı'da inciden saman sarısına, Kürenk ve Gök'te kehribar tonunda, Arap'ta inci beyazı <a href="#k1">[1]</a>. Federasyon Miski'de beyaza yakın göz ister ve göze 150 puanın 15'ini ayırır; tepe, perçem ya da bıyık eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+      <li id="dn-gogus" data-n="3" tabindex="-1"><p class="detay-baslik"><strong>Göğüs ve boyun</strong></p><p>Boyun kalın <a href="#k1">[1]</a>. Federasyon Miski'de göğsün kırmızımsı, canlı bir portakal renginde olmasını, erkekte bu rengin ayaklara doğru uzamasını ister; göğüs rengine 20 puan ayrılır. Ensede sarı ya da mor renk eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+      <li id="dn-kanat" data-n="4" tabindex="-1"><p class="detay-baslik"><strong>Kanat ve pul</strong></p><p>Miski'de kanatta koyu, canlı kahverengi, iri ve simetrik pul <a href="#k1">[1]</a>; pula 20 puan ayrılır <a href="#k5">[5]</a>. Kanat teleği formülü kuşların %80,3'ünde 10-1-10 <a href="#k1">[1]</a>. Kanatta ana renk dışında beyazlık ve kanat düşürme eleme sebebidir <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+      <li id="dn-kuyruk" data-n="5" tabindex="-1"><p class="detay-baslik"><strong>Kuyruk telekleri</strong></p><p>Çoğunda 12 telek (%78,8), aralık 12 ile 14 <a href="#k1">[1]</a>; federasyon kriterinde 16'yı geçen elenir <a href="#k5">[5]</a>. Ortada dörde kadar beyaz telek, yanlarda simetrik renkli telekler; kuyruğun tamamı beyaz olamaz, Arap'ta tamamen siyahtır <a href="#k1">[1]</a>. Çelik kuyruk tarifinde "toka" terimini kullanır <a href="#k1">[1]</a>. Federasyon kuyruğu "ayna" başlığında puanlar; dengeli ayna 10 puan alır <a href="#k5">[5]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+      <li id="dn-paca" data-n="6" tabindex="-1"><p class="detay-baslik"><strong>Paça</strong></p><p>Bütün Şebap'larda ayağı örten, yumuşak, kıvrık ve üst üste binen tüyler var. Paça Arap çeşidinde siyah, diğerlerinde beyaz <a href="#k1">[1]</a>.</p><button type="button" class="detay-kapat">Kapat</button></li>
+    </ol>
+  </div>
+</div>
 </div>
 </section>
 
@@ -92,6 +143,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-sebap.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>Tarih: taklacı ailesinden podyuma</h2>
 <p>Şebap'ın hikâyesi Şanlıurfa'da başlıyor. Araştırmacılar onu bu bölgeye özgü bir ırk olarak tanımlıyor ve kentte güvercin beslemenin kuşaktan kuşağa aktarılan bir gelenek olduğunu vurguluyor. Şanlıurfa'da güvercin meraklılarının sayısı yüksek; kentte güvercin sergilerinin ve alım satımının yapıldığı yerler var <a href="#k1">[1]</a>. Bilimsel makalelerde Şanlıurfa'nın güvercinin evcilleştirildiği merkezlerden biri olarak anıldığı da sık sık aktarılıyor <a href="#k2">[2]</a> <a href="#k4">[4]</a>. Bu, makalelerin aktardığı bir görüş; kesin bir arkeolojik tespit değil. Kentte güvercinler bilimsel olarak da ölçülüyor: 2022'de Şanlıurfa'nın yapışan taklacıları <a href="#k4">[4]</a>, bir yıl sonra da Şebap incelendi <a href="#k1">[1]</a>.</p>
 <p>Renk ve beden bakımından Şebap, Türk taklacısına çok benziyor. Çelik'in 2023 tarihli çalışmasına göre ırk bir noktada taklacılardan ayrışmış ve yaklaşık bir asırdır kendi özelliklerini koruyor <a href="#k1">[1]</a>. Takla adıyla bilinen kuşlar farklı yörelerde Mardin, oyun kuşu ya da damcı diye de anılıyor. Savaş ve Erdem bu kuşların oyununu üç öğeyle anlatıyor: 25 ile 30 derecelik dalış, takla ve "fişekleme" <a href="#k3">[3]</a>.</p>
@@ -246,6 +298,7 @@
   <li><a href="/irklar/urfa-taklacisi/">Urfa taklacısı</a></li>
   <li><a href="/irklar/iskenderun/">İskenderun</a></li>
 </ul>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/guvercinlik/#sebap" data-i3d-don>Güvercinliğe dön</a></p>
 <p class="dugme-satir"><a class="dugme" href="/fasikul/">Şebap ve Mısıri: ücretsiz PDF fasikül</a></p>
 <p class="dugme-satir"><a href="/irklar/">Tüm ırklar için Irk Atlası</a></p>
 </section>

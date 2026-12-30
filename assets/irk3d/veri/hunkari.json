@@ -12,7 +12,7 @@
   },
   "acilis": {
     "yaw": 0.62,
-    "hedef": [0.0, 0.33, 0.0],
+    "hedef": [0.0, 0.34, 0.0],
     "mesafe": 2.38,
     "yukseklik": 0.08
   },
@@ -23,9 +23,9 @@
       "ad": "Gül",
       "secici": "[data-durak='gul']",
       "yaw": 0.42,
-      "hedef": [0.0, 0.54, 0.28],
-      "mesafe": 1.12,
-      "yukseklik": 0.04
+      "hedef": [0.0, 0.61, 0.27],
+      "mesafe": 0.90,
+      "yukseklik": 0.02
     },
     {
       "id": "tepe",
@@ -35,7 +35,7 @@
       "yaw": 1.48,
       "hedef": [0.0, 0.78, 0.20],
       "mesafe": 0.78,
-      "yukseklik": 0.05
+      "yukseklik": 0.04
     },
     {
       "id": "bas-gaga",
@@ -43,8 +43,8 @@
       "ad": "Baş ve gaga",
       "secici": "[data-durak='bas-gaga']",
       "yaw": 1.05,
-      "hedef": [0.0, 0.72, 0.31],
-      "mesafe": 0.80,
+      "hedef": [0.0, 0.73, 0.30],
+      "mesafe": 0.78,
       "yukseklik": 0.02
     },
     {
@@ -53,8 +53,8 @@
       "ad": "Göz",
       "secici": "[data-durak='goz']",
       "yaw": 1.30,
-      "hedef": [0.0, 0.74, 0.28],
-      "mesafe": 0.64,
+      "hedef": [0.0, 0.75, 0.28],
+      "mesafe": 0.62,
       "yukseklik": 0.02
     },
     {
@@ -63,9 +63,9 @@
       "ad": "Gövde ve duruş",
       "secici": "[data-durak='govde-durus']",
       "yaw": 1.05,
-      "hedef": [0.0, 0.38, -0.02],
-      "mesafe": 2.18,
-      "yukseklik": 0.06
+      "hedef": [0.0, 0.34, -0.02],
+      "mesafe": 2.34,
+      "yukseklik": 0.08
     },
     {
       "id": "kanat-kuyruk",
@@ -73,9 +73,9 @@
       "ad": "Kanat ve kuyruk",
       "secici": "[data-durak='kanat-kuyruk']",
       "yaw": 1.62,
-      "hedef": [0.0, 0.27, -0.15],
-      "mesafe": 1.54,
-      "yukseklik": 0.10
+      "hedef": [0.0, 0.34, -0.08],
+      "mesafe": 2.26,
+      "yukseklik": 0.09
     },
     {
       "id": "paca-tirnak",
@@ -83,9 +83,9 @@
       "ad": "Paça ve tırnak",
       "secici": "[data-durak='paca-tirnak']",
       "yaw": 0.56,
-      "hedef": [0.0, 0.11, 0.06],
-      "mesafe": 1.14,
-      "yukseklik": 0.14
+      "hedef": [0.0, 0.08, 0.04],
+      "mesafe": 1.50,
+      "yukseklik": 0.20
     }
   ],
   "ilgiliDirek": {

@@ -5,48 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hangi güvercin ırkısın? | Güvercin Atlası</title>
 <meta name="description" content="Yedi kısa soruya cevap ver, Türkiye'nin yerli güvercin ırklarından hangisine benzediğini öğren. Veri toplanmaz, çerez yok.">
-<meta name="theme-color" content="#F4EBDC">
+<meta name="theme-color" content="#F7EEDE">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/jost-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=30ara2">
 <style>
-.test{width:min(36.75rem,100% - 2*var(--pay,24px));margin:0 auto;padding:32px 0 72px}
-.test h1{color:var(--kemik);font-size:34px;line-height:38px;letter-spacing:.02em;text-align:center;margin:12px 0 0}
+.test{width:min(37.5rem,100% - 2*var(--pay,24px));margin:0 auto;padding:32px 0 72px}
+.test h1{color:var(--kemik);font-size:34px;line-height:42px;letter-spacing:.01em;font-variation-settings:"opsz" 11;text-align:center;margin:12px 0 0;text-wrap:balance}
 .test .orta{text-align:center}
 .test .giris{max-width:var(--olcu);margin:20px auto 28px;text-align:center}
-.test .kucuk{font-style:italic;font-size:14px;line-height:20px;color:var(--gumus)}
+.test .kucuk{font-style:italic;font-size:16px;line-height:23px;color:var(--gumus)}
 .ilerleme{display:flex;gap:6px;margin:8px 0 24px}
 .ilerleme i{flex:1;height:4px;background:var(--cizgi)}
 .ilerleme i.tam{background:var(--kemik)}
 .ilerleme i.su{background:var(--kirmizi)}
-.sayac{font:500 12px/16px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);margin:0}
-.soru{font:700 24px/30px var(--levha);letter-spacing:.02em;text-transform:none;color:var(--kemik);margin:10px 0 22px}
-.sik{display:block;width:100%;text-align:left;background:var(--gece-isik);color:var(--kemik-koyu);border:1px solid var(--kul);padding:16px 18px;margin:0 0 12px;font:400 18px/26px var(--metin);cursor:pointer;min-height:56px;transition:background .15s,border-color .15s}
+.sayac{font:550 13.5px/18px var(--levha);letter-spacing:.09em;text-transform:uppercase;font-variant-numeric:lining-nums tabular-nums;color:var(--gumus);margin:0}
+.soru{font-family:var(--baslik);font-weight:640;font-size:24px;line-height:30px;font-optical-sizing:none;font-variation-settings:"opsz" 6;letter-spacing:.01em;text-transform:none;color:var(--kemik);margin:10px 0 22px}
+.sik{display:block;width:100%;text-align:left;background:var(--gece-isik);color:var(--kemik-koyu);border:1px solid var(--kul);padding:16px 18px;margin:0 0 12px;font:420 20px/28px var(--metin);cursor:pointer;min-height:56px;transition:background .15s,border-color .15s}
 .sik:hover{border-color:var(--kemik)}
 .sik:active,.sik[aria-pressed=true]{background:var(--kemik);color:var(--kagit-acik);border-color:var(--kemik)}
-.geri{background:none;border:0;padding:12px 0;font:500 12px/16px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);cursor:pointer}
+.geri{background:none;border:0;padding:12px 0;font:550 13.5px/18px var(--levha);letter-spacing:.09em;text-transform:uppercase;color:var(--gumus);cursor:pointer}
 .geri:hover{color:var(--kemik)}
 .geri[hidden]{display:none}
 .dugme{background:transparent;cursor:pointer;font-family:var(--levha)}
-.dugme.dolu{background:var(--kemik);color:var(--kagit-acik)}
-.dugme.dolu:hover{background:var(--kirmizi);border-color:var(--kirmizi)}
+.dugme.dolu{background:var(--kemik);color:var(--gece)}
+.dugme.dolu:hover{background:var(--gece);color:var(--kemik);border-color:var(--kemik)}
 .sonuc-kart{background:var(--gece-isik);border:2px solid var(--kemik);outline:1px solid var(--kemik);outline-offset:6px;margin:12px 6px 0;padding:0 0 24px;text-align:center}
 .sonuc-kart img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--gece);border-bottom:1px solid var(--kul)}
 .sonuc-kart .etiket{margin-top:22px}
-.sonuc-kart h2{font-size:32px;line-height:36px;letter-spacing:.03em;color:var(--kemik);margin:12px 18px 6px}
-.sonuc-kart .yer{font:500 12px/18px var(--levha);letter-spacing:.14em;text-transform:uppercase;color:var(--gumus);margin:0 18px 16px}
+.sonuc-kart h2{font-family:var(--metin);font-style:italic;font-weight:500;font-variation-settings:normal;text-transform:none;letter-spacing:0;font-size:34px;line-height:40px;color:var(--kemik);margin:12px 18px 6px}
+.sonuc-kart .yer{font:550 13.5px/18px var(--levha);letter-spacing:.09em;text-transform:uppercase;color:var(--gumus);margin:0 18px 16px}
 .sonuc-kart p.ozet{margin:0 22px 12px;text-align:left}
 .sonuc-kart .kaynak{margin:0 22px;text-align:left}
 .eylem{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
 .eylem .dugme{flex:1 1 200px;text-align:center}
-.durum{min-height:24px;text-align:center;margin:16px 0 0;font-size:15px;color:var(--gumus)}
+.durum{min-height:24px;text-align:center;margin:16px 0 0;font-size:17px;color:var(--gumus)}
 .tekrar{text-align:center;margin:20px 0 0}
 .gizli{position:absolute;left:-9999px}
 .not{border-top:1px solid var(--cizgi);margin-top:40px;padding-top:16px}
 [tabindex="-1"]:focus,[tabindex="-1"]:focus-visible{outline:none}
 [hidden]{display:none!important}
-@media (min-width:768px){.test{padding-top:56px}.test h1{font-size:44px;line-height:48px}.soru{font-size:28px;line-height:34px}.sonuc-kart{margin-inline:0}}
+@media (min-width:768px){.test{padding-top:56px}.test h1{font-size:44px;line-height:54px}.soru{font-size:28px;line-height:34px}.sonuc-kart{margin-inline:0}}
 </style>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
@@ -55,7 +56,7 @@
 <header class="ust">
   <nav class="menu" aria-label="Ana menü">
     <ul class="sol"><li class="ev"><a href="/">Ana sayfa</a></li><li><a href="/irklar/">Irk Atlası</a></li><li><a href="/levhalar/">Levhalar</a></li></ul>
-    <a class="logo" href="/">Güvercin Atlası</a>
+    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="/rehber/">Rehber</a></li><li><a href="/sozluk/">Sözlük</a></li><li><a href="/hakkinda/">Hakkında</a></li></ul>
   </nav>
 </header>
@@ -176,39 +177,39 @@ function sar(ctx,text,x,y,w,lh,maxLines){
   return y+lines.length*lh;
 }
 function kartCiz(){
-  return Promise.all([document.fonts.load('700 40px Jost'),document.fonts.load('500 20px Jost'),document.fonts.load('400 30px "Source Serif 4"')].map(function(p){return p.catch(function(){})})).then(function(){
+  return Promise.all([document.fonts.load('650 40px "Bodoni Moda"'),document.fonts.load('550 24px "EB Garamond"'),document.fonts.load('italic 500 64px "EB Garamond"'),document.fonts.load('420 32px "EB Garamond"')].map(function(p){return p.catch(function(){})})).then(function(){
     return new Promise(function(res,rej){
       var b=B[sonucId],img=new Image();
       img.onload=function(){
         var W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d");
-        var SANS='Jost,"Jost yedek",Arial,sans-serif',SERIF='"Source Serif 4",Georgia,serif';
-        x.fillStyle="#F4EBDC";x.fillRect(0,0,W,H);
-        x.strokeStyle="#2A2119";x.lineWidth=4;x.strokeRect(30,30,W-60,H-60);x.lineWidth=1.5;x.strokeRect(44,44,W-88,H-88);
-        x.textAlign="center";x.fillStyle="#6B5B4B";x.font="500 26px "+SANS;
-        if("letterSpacing" in x)x.letterSpacing="5px";
+        var UI='"EB Garamond",Georgia,"Times New Roman",serif',SERIF='"EB Garamond",Georgia,"Times New Roman",serif';
+        x.fillStyle="#F7EEDE";x.fillRect(0,0,W,H);
+        x.strokeStyle="#1C1814";x.lineWidth=4;x.strokeRect(30,30,W-60,H-60);x.lineWidth=1.5;x.strokeRect(44,44,W-88,H-88);
+        x.textAlign="center";x.fillStyle="#59544D";x.font="550 26px "+UI;
+        if("letterSpacing" in x)x.letterSpacing="3px";
         x.fillText("HANGİ GÜVERCİN IRKISIN?",W/2,106);
-        var bx=150,by=136,bs=780;
-        x.fillStyle="#FBF5E8";x.fillRect(bx,by,bs,bs);
+        var bx=170,by=136,bs=740;
+        x.fillStyle="#F7EEDE";x.fillRect(bx,by,bs,bs);
         var sc=Math.min(bs/img.naturalWidth,bs/img.naturalHeight),dw=img.naturalWidth*sc,dh=img.naturalHeight*sc;
         x.drawImage(img,bx+(bs-dw)/2,by+(bs-dh)/2,dw,dh);
-        x.strokeStyle="#2A2119";x.lineWidth=3;x.strokeRect(bx,by,bs,bs);
+        x.strokeStyle="#1C1814";x.lineWidth=3;x.strokeRect(bx,by,bs,bs);
         if("letterSpacing" in x)x.letterSpacing="0px";
-        x.fillStyle="#C41E26";x.fillRect(W/2-90,by+bs+34,180,38);
-        x.fillStyle="#FBF5E8";x.font="500 22px "+SANS;if("letterSpacing" in x)x.letterSpacing="4px";
+        x.fillStyle="#1C1814";x.font="550 22px "+UI;if("letterSpacing" in x)x.letterSpacing="2.5px";
         x.fillText("BENİM IRKIM",W/2,by+bs+61);
-        if("letterSpacing" in x)x.letterSpacing="1px";
-        x.fillStyle="#2A2119";var fs=64;x.font="700 "+fs+"px "+SANS;
-        while(x.measureText(b.ad.toUpperCase()).width>W-160&&fs>36){fs-=2;x.font="700 "+fs+"px "+SANS}
-        x.fillText(b.ad.toUpperCase(),W/2,by+bs+150);
-        if("letterSpacing" in x)x.letterSpacing="3px";
-        x.fillStyle="#6B5B4B";x.font="500 24px "+SANS;
-        var yer=("MEMLEKETİ: "+b.yer).toUpperCase();
+        x.fillStyle="#96201C";x.fillRect(W/2-28,by+bs+74,56,4);
+        if("letterSpacing" in x)x.letterSpacing="0px";
+        x.fillStyle="#1C1814";var fs=68;x.font="italic 500 "+fs+"px "+SERIF;
+        while(x.measureText(b.ad).width>W-160&&fs>38){fs-=2;x.font="italic 500 "+fs+"px "+SERIF}
+        x.fillText(b.ad,W/2,by+bs+150);
+        if("letterSpacing" in x)x.letterSpacing="2.5px";
+        x.fillStyle="#59544D";x.font="550 24px "+UI;
+        var yer=("MEMLEKETİ: "+b.yer).toLocaleUpperCase("tr");
         while(x.measureText(yer).width>W-140&&yer.length>10)yer=yer.slice(0,-2);
         x.fillText(yer,W/2,by+bs+196);
         if("letterSpacing" in x)x.letterSpacing="0px";
-        x.fillStyle="#3A2F25";x.font="400 28px "+SERIF;
-        sar(x,b.txt,W/2,by+bs+250,W-200,38,3);
-        x.fillStyle="#6B5B4B";x.font="500 24px "+SANS;if("letterSpacing" in x)x.letterSpacing="4px";
+        x.fillStyle="#1C1814";x.font="420 32px "+SERIF;
+        sar(x,b.txt,W/2,by+bs+250,W-200,42,3);
+        x.fillStyle="#59544D";x.font="550 24px "+UI;if("letterSpacing" in x)x.letterSpacing="3px";
         x.fillText("GUVERCINATLASI.COM",W/2,H-70);
         c.toBlob(function(bl){bl?res(bl):rej(new Error("png"))},"image/png");
       };

@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Güvercinlik: 3D Türk güvercin ırkları ve ücretsiz atlas kitaplığı | Güvercin Atlası</title>
+<meta name="description" content="On üç Türk güvercin ırkı tek ahşap güvercinlik direğinde; alt katında ücretsiz PDF atlasların durduğu sekizgen kümes kitaplık ve yem avlusu.">
+<link rel="canonical" href="https://guvercinatlasi.com/guvercinlik/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Güvercin Atlası">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Güvercinlik: 3D Türk güvercin ırkları ve ücretsiz atlas kitaplığı | Güvercin Atlası">
+<meta property="og:description" content="On üç Türk güvercin ırkı tek ahşap güvercinlik direğinde; alt katında ücretsiz PDF atlasların durduğu sekizgen kümes kitaplık ve yem avlusu.">
+<meta property="og:url" content="https://guvercinatlasi.com/guvercinlik/">
+<meta property="og:image" content="https://guvercinatlasi.com/assets/img/og-guvercinlik.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7EEDE">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/guvercinlik/">
+<link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/guvercinlik/">
+<link rel="preload" href="./fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./stil.css">
+<script>
+(()=>{
+  const c = navigator.connection;
+  const tasarruf = !!(c && (c.saveData || /2g|3g/.test(c.effectiveType || "")));
+  const azalt = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const v = document.createElement("canvas");
+  let gl = null;
+  try { gl = v.getContext("webgl2") || v.getContext("webgl"); } catch (e) {}
+  const p = new URLSearchParams(location.search);
+  const gorunum = p.get("gorunum") === "gravur" ? "gravur" : "renk";
+  document.documentElement.dataset.gorunum = gorunum;
+  if (!tasarruf && !azalt && gl) {
+    document.documentElement.classList.add("gv-3d");
+  } else {
+    document.documentElement.classList.add("gv-duz");
+  }
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<header class="ust">
+  <nav class="menu" aria-label="Ana menü">
+    <ul class="sol">
+      <li class="ev"><a href="/">Ana sayfa</a></li>
+      <li><a href="/irklar/">Irk Atlası</a></li>
+      <li><a href="/levhalar/">Levhalar</a></li>
+    </ul>
+    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="./marka/GA_logo_kucuk_ikisatir_acik.svg"><img src="./marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="3000" height="491"></picture></a>
+    <ul class="sag">
+      <li><a href="/rehber/">Rehber</a></li>
+      <li><a href="/sozluk/">Sözlük</a></li>
+      <li><a href="/hakkinda/">Hakkında</a></li>
+      <li class="dil"><a href="/en/breeds/" hreflang="en" lang="en">English</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="icerik">
+  <!-- 1. & 2. BÖLÜM: AYNI DİREK — ÜST KAT (DİREK VE KUŞLAR) + ALT KAT (KÜMES KİTAPLIK) -->
+  <div class="direk-kitaplik-sarici" id="direk-kitaplik-sarici">
+    <div class="direk-sahne" id="direk-sahne">
+      <canvas id="direk-tuval" aria-label="13 Türk güvercin ırkının yer aldığı dönen ahşap güvercinlik direği ve alt katında sekizgen kümes kitaplık" tabindex="0"></canvas>
+
+      <!-- Üst kat başlığı -->
+      <div class="direk-baslik" id="direk-baslik">
+        <span class="etiket">Yazılı atlas</span>
+        <h1>Güvercin Atlası</h1>
+        <p class="giris">Türkiye&#x27;nin güvercin ırklarını, yalnızca kaynağı gösterilebilen bilgilerle, sade bir dille anlatıyoruz.</p>
+      </div>
+
+      <!-- Alt kat (kitaplık) başlığı -->
+      <div class="kitaplik-baslik" id="kitaplik-baslik" aria-hidden="true">
+        <span class="etiket">Kümes Kitaplık</span>
+        <h2>Raftan ücretsiz atlasını al</h2>
+        <p class="giris">Direğin alt katındaki sekizgen kuş evi; her kemerli yuva gözü bir atlas rafı.</p>
+      </div>
+
+      <div class="gorunum-sec" role="group" aria-label="Görünüm seçimi">
+        <a href="?gorunum=renk" class="gorunum-bag" data-mod="renk">Renkli</a>
+        <a href="?gorunum=gravur" class="gorunum-bag" data-mod="gravur">Gravür</a>
+      </div>
+
+      <!-- Üst kat alt kontrol çubuğu -->
+      <div class="direk-altbar" id="direk-altbar">
+        <div class="direk-denetim">
+          <button type="button" class="yon-dugme" id="onceki-kus" aria-label="Önceki ırka döndür">Önceki</button>
+          <button type="button" class="aktif-kus" id="aktif-kus" aria-live="polite">
+            <span class="aktif-no" id="aktif-no">01 / 13</span>
+            <span class="aktif-ad" id="aktif-ad">Hünkâri güvercini</span>
+          </button>
+          <button type="button" class="yon-dugme" id="sonraki-kus" aria-label="Sonraki ırka döndür">Sonraki</button>
+        </div>
+        <p class="direk-ipucu"><span class="ipucu-masaustu">Sürükle, kaydır veya ok tuşlarıyla çevir · Enter ile seç</span><span class="ipucu-telefon">Çevir, kuşa dokun</span></p>
+      </div>
+
+      <!-- Alt kat (kitaplık) alt kontrol çubuğu -->
+      <div class="kitaplik-altbar" id="kitaplik-altbar" aria-hidden="true">
+        <div class="direk-denetim kitaplik-denetim">
+          <button type="button" class="yon-dugme" id="kitap-onceki-yuz" aria-label="Önceki yüze döndür">Önceki</button>
+          <button type="button" class="aktif-kus" id="kitap-aktif-goz" aria-live="polite">
+            <span class="aktif-no" id="kitap-aktif-no">YÜZ 01 / 08 · ÜST GÖZ</span>
+            <span class="aktif-ad" id="kitap-aktif-ad">Fasikül 1: Şebap ve Mısıri</span>
+          </button>
+          <button type="button" class="yon-dugme" id="kitap-sonraki-yuz" aria-label="Sonraki yüze döndür">Sonraki</button>
+        </div>
+        <div class="kitaplik-satir-sec" role="group" aria-label="Sıra seçimi">
+          <button type="button" class="satir-btn etkin" id="kitap-ust-btn" data-sira="0">Üst sıra</button>
+          <button type="button" class="satir-btn" id="kitap-alt-btn" data-sira="1">Alt sıra</button>
+        </div>
+        <p class="direk-ipucu">Sürükle veya ok tuşlarıyla çevir · Yukarı/Aşağı göz seç · Enter al · Esc rafa koy</p>
+      </div>
+
+      <!-- Benim atlaslarım cebi -->
+      <div class="cep-sarici" id="cep-sarici" aria-hidden="true">
+        <button type="button" class="cep-dugme" id="cep-dugme" aria-expanded="false" aria-controls="cep-panel">
+          <span class="cep-baslik">Benim atlaslarım</span>
+          <span class="cep-sayi" id="cep-sayi">0</span>
+        </button>
+        <div class="cep-panel" id="cep-panel" hidden>
+          <p class="cep-bos" id="cep-bos">Henüz indirilen atlas yok. Raftan bir kitap alıp ücretsiz indirebilirsin.</p>
+          <ul class="cep-liste" id="cep-liste"></ul>
+        </div>
+      </div>
+
+      <!-- Seçili ırk kâğıt perdesi (direk) -->
+      <aside class="irk-perde" id="irk-perde" aria-hidden="true" aria-labelledby="perde-baslik">
+        <div class="irk-perde-ic">
+          <div class="perde-ust">
+            <span class="perde-no" id="perde-no">01 / 13</span>
+            <button type="button" class="perde-geri" id="perde-geri">Geri dön</button>
+          </div>
+          <h2 id="perde-baslik">Hünkâri güvercini</h2>
+          <p class="perde-cumle" id="perde-cumle">Göğsünde tüyden bir gül, başının arkasında sivri bir tepe, ayaklarında gür bir paça.</p>
+          <div class="perde-eylem">
+            <a class="dugme kanal" id="perde-bag" href="/irklar/hunkari/">Irk sayfasını aç</a>
+            <button type="button" class="dugme" id="perde-kapat">Direğe dön</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Raftan alınan kitap kartı (elde / kapak açık) -->
+      <aside class="kitap-kart" id="kitap-kart" aria-hidden="true" aria-labelledby="kitap-kart-baslik">
+        <div class="kitap-kart-ust">
+          <span class="perde-no" id="kitap-kart-tur">ÜCRETSİZ PDF</span>
+          <button type="button" class="perde-geri" id="kitap-rafa-ust">Rafa koy</button>
+        </div>
+        <h3 id="kitap-kart-baslik">Fasikül 1: Şebap ve Mısıri</h3>
+        <p class="kitap-kart-meta" id="kitap-kart-meta"></p>
+        <div class="kitap-sayfa-denetim" id="kitap-sayfa-denetim">
+          <button type="button" class="dugme kitap-kapak-btn" id="kitap-kapak-btn">Kapağı aç</button>
+          <div class="kitap-sayfa-oklar" id="kitap-sayfa-oklar" hidden>
+            <button type="button" class="yon-dugme" id="kitap-sayfa-onceki" aria-label="Önceki sayfa">Önceki</button>
+            <span class="kitap-sayfa-bilgi" id="kitap-sayfa-bilgi">1 / 3</span>
+            <button type="button" class="yon-dugme" id="kitap-sayfa-sonraki" aria-label="Sonraki sayfa">Sonraki</button>
+          </div>
+        </div>
+        <p class="kitap-kart-not" id="kitap-kart-not">Sürükleyerek elinde çevir · kapağı açıp sayfaları incele.</p>
+        <div class="perde-eylem">
+          <a class="dugme kanal" id="kitap-indir-bag" href="/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf" download>Ücretsiz indir</a>
+          <button type="button" class="dugme" id="kitap-rafa-btn">Rafa koy</button>
+        </div>
+      </aside>
+
+      <!-- Hazır olmayan atlas (yumurtalı göz) ve boş yuva kartı -->
+      <aside class="yumurta-kart" id="yumurta-kart" aria-hidden="true" aria-labelledby="yumurta-kart-baslik">
+        <div class="kitap-kart-ust">
+          <span class="perde-no" id="yumurta-kart-etiket">YUVA GÖZÜ</span>
+          <button type="button" class="perde-geri" id="yumurta-kapat-ust">Kapat</button>
+        </div>
+        <h3 id="yumurta-kart-baslik"></h3>
+        <p class="perde-cumle" id="yumurta-kart-metin"></p>
+        <div class="perde-eylem">
+          <a class="dugme kanal" id="yumurta-irk-bag" href="/irklar/">Irk sayfasını aç</a>
+          <button type="button" class="dugme" id="yumurta-kapat-btn">Rafa dön</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Kaydırma izleri (Bölüm 1: direk ve kuşlar -> Bölüm 2: kitaplık) -->
+    <section class="direk-bolum" id="direk-bolum" aria-label="Güvercinlik direği"></section>
+    <section class="kitaplik-bolum" id="kitaplik-bolum" aria-label="Kümes kitaplık"></section>
+  </div>
+
+  <!-- 3. BÖLÜM: YEM AVLUSU (fizik yalnız yaklaşınca yüklenir) -->
+  <section class="yem-bolum" id="yem-avlusu" aria-labelledby="yem-baslik">
+    <div class="yem-ust">
+      <p class="yem-etiket">Avlu</p>
+      <h2 id="yem-baslik">Yem avlusu</h2>
+      <p class="yem-aciklama">Tut, sürükle, bırak.</p>
+    </div>
+    <div class="yem-cerceve" id="yem-cerceve">
+      <canvas id="yem-tuval" aria-label="Yem avlusu"></canvas>
+      <div class="yem-arac">
+        <button type="button" class="dugme yem-serp" id="yem-serp">Yeniden serp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BÖLÜM: DİP — DÜZ HTML ATLAS LİSTESİ (JS'siz doğrudan indirme) + IRK DİZİNİ -->
+  <section class="oda bolum atlas-duz-bolum" id="atlas-dizini" data-no="KİTAPLIK" aria-labelledby="atlas-dizin-baslik">
+    <h2 id="atlas-dizin-baslik">Ücretsiz Atlaslar</h2>
+    <ul class="atlas-duz-izgara">
+      <li class="atlas-duz-kart hazir" id="atlas-liste-fasikul-1">
+        <figure class="atlas-duz-kapak">
+          <img src="/assets/img/fasikul1-kapak.webp" width="640" height="800" loading="lazy" alt="Fasikül 1: Şebap ve Mısıri kapağı">
+        </figure>
+        <div class="atlas-duz-metin">
+          <span class="dizin-no">Ücretsiz PDF</span>
+          <h3>Fasikül 1: Şebap ve Mısıri</h3>
+          <p class="atlas-duz-meta">26 sayfa · 7,3 MB</p>
+          <div class="atlas-duz-eylem">
+            <a class="dugme kanal" href="/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf" download>Ücretsiz indir</a>
+            <a class="dugme" href="/fasikul/">Sayfayı aç</a>
+          </div>
+        </div>
+      </li>
+      <li class="atlas-duz-kart hazir" id="atlas-liste-tuy-rengi-karti">
+        <figure class="atlas-duz-kapak">
+          <img src="/assets/img/tuy-rengi-karti-s1.webp" width="640" height="800" loading="lazy" alt="Tüy Rengi Kartı kapağı">
+        </figure>
+        <div class="atlas-duz-metin">
+          <span class="dizin-no">Ücretsiz PDF</span>
+          <h3>Tüy Rengi Kartı</h3>
+          <p class="atlas-duz-meta">2 sayfa · 1,4 MB</p>
+          <div class="atlas-duz-eylem">
+            <a class="dugme kanal" href="/assets/indir/GuvercinAtlasi_TuyRengiKarti_A4.pdf" download>Ücretsiz indir</a>
+            <a class="dugme" href="/tuy-rengi-karti/">Sayfayı aç</a>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <h3 class="atlas-bekleyen-baslik">Hazırlanan ırk atlasları</h3>
+    <ul class="atlas-bekleyen-liste">
+      <li class="atlas-bekleyen-oge"><a href="/irklar/hunkari/"><strong>Hünkâri</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/sebap/"><strong>Şebap</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/mardin-takla/"><strong>Mardin Takla</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/misiri/"><strong>Mısıri</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/adana-dalicisi/"><strong>Adana Dalıcısı</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/ankut/"><strong>Ankut</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/iskenderun/"><strong>İskenderun</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/kelebek/"><strong>Kelebek</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/tavuskuyruk/"><strong>Tavuskuyruk</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/ankara-taklacisi/"><strong>Ankara Taklacısı</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/bursa-oynari/"><strong>Bursa Oynarı</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/urfa-taklacisi/"><strong>Urfa Taklacısı</strong><span>atlası hazırlanıyor</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/irklar/sivas-taklacisi/"><strong>Sivas Taklacısı</strong><span>atlası hazırlanıyor</span></a></li>
+    </ul>
+  </section>
+
+  <section class="oda bolum dizin-bolum" id="irk-dizini" data-no="13 IRK" aria-labelledby="dizin-baslik">
+    <h2 id="dizin-baslik">Irk Atlası</h2>
+    <ul class="dizin-izgara">
+      <li class="dizin-kart" id="liste-hunkari">
+        <a class="dizin-bag" href="/irklar/hunkari/">
+          <figure class="dizin-plaka">
+            <img src="./plaka-hunkari.webp" width="640" height="800" loading="lazy" alt="Hünkâri güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">01</span>
+            <h3>Hünkâri güvercini</h3>
+            <p>Göğsünde tüyden bir gül, başının arkasında sivri bir tepe, ayaklarında gür bir paça.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-sebap">
+        <a class="dizin-bag" href="/irklar/sebap/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-sebap.webp" width="640" height="800" loading="lazy" alt="Şebap güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">02</span>
+            <h3>Şebap güvercini</h3>
+            <p>Şanlıurfa&#x27;ya özgü, iri başlı ve kabarık tüylü bir süs güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-mardin-takla">
+        <a class="dizin-bag" href="/irklar/mardin-takla/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-mardin-takla.webp" width="640" height="800" loading="lazy" alt="Mardin (Takla) güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">03</span>
+            <h3>Mardin (Takla) güvercini</h3>
+            <p>Türkiye&#x27;nin hemen her yerinde yetiştirilen, kümesine dalıp takla atarak yeniden göğe fırlayan bir oyun güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-misiri">
+        <a class="dizin-bag" href="/irklar/misiri/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-misiri.webp" width="640" height="800" loading="lazy" alt="Mısıri güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">04</span>
+            <h3>Mısıri güvercini</h3>
+            <p>İstanbul ve çevresinde uzun zamandır yetiştirilen küçük ve narin bir süs güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-adana-dalicisi">
+        <a class="dizin-bag" href="/irklar/adana-dalicisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-adana-dalicisi.webp" width="640" height="800" loading="lazy" alt="Adana dalıcısı gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">05</span>
+            <h3>Adana dalıcısı</h3>
+            <p>Çukurova&#x27;nın gerdanlı dalıcısı.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-ankut">
+        <a class="dizin-bag" href="/irklar/ankut/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-ankut.webp" width="640" height="800" loading="lazy" alt="Angut (Ankut) güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">06</span>
+            <h3>Angut (Ankut) güvercini</h3>
+            <p>Başının arkasında kulaktan kulağa uzanan dik tüylü bir tepe taşıyan, düz renkli, orta boylu bir güvercin.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-iskenderun">
+        <a class="dizin-bag" href="/irklar/iskenderun/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-iskenderun.webp" width="640" height="800" loading="lazy" alt="İskenderun güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">07</span>
+            <h3>İskenderun güvercini</h3>
+            <p>Adını Akdeniz kıyısındaki bir liman kentinden alan, iri ve uzun boyunlu bir güvercin.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-kelebek">
+        <a class="dizin-bag" href="/irklar/kelebek/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-kelebek.webp" width="640" height="800" loading="lazy" alt="Kelebek güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">08</span>
+            <h3>Kelebek güvercini</h3>
+            <p>Uçarken gagasından kuyruğuna uzanan eksen etrafında kendi çevresinde dönen bir Anadolu güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-tavuskuyruk">
+        <a class="dizin-bag" href="/irklar/tavuskuyruk/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-tavuskuyruk.webp" width="640" height="800" loading="lazy" alt="Tavuskuyruk güvercini gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">09</span>
+            <h3>Tavuskuyruk güvercini</h3>
+            <p>Yılmaz ve Boz&#x27;un 2012 tarihli Türkçe derlemesinde, İngilizcedeki fantail yani yelpaze kuyruklu güvercinlerin karşılığı olarak verilen süs güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-ankara-taklacisi">
+        <a class="dizin-bag" href="/irklar/ankara-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-ankara-taklacisi.webp" width="640" height="800" loading="lazy" alt="Ankara taklacısı gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">10</span>
+            <h3>Ankara taklacısı</h3>
+            <p>Ankara&#x27;da yetiştirilen, havada takla atan paçalı bir uçuş güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-bursa-oynari">
+        <a class="dizin-bag" href="/irklar/bursa-oynari/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-bursa-oynari.webp" width="640" height="800" loading="lazy" alt="Bursa Oynarı gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">11</span>
+            <h3>Bursa Oynarı</h3>
+            <p>Bursa&#x27;nın tipik olarak siyah gövdeli, ak kanatlı, ak kuyruklu uçuş güvercini.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-urfa-taklacisi">
+        <a class="dizin-bag" href="/irklar/urfa-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-urfa-taklacisi.webp" width="640" height="800" loading="lazy" alt="Urfa taklacısı (Yapışan) gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">12</span>
+            <h3>Urfa taklacısı (Yapışan)</h3>
+            <p>Şanlıurfa&#x27;da &quot;Yapışan&quot; adıyla bilinen, ayakları tüylü bir taklacı güvercin.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-sivas-taklacisi">
+        <a class="dizin-bag" href="/irklar/sivas-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-sivas-taklacisi.webp" width="640" height="800" loading="lazy" alt="Sivas taklacısı gravür levhası">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">13</span>
+            <h3>Sivas taklacısı</h3>
+            <p>Adını taşıdığı kentte binlerce kişinin beslediği söylenen bir taklacı.</p>
+            <span class="dizin-git">Irk sayfasını aç</span>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <nav class="oda bolum site-baglar" data-no="ATLAS" aria-label="Site bağlantıları">
+    <ul class="bag-serit">
+      <li><a href="/">Ana sayfa</a></li>
+      <li><a href="/irklar/">Irk Atlası</a></li>
+      <li><a href="/levhalar/">Levhalar</a></li>
+      <li><a href="/fasikul/">Fasikül 1</a></li>
+      <li><a href="/tuy-rengi-karti/">Tüy Rengi Kartı</a></li>
+      <li><a href="/irk-testi/">Irk testi</a></li>
+      <li><a href="/rehber/">Rehber</a></li>
+      <li><a href="/sozluk/">Sözlük</a></li>
+      <li><a href="/hakkinda/">Hakkında</a></li>
+      <li><a href="/en/breeds/" hreflang="en" lang="en">English</a></li>
+    </ul>
+  </nav>
+</main>
+
+<footer class="alt">
+  <a class="logo" href="/"><img src="./marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="3000" height="491"></a>
+  <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/irklar/">Irk Atlası</a> · <a href="/levhalar/">Levhalar</a> · <a href="/rehber/">Rehber</a> · <a href="/sozluk/">Sözlük</a> · <a href="/hakkinda/">Hakkında</a> · <a href="/gizlilik/">Gizlilik</a> · <a href="/iletisim/">İletişim</a> · <a href="/en/breeds/" hreflang="en" lang="en">English</a></span></p>
+</footer>
+
+<script type="application/json" id="irk-verisi">[{"index": 0, "slug": "hunkari", "ad": "Hünkâri güvercini", "kisa": "Hünkâri", "cumle": "Göğsünde tüyden bir gül, başının arkasında sivri bir tepe, ayaklarında gür bir paça.", "href": "/irklar/hunkari/", "plaka": "./plaka-hunkari.webp", "y": 2.52, "genis": true, "ozelGenis": true, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 1, "slug": "sebap", "ad": "Şebap güvercini", "kisa": "Şebap", "cumle": "Şanlıurfa'ya özgü, iri başlı ve kabarık tüylü bir süs güvercini.", "href": "/irklar/sebap/", "plaka": "/assets/g3d/plaka-sebap.webp", "y": 3.24, "genis": true, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 2, "slug": "mardin-takla", "ad": "Mardin (Takla) güvercini", "kisa": "Mardin Takla", "cumle": "Türkiye'nin hemen her yerinde yetiştirilen, kümesine dalıp takla atarak yeniden göğe fırlayan bir oyun güvercini.", "href": "/irklar/mardin-takla/", "plaka": "/assets/g3d/plaka-mardin-takla.webp", "y": 1.8, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 3, "slug": "misiri", "ad": "Mısıri güvercini", "kisa": "Mısıri", "cumle": "İstanbul ve çevresinde uzun zamandır yetiştirilen küçük ve narin bir süs güvercini.", "href": "/irklar/misiri/", "plaka": "/assets/g3d/plaka-misiri.webp", "y": 2.9, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 4, "slug": "adana-dalicisi", "ad": "Adana dalıcısı", "kisa": "Adana Dalıcısı", "cumle": "Çukurova'nın gerdanlı dalıcısı.", "href": "/irklar/adana-dalicisi/", "plaka": "/assets/g3d/plaka-adana-dalicisi.webp", "y": 3.56, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 5, "slug": "ankut", "ad": "Angut (Ankut) güvercini", "kisa": "Ankut", "cumle": "Başının arkasında kulaktan kulağa uzanan dik tüylü bir tepe taşıyan, düz renkli, orta boylu bir güvercin.", "href": "/irklar/ankut/", "plaka": "/assets/g3d/plaka-ankut.webp", "y": 2.04, "genis": true, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 6, "slug": "iskenderun", "ad": "İskenderun güvercini", "kisa": "İskenderun", "cumle": "Adını Akdeniz kıyısındaki bir liman kentinden alan, iri ve uzun boyunlu bir güvercin.", "href": "/irklar/iskenderun/", "plaka": "/assets/g3d/plaka-iskenderun.webp", "y": 3.12, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 7, "slug": "kelebek", "ad": "Kelebek güvercini", "kisa": "Kelebek", "cumle": "Uçarken gagasından kuyruğuna uzanan eksen etrafında kendi çevresinde dönen bir Anadolu güvercini.", "href": "/irklar/kelebek/", "plaka": "/assets/g3d/plaka-kelebek.webp", "y": 1.48, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 8, "slug": "tavuskuyruk", "ad": "Tavuskuyruk güvercini", "kisa": "Tavuskuyruk", "cumle": "Yılmaz ve Boz'un 2012 tarihli Türkçe derlemesinde, İngilizcedeki fantail yani yelpaze kuyruklu güvercinlerin karşılığı olarak verilen süs güvercini.", "href": "/irklar/tavuskuyruk/", "plaka": "/assets/g3d/plaka-tavuskuyruk.webp", "y": 2.58, "genis": true, "ozelGenis": false, "uzunKol": true, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 9, "slug": "ankara-taklacisi", "ad": "Ankara taklacısı", "kisa": "Ankara Taklacısı", "cumle": "Ankara'da yetiştirilen, havada takla atan paçalı bir uçuş güvercini.", "href": "/irklar/ankara-taklacisi/", "plaka": "/assets/g3d/plaka-ankara-taklacisi.webp", "y": 3.58, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 10, "slug": "bursa-oynari", "ad": "Bursa Oynarı", "kisa": "Bursa Oynarı", "cumle": "Bursa'nın tipik olarak siyah gövdeli, ak kanatlı, ak kuyruklu uçuş güvercini.", "href": "/irklar/bursa-oynari/", "plaka": "/assets/g3d/plaka-bursa-oynari.webp", "y": 1.72, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 11, "slug": "urfa-taklacisi", "ad": "Urfa taklacısı (Yapışan)", "kisa": "Urfa Taklacısı", "cumle": "Şanlıurfa'da \"Yapışan\" adıyla bilinen, ayakları tüylü bir taklacı güvercin.", "href": "/irklar/urfa-taklacisi/", "plaka": "/assets/g3d/plaka-urfa-taklacisi.webp", "y": 3.06, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 12, "slug": "sivas-taklacisi", "ad": "Sivas taklacısı", "kisa": "Sivas Taklacısı", "cumle": "Adını taşıdığı kentte binlerce kişinin beslediği söylenen bir taklacı.", "href": "/irklar/sivas-taklacisi/", "plaka": "/assets/g3d/plaka-sivas-taklacisi.webp", "y": 2.12, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}]</script>
+<script type="application/json" id="atlas-verisi">[{"index": 0, "slug": "fasikul-1", "ad": "Fasikül 1: Şebap ve Mısıri", "tur": "fasikul", "yayinda": true, "pdf": "/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf", "kapak": "/assets/img/fasikul1-kapak.webp", "onizleme": ["/assets/img/fasikul1-s08.webp", "/assets/img/fasikul1-s09.webp", "/assets/img/fasikul1-s21.webp"], "sayfa": 26, "boyutBayt": 7603373, "boyutMetin": "7,3 MB", "sirt_renk": "#732428", "href": "/fasikul/"}, {"index": 1, "slug": "tuy-rengi-karti", "ad": "Tüy Rengi Kartı", "tur": "kart", "yayinda": true, "pdf": "/assets/indir/GuvercinAtlasi_TuyRengiKarti_A4.pdf", "kapak": "/assets/img/tuy-rengi-karti-s1.webp", "onizleme": ["/assets/img/tuy-rengi-karti-s1.webp", "/assets/img/tuy-rengi-karti-s2.webp"], "sayfa": 2, "boyutBayt": 1419756, "boyutMetin": "1,4 MB", "sirt_renk": "#1F444A", "href": "/tuy-rengi-karti/"}, {"index": 2, "slug": "hunkari", "ad": "Hünkâri", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "./plaka-hunkari.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/irklar/hunkari/"}, {"index": 3, "slug": "sebap", "ad": "Şebap", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-sebap.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/irklar/sebap/"}, {"index": 4, "slug": "mardin-takla", "ad": "Mardin Takla", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-mardin-takla.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/irklar/mardin-takla/"}, {"index": 5, "slug": "misiri", "ad": "Mısıri", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-misiri.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#732428", "href": "/irklar/misiri/"}, {"index": 6, "slug": "adana-dalicisi", "ad": "Adana Dalıcısı", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-adana-dalicisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#1F444A", "href": "/irklar/adana-dalicisi/"}, {"index": 7, "slug": "ankut", "ad": "Ankut", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-ankut.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/irklar/ankut/"}, {"index": 8, "slug": "iskenderun", "ad": "İskenderun", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-iskenderun.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/irklar/iskenderun/"}, {"index": 9, "slug": "kelebek", "ad": "Kelebek", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-kelebek.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/irklar/kelebek/"}, {"index": 10, "slug": "tavuskuyruk", "ad": "Tavuskuyruk", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-tavuskuyruk.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#732428", "href": "/irklar/tavuskuyruk/"}, {"index": 11, "slug": "ankara-taklacisi", "ad": "Ankara Taklacısı", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-ankara-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#1F444A", "href": "/irklar/ankara-taklacisi/"}, {"index": 12, "slug": "bursa-oynari", "ad": "Bursa Oynarı", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-bursa-oynari.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/irklar/bursa-oynari/"}, {"index": 13, "slug": "urfa-taklacisi", "ad": "Urfa Taklacısı", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-urfa-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/irklar/urfa-taklacisi/"}, {"index": 14, "slug": "sivas-taklacisi", "ad": "Sivas Taklacısı", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-sivas-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/irklar/sivas-taklacisi/"}, {"index": 15, "slug": "bos-yuva", "ad": "Boş yuva", "tur": "bos", "yayinda": true, "pdf": null, "kapak": null, "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": null, "href": null}]</script>
+<script type="module" src="./sahne.js"></script>
+</body>
+</html>

@@ -77,10 +77,10 @@
       "no": 6,
       "ad": "Kanat ve kuyruk",
       "secici": "[data-durak='kanat-kuyruk']",
-      "yaw": 2.45,
-      "hedef": [0.0, 0.22, -0.06],
-      "mesafe": 1.30,
-      "yukseklik": -0.02,
+      "yaw": 2.22,
+      "hedef": [-0.08, 0.1, -0.04],
+      "mesafe": 1.45,
+      "yukseklik": -0.1,
       "kirpilmis": true
     },
     {

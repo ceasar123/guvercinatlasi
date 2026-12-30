@@ -6,15 +6,15 @@
     "yakin": null
   },
   "tunek": {
-    "genislik": 0.78,
-    "derinlik": 0.68,
-    "kalinlik": 0.068
+    "genislik": 0.66,
+    "derinlik": 0.60,
+    "kalinlik": 0.062
   },
   "acilis": {
     "yaw": 0.62,
-    "hedef": [0.0, 0.34, 0.0],
-    "mesafe": 2.38,
-    "yukseklik": 0.08
+    "hedef": [0.0, 0.32, 0.0],
+    "mesafe": 1.94,
+    "yukseklik": 0.07
   },
   "duraklar": [
     {
@@ -23,9 +23,10 @@
       "ad": "Gül",
       "secici": "[data-durak='gul']",
       "yaw": 0.42,
-      "hedef": [0.0, 0.61, 0.27],
-      "mesafe": 0.90,
-      "yukseklik": 0.02
+      "hedef": [0.0, 0.59, 0.25],
+      "mesafe": 0.88,
+      "yukseklik": 0.02,
+      "kirpilmis": true
     },
     {
       "id": "tepe",
@@ -33,9 +34,10 @@
       "ad": "Tepe",
       "secici": "[data-durak='tepe']",
       "yaw": 1.48,
-      "hedef": [0.0, 0.78, 0.20],
-      "mesafe": 0.78,
-      "yukseklik": 0.04
+      "hedef": [0.0, 0.70, 0.28],
+      "mesafe": 0.58,
+      "yukseklik": 0.02,
+      "kirpilmis": true
     },
     {
       "id": "bas-gaga",
@@ -43,19 +45,21 @@
       "ad": "Baş ve gaga",
       "secici": "[data-durak='bas-gaga']",
       "yaw": 1.05,
-      "hedef": [0.0, 0.73, 0.30],
-      "mesafe": 0.78,
-      "yukseklik": 0.02
+      "hedef": [0.0, 0.69, 0.29],
+      "mesafe": 0.62,
+      "yukseklik": 0.02,
+      "kirpilmis": true
     },
     {
       "id": "goz",
       "no": 4,
       "ad": "Göz",
       "secici": "[data-durak='goz']",
-      "yaw": 1.30,
-      "hedef": [0.0, 0.75, 0.28],
-      "mesafe": 0.62,
-      "yukseklik": 0.02
+      "yaw": 1.32,
+      "hedef": [0.0, 0.71, 0.29],
+      "mesafe": 0.52,
+      "yukseklik": 0.02,
+      "kirpilmis": true
     },
     {
       "id": "govde-durus",
@@ -63,9 +67,10 @@
       "ad": "Gövde ve duruş",
       "secici": "[data-durak='govde-durus']",
       "yaw": 1.05,
-      "hedef": [0.0, 0.34, -0.02],
-      "mesafe": 2.34,
-      "yukseklik": 0.08
+      "hedef": [0.0, 0.32, -0.02],
+      "mesafe": 1.94,
+      "yukseklik": 0.07,
+      "tamKus": true
     },
     {
       "id": "kanat-kuyruk",
@@ -73,9 +78,10 @@
       "ad": "Kanat ve kuyruk",
       "secici": "[data-durak='kanat-kuyruk']",
       "yaw": 1.62,
-      "hedef": [0.0, 0.34, -0.08],
-      "mesafe": 2.26,
-      "yukseklik": 0.09
+      "hedef": [0.0, 0.32, -0.04],
+      "mesafe": 1.94,
+      "yukseklik": 0.07,
+      "tamKus": true
     },
     {
       "id": "paca-tirnak",
@@ -83,9 +89,10 @@
       "ad": "Paça ve tırnak",
       "secici": "[data-durak='paca-tirnak']",
       "yaw": 0.56,
-      "hedef": [0.0, 0.08, 0.04],
-      "mesafe": 1.50,
-      "yukseklik": 0.20
+      "hedef": [0.0, 0.06, 0.05],
+      "mesafe": 1.28,
+      "yukseklik": 0.16,
+      "kirpilmis": true
     }
   ],
   "ilgiliDirek": {

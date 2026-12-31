@@ -1,0 +1,134 @@
+{
+  "slug": "bursa-oynari",
+  "ad": "Bursa Oynarı",
+  "model": {
+    "web": "/guvercinlik/modeller/bursa-oynari.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.72,
+    "derinlik": 0.44,
+    "kalinlik": 0.062,
+    "zKaydir": 0.2
+  },
+  "acilis": {
+    "yaw": 0.72,
+    "hedef": [
+      0.0,
+      0.37,
+      0.08
+    ],
+    "mesafe": 2.08,
+    "yukseklik": 0.04
+  },
+  "duraklar": [
+    {
+      "id": "tuy",
+      "no": 1,
+      "ad": "Tüy",
+      "secici": "[data-durak='tuy']",
+      "yaw": -0.58,
+      "hedef": [
+        0.0,
+        0.35,
+        0.08
+      ],
+      "mesafe": 2.16,
+      "yukseklik": 0.05,
+      "tamKus": true
+    },
+    {
+      "id": "bas-gaga",
+      "no": 2,
+      "ad": "Baş ve gaga",
+      "secici": "[data-durak='bas-gaga']",
+      "yaw": 1.38,
+      "hedef": [
+        0.0,
+        0.8,
+        0.28
+      ],
+      "mesafe": 0.76,
+      "yukseklik": 0.02,
+      "kirpilmis": true
+    },
+    {
+      "id": "goz",
+      "no": 3,
+      "ad": "Göz",
+      "secici": "[data-durak='goz']",
+      "yaw": -1.22,
+      "hedef": [
+        0.0,
+        0.82,
+        0.3
+      ],
+      "mesafe": 0.76,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "govde-ayak",
+      "no": 4,
+      "ad": "Gövde ve ayak",
+      "secici": "[data-durak='govde-ayak']",
+      "yaw": 1.66,
+      "hedef": [
+        0.0,
+        0.35,
+        0.04
+      ],
+      "mesafe": 2.1,
+      "yukseklik": -0.26,
+      "tamKus": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-bursa-oynari.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "mardin-takla",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "kelebek",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "ankara-taklacisi",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "mardin-takla",
+      "yaw": 0.76
+    },
+    {
+      "slug": "kelebek",
+      "yaw": -0.82
+    },
+    {
+      "slug": "ankara-taklacisi",
+      "yaw": 0.62
+    }
+  ]
+}

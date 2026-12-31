@@ -1,0 +1,164 @@
+{
+  "slug": "kelebek",
+  "ad": "Kelebek güvercini",
+  "model": {
+    "web": "/guvercinlik/modeller/kelebek.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.72,
+    "derinlik": 0.5,
+    "kalinlik": 0.062,
+    "zKaydir": 0.19
+  },
+  "acilis": {
+    "yaw": 0.58,
+    "hedef": [
+      0.0,
+      0.37,
+      0.02
+    ],
+    "mesafe": 2.2,
+    "yukseklik": 0.06
+  },
+  "duraklar": [
+    {
+      "id": "beden",
+      "no": 1,
+      "ad": "Beden",
+      "secici": "[data-durak='beden']",
+      "yaw": -0.78,
+      "hedef": [
+        0.0,
+        0.37,
+        0.0
+      ],
+      "mesafe": 2.16,
+      "yukseklik": 0.06,
+      "tamKus": true
+    },
+    {
+      "id": "gogus-durus",
+      "no": 2,
+      "ad": "Göğüs ve duruş",
+      "secici": "[data-durak='gogus-durus']",
+      "yaw": 1.56,
+      "hedef": [
+        0.0,
+        0.37,
+        0.0
+      ],
+      "mesafe": 2.18,
+      "yukseklik": 0.0,
+      "tamKus": true
+    },
+    {
+      "id": "gaga",
+      "no": 3,
+      "ad": "Gaga",
+      "secici": "[data-durak='gaga']",
+      "yaw": -0.68,
+      "hedef": [
+        0.0,
+        0.8,
+        0.25
+      ],
+      "mesafe": 0.66,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "paca",
+      "no": 4,
+      "ad": "Paça",
+      "secici": "[data-durak='paca']",
+      "yaw": 0.52,
+      "hedef": [
+        0.0,
+        0.08,
+        0.16
+      ],
+      "mesafe": 1.68,
+      "yukseklik": 0.16,
+      "kirpilmis": true
+    },
+    {
+      "id": "goz",
+      "no": 5,
+      "ad": "Göz",
+      "secici": "[data-durak='goz']",
+      "yaw": 1.48,
+      "hedef": [
+        0.0,
+        0.8,
+        0.3
+      ],
+      "mesafe": 0.72,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "tepe",
+      "no": 6,
+      "ad": "Tepe",
+      "secici": "[data-durak='tepe']",
+      "yaw": -2.28,
+      "hedef": [
+        0.0,
+        0.78,
+        0.24
+      ],
+      "mesafe": 0.82,
+      "yukseklik": 0.04,
+      "kirpilmis": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-kelebek.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "mardin-takla",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "adana-dalicisi",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "bursa-oynari",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "mardin-takla",
+      "yaw": 0.76
+    },
+    {
+      "slug": "adana-dalicisi",
+      "yaw": -0.82
+    },
+    {
+      "slug": "bursa-oynari",
+      "yaw": 0.62
+    }
+  ]
+}

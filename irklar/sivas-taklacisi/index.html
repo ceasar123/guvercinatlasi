@@ -22,11 +22,14 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/img/portre-sivas-taklacisi.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/irk3d/acilis-sivas-taklacisi.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sivas-taklacisi/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
@@ -35,19 +38,76 @@
   <nav class="menu" aria-label="Ana menü">
     <ul class="sol"><li class="ev"><a href="/">Ana sayfa</a></li><li><a href="/irklar/" aria-current="page">Irk Atlası</a></li><li><a href="/levhalar/">Levhalar</a></li></ul>
     <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
-    <ul class="sag"><li><a href="/rehber/">Rehber</a></li><li><a href="/sozluk/">Sözlük</a></li><li><a href="/hakkinda/">Hakkında</a></li><li class="dil"><a href="/en/breeds/sivas-taklacisi/" hreflang="en" lang="en">English</a></li></ul>
+    <ul class="sag"><li><a href="/sozluk/">Sözlük</a></li><li><a href="/hakkinda/">Hakkında</a></li><li class="dil"><a href="/en/breeds/sivas-taklacisi/" hreflang="en" lang="en">English</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="sivas-taklacisi" data-irk-veri="/assets/irk3d/veri/sivas-taklacisi.json">
 <section class="sahne irk-bas" aria-label="Giriş">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Taklacılar</p>
-<h1>Sivas taklacısı</h1>
-<span class="etiket">Irk Atlası</span>
-<figure class="irk-levha"><img src="/assets/img/portre-sivas-taklacisi.webp" width="1024" height="1024" fetchpriority="high" alt="Gravür tarzı çizim: koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü, ayakları kırmızı bir güvercin yandan."></figure>
-<p class="giris">Adını taşıdığı kentte binlerce kişinin beslediği söylenen bir taklacı. Hakkında haberler yazılmış, bilimsel yayınlardaki izi ise sınırlı.</p>
-<p class="kucuk">Bu sayfa yazılı kaynaklardaki bilgilere dayanır; kaynakların söylemedikleri sayfa sonundaki Açık dosya bölümünde toplanıyor.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/guvercinlik/#sivas-taklacisi" data-i3d-don>← Güvercinliğe dön</a>
+    <h1>Sivas taklacısı</h1>
+    <h2 class="i3d-tur-baslik">Nasıl tanınır</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-sivas-taklacisi.webp" width="760" height="760" fetchpriority="high" alt="Sivas taklacısı 3D modeli, kendi ahşap tüneğinde">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Çevir</span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Bölge seçimi">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Beden · 1 / 4</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Bölge listesi" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Önceki bölge" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra">Sonraki: Renk →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-uyari">Sivas taklacısını tanımak için başvurulabilecek yayımlanmış bir ölçüme ya da yazılı bir ırk standardına rastlanmıyor. Elimizdeki tarif, ırkı inceleyen üniversite ekibinden Taner Daştan'ın 2021'de basına yaptığı açıklamaya dayanıyor <a href="#k4">[4]</a>. Bunlar araştırmacı beyanıdır; sayılarla desteklenmiş bir makale değildir.</p>
+    <ul>
+      <li data-durak="beden" class="i3d-aktif"><strong>Beden:</strong> Ekipten Taner Daştan'a göre Sivas güvercini yapı olarak Mardin güvercininden biraz iri, Urfa güvercininden biraz ufak <a href="#k4">[4]</a>.</li>
+      <li data-durak="renk"><strong>Renk:</strong> Daştan'a göre kuşlarda 11'e yakın renk belirlenmiş; koyu renklere daha sık rastlanıyor <a href="#k4">[4]</a>.</li>
+      <li data-durak="kanat"><strong>Kanat:</strong> Araştırmacı, kanat uçlarında başka güvercinlerde görmedikleri bir kızıllık bulunduğunu söylemişti; bunun genetik bir temeli olup olmadığını laboratuvar çalışmasından sonra açıklayacaklarını belirtmişti <a href="#k4">[4]</a>.</li>
+      <li data-durak="ucus"><strong>Uçuş:</strong> Araştırmacı beyanına göre, saha çalışmasında kuşlar uçmaya başladıklarında 8 ile 10 saat havada kalabiliyor; bazı yetiştiriciler 14 saat uçurduklarını söylemiş. Araştırmacılar bunu akciğer kapasitesine bağlıyor <a href="#k4">[4]</a>. Bu bir açıklama denemesidir, ölçülmüş bir bulgu değil.</li>
+    </ul>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/irklar/">Irk Atlası</a> › Taklacılar</p>
+    <span class="etiket">Irk Atlası</span>
+  </div>
+  <p class="giris">Adını taşıdığı kentte binlerce kişinin beslediği söylenen bir taklacı. Hakkında haberler yazılmış, bilimsel yayınlardaki izi ise sınırlı.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>Gravürünü gör</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">Yapay zekâ ile üretilmiş 3D model; fotoğraf değildir.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Duvardaki gravür</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-sivas-taklacisi.webp" width="1024" height="1024" loading="lazy" alt="Gravür tarzı çizim: koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü, ayakları kırmızı bir güvercin yandan."></figure>
+  <p class="kucuk">Bu sayfa yazılı kaynaklardaki bilgilere dayanır; kaynakların söylemedikleri sayfa sonundaki Açık dosya bölümünde toplanıyor.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<p>Ekibin hangi karakterleri incelediği ise yazılı: gövde ve kanat uzunluğu, kanat açıklığı, bacak uzunluğu, baş yapısı, gaga uzunluğu ve derinliği, göğüs çevresi ve göğüs genişliği gibi birçok karakter <a href="#k4">[4]</a>. Şubat 2021'de dernek başkanı, 180 yuvanın gezildiğini ve 600'e yakın kuşun incelendiğini söylüyordu <a href="#k6">[6]</a>. Ağustos 2022'de ekip morfolojik çalışmanın bittiğini, uçuş performansını ve ses özelliklerini de araştırdığını, genetik analizin tüy örnekleriyle sürdüğünü açıkladı <a href="#k7">[7]</a>.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Kimlik kartı</h2>
@@ -67,6 +127,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-sivas-taklacisi.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>Tarih: bir tablodaki tek satır</h2>
 <p>İncelenen hakemli yayınlarda ırk en açık hâliyle bir tabloda görünüyor: 2025'te yayımlanan bir derleme, Türkiye'deki yerli güvercin ırklarını sıralarken "Sivas Taklacısı" adını ayrı bir satıra yazıyor ve bölgesini Sivas olarak veriyor. Aynı tabloda Mardin, Urfa, Kayseri ve Konya taklacıları da kendi satırlarında duruyor <a href="#k1">[1]</a>. Derlemeye göre dünyada 800 kadar güvercin ırkı var ve bunların 100 kadarı Türkiye'de yetiştiriliyor <a href="#k1">[1]</a>.</p>
 <p>Daha eski bir derleme, 2012'de, "Takla" adlı bir ırkı tanımlıyor ve bu ırkın daha çok yetiştirildiği iller arasında Mardin ve Şanlıurfa'nın yanında Sivas'ı da sayıyor (Gürsu, 2010'a atıfla) <a href="#k2">[2]</a>. Takla'nın adları ve uçuşu <a href="/irklar/mardin-takla/">Mardin (Takla)</a> sayfasında anlatılıyor; Sivas taklacısının taklasını başka taklacılardan ayıran tarif için Açık dosya bölümüne bakılabilir.</p>
@@ -75,18 +136,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>Nasıl tanınır</h2>
-<p>Sivas taklacısını tanımak için başvurulabilecek yayımlanmış bir ölçüme ya da yazılı bir ırk standardına rastlanmıyor. Elimizdeki tarif, ırkı inceleyen üniversite ekibinden Taner Daştan'ın 2021'de basına yaptığı açıklamaya dayanıyor <a href="#k4">[4]</a>. Bunlar araştırmacı beyanıdır; sayılarla desteklenmiş bir makale değildir.</p>
-<ul>
-  <li><strong>Beden:</strong> Ekipten Taner Daştan'a göre Sivas güvercini yapı olarak Mardin güvercininden biraz iri, Urfa güvercininden biraz ufak <a href="#k4">[4]</a>.</li>
-  <li><strong>Renk:</strong> Daştan'a göre kuşlarda 11'e yakın renk belirlenmiş; koyu renklere daha sık rastlanıyor <a href="#k4">[4]</a>.</li>
-  <li><strong>Kanat:</strong> Araştırmacı, kanat uçlarında başka güvercinlerde görmedikleri bir kızıllık bulunduğunu söylemişti; bunun genetik bir temeli olup olmadığını laboratuvar çalışmasından sonra açıklayacaklarını belirtmişti <a href="#k4">[4]</a>.</li>
-  <li><strong>Uçuş:</strong> Araştırmacı beyanına göre, saha çalışmasında kuşlar uçmaya başladıklarında 8 ile 10 saat havada kalabiliyor; bazı yetiştiriciler 14 saat uçurduklarını söylemiş. Araştırmacılar bunu akciğer kapasitesine bağlıyor <a href="#k4">[4]</a>. Bu bir açıklama denemesidir, ölçülmüş bir bulgu değil.</li>
-</ul>
-<p>Ekibin hangi karakterleri incelediği ise yazılı: gövde ve kanat uzunluğu, kanat açıklığı, bacak uzunluğu, baş yapısı, gaga uzunluğu ve derinliği, göğüs çevresi ve göğüs genişliği gibi birçok karakter <a href="#k4">[4]</a>. Şubat 2021'de dernek başkanı, 180 yuvanın gezildiğini ve 600'e yakın kuşun incelendiğini söylüyordu <a href="#k6">[6]</a>. Ağustos 2022'de ekip morfolojik çalışmanın bittiğini, uçuş performansını ve ses özelliklerini de araştırdığını, genetik analizin tüy örnekleriyle sürdüğünü açıkladı <a href="#k7">[7]</a>.</p>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Tescil: söylenen ile belgelenen</h2>
 <p>Sivas taklacısı hakkında bulduğumuz haberlerin ortak konusu tescil. 2019'da Sivas Güvercinleri Araştırma Geliştirme ve Koruma Derneği'ne üye akademisyenler, "taklacı ve oyuncu" güvercin ırkının tescili için çalışma başlattı. Ekipte Sivas Cumhuriyet Üniversitesi'nden Sevgi Durna Daştan, Yusuf Ziya Oğrak ve Taner Daştan ile Uludağ Üniversitesi'nden Faruk Balcı yer aldı <a href="#k5">[5]</a>.</p>
 <p>Açıklamalar zaman içinde birbirini tutmuyor. 2019 tarihli üniversite duyurusunda ekip, Tarım ve Orman Bakanlığı Irk Tescil Komisyonu'na başvurulduğunu söylüyor <a href="#k5">[5]</a>. Şubat 2021'de dernek başkanı tescil işlemlerinin o yıl sonunda yapılacağını tahmin ettiğini söylüyor <a href="#k6">[6]</a>. Ağustos 2022'de ise ekip, başvurunun deneyler bittikten sonra yapılacağını söylüyor; aynı açıklamada "bugüne kadar" ırk üzerinde morfolojik ya da genetik bir çalışma yürütülmediği ve ırk tescilinin yapılmadığı da belirtiliyor <a href="#k7">[7]</a>.</p>
@@ -94,7 +143,7 @@
 <p>Savaş ve Erdem bu tür süreçlere genel bir uyarı ekliyor: onlara göre güvercinseverler yaşadıkları yörenin adının öne çıkmasına, ırka ilişkin biyolojik ve tarihsel gerçeklerden daha fazla önem veriyor. Yazarlar ırk tanımı için biyoloji, kültür ve tarih verilerinin birlikte gerektiğini savunuyor <a href="#k9">[9]</a>.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="04">
+<section class="oda bolum acik-dosya" data-no="03">
 <h2>Açık dosya</h2>
 <p>Bu ırk hakkında kaynakların kesin söyledikleri ve henüz çalışılmamış sorular.</p>
 <h3>Bilinenler</h3>
@@ -117,7 +166,8 @@
 </section>
 
 <aside class="oda etsy-kutu" aria-label="Atlas levhası"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620103367" rel="noopener"><img src="/assets/g3d/plaka-sivas-taklacisi.webp" width="640" height="800" loading="lazy" alt="Atlas levhası X: koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü, ayakları kırmızı bir güvercin yandan."></a><div><p class="etiket">Atlas levhası X</p><h2>Bu levhayı duvarınıza asın</h2><p>Sayfadaki gravür, evde ya da matbaada basılabilen yüksek çözünürlüklü dosya olarak Etsy mağazamızda. Beş çerçeve oranı, 300 dpi, anında indirme.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620103367" rel="noopener">Etsy'de levhayı gör</a></p></div></aside>
-<section class="oda bolum" data-no="05">
+
+<section class="oda bolum" data-no="04">
 <h2>Kaynaklar</h2>
 <ol class="kaynaklar">
   <li id="k1">Çalışlar, S., Yeter, B., Çiçek, T. (2025). Examination of Native Pigeon Breeds in Türkiye and Some Morphological Characteristics. <i>International Journal of Poultry-Ornamental Birds Science and Technology (IJAPOB)</i>, 6(1), 13-25. Çizelge 1, s. 16. <a href="https://doi.org/10.24925/ijapob.52" rel="noopener">doi:10.24925/ijapob.52</a></li>
@@ -133,13 +183,14 @@
 <p class="kucuk">Görseller yapay zekâ ile üretilmiş temsilî çizimlerdir.</p>
 </section>
 
-<section class="oda bolum" data-no="06">
+<section class="oda bolum" data-no="05">
 <h2>İlgili ırklar</h2>
 <ul class="ilgili-3">
   <li><a href="/irklar/mardin-takla/">Mardin (Takla)</a></li>
   <li><a href="/irklar/urfa-taklacisi/">Urfa taklacısı</a></li>
   <li><a href="/irklar/ankara-taklacisi/">Ankara taklacısı</a></li>
 </ul>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/guvercinlik/#sivas-taklacisi" data-i3d-don>Güvercinliğe dön</a></p>
 <p class="dugme-satir"><a href="/irklar/">Tüm ırklar için Irk Atlası</a></p>
 </section>
 </main>

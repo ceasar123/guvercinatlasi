@@ -1,0 +1,149 @@
+{
+  "slug": "misiri",
+  "ad": "Mısıri güvercini",
+  "model": {
+    "web": "/guvercinlik/modeller/misiri.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.56,
+    "derinlik": 0.46,
+    "kalinlik": 0.062,
+    "zKaydir": 0.14
+  },
+  "acilis": {
+    "yaw": 0.58,
+    "hedef": [
+      0.0,
+      0.34,
+      0.02
+    ],
+    "mesafe": 2.05,
+    "yukseklik": 0.06
+  },
+  "duraklar": [
+    {
+      "id": "bas",
+      "no": 1,
+      "ad": "Baş",
+      "secici": "[data-durak='bas']",
+      "yaw": 0.08,
+      "hedef": [
+        0.0,
+        0.67,
+        0.22
+      ],
+      "mesafe": 0.9,
+      "yukseklik": 0.02,
+      "kirpilmis": true
+    },
+    {
+      "id": "goz",
+      "no": 2,
+      "ad": "Göz",
+      "secici": "[data-durak='goz']",
+      "yaw": 1.52,
+      "hedef": [
+        0.0,
+        0.72,
+        0.3
+      ],
+      "mesafe": 0.68,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "gaga",
+      "no": 3,
+      "ad": "Gaga",
+      "secici": "[data-durak='gaga']",
+      "yaw": -0.58,
+      "hedef": [
+        0.0,
+        0.71,
+        0.33
+      ],
+      "mesafe": 0.56,
+      "yukseklik": -0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "gogus",
+      "no": 4,
+      "ad": "Göğüs",
+      "secici": "[data-durak='gogus']",
+      "yaw": 0.48,
+      "hedef": [
+        0.0,
+        0.43,
+        0.16
+      ],
+      "mesafe": 0.96,
+      "yukseklik": 0.02,
+      "kirpilmis": true
+    },
+    {
+      "id": "kuyruk",
+      "no": 5,
+      "ad": "Kuyruk",
+      "secici": "[data-durak='kuyruk']",
+      "yaw": 2.04,
+      "hedef": [
+        0.0,
+        0.08,
+        -0.02
+      ],
+      "mesafe": 1.76,
+      "yukseklik": -0.04,
+      "kirpilmis": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-misiri.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "sebap",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "adana-dalicisi",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "tavuskuyruk",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "sebap",
+      "yaw": 0.76
+    },
+    {
+      "slug": "adana-dalicisi",
+      "yaw": -0.82
+    },
+    {
+      "slug": "tavuskuyruk",
+      "yaw": 0.62
+    }
+  ]
+}

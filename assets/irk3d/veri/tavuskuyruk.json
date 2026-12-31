@@ -29,10 +29,10 @@
       "yaw": 2.48,
       "hedef": [
         0.0,
-        0.38,
+        0.36,
         -0.02
       ],
-      "mesafe": 1.82,
+      "mesafe": 2.12,
       "yukseklik": 0.08,
       "tamKus": true
     },
@@ -44,10 +44,10 @@
       "yaw": 1.57,
       "hedef": [
         0.0,
-        0.36,
+        0.33,
         0.0
       ],
-      "mesafe": 1.86,
+      "mesafe": 1.98,
       "yukseklik": 0.07,
       "tamKus": true
     },
@@ -59,10 +59,10 @@
       "yaw": 0.58,
       "hedef": [
         0.0,
-        0.5,
-        0.12
+        0.57,
+        -0.05
       ],
-      "mesafe": 1.18,
+      "mesafe": 1.66,
       "yukseklik": 0.04,
       "kirpilmis": true
     },
@@ -74,10 +74,10 @@
       "yaw": -1.18,
       "hedef": [
         0.0,
-        0.36,
+        0.33,
         0.0
       ],
-      "mesafe": 1.86,
+      "mesafe": 1.98,
       "yukseklik": 0.07,
       "tamKus": true
     },
@@ -89,10 +89,10 @@
       "yaw": 0.05,
       "hedef": [
         0.0,
-        0.36,
+        0.33,
         0.0
       ],
-      "mesafe": 1.86,
+      "mesafe": 1.98,
       "yukseklik": 0.08,
       "tamKus": true
     },
@@ -104,10 +104,10 @@
       "yaw": 3.08,
       "hedef": [
         0.0,
-        0.38,
+        0.34,
         -0.02
       ],
-      "mesafe": 1.86,
+      "mesafe": 2.06,
       "yukseklik": 0.08,
       "tamKus": true
     }

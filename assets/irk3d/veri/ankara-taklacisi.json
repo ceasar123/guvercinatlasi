@@ -1,0 +1,179 @@
+{
+  "slug": "ankara-taklacisi",
+  "ad": "Ankara taklacısı güvercini",
+  "model": {
+    "web": "/guvercinlik/modeller/ankara-taklacisi.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.74,
+    "derinlik": 0.46,
+    "kalinlik": 0.062,
+    "zKaydir": 0.21
+  },
+  "acilis": {
+    "yaw": 0.78,
+    "hedef": [
+      0.0,
+      0.28,
+      0.09
+    ],
+    "mesafe": 1.81,
+    "yukseklik": 0.06
+  },
+  "duraklar": [
+    {
+      "id": "beden",
+      "no": 1,
+      "ad": "Beden",
+      "secici": "[data-durak='beden']",
+      "yaw": 1.48,
+      "hedef": [
+        0.0,
+        0.29,
+        0.03
+      ],
+      "mesafe": 1.88,
+      "yukseklik": 0.04,
+      "tamKus": true
+    },
+    {
+      "id": "bas-paca",
+      "no": 2,
+      "ad": "Baş ve paça",
+      "secici": "[data-durak='bas-paca']",
+      "yaw": 0.38,
+      "hedef": [
+        0.0,
+        0.26,
+        0.14
+      ],
+      "mesafe": 1.82,
+      "yukseklik": 0.06,
+      "tamKus": true
+    },
+    {
+      "id": "tepe",
+      "no": 3,
+      "ad": "Tepe",
+      "secici": "[data-durak='tepe']",
+      "yaw": -1.12,
+      "hedef": [
+        0.0,
+        0.63,
+        0.33
+      ],
+      "mesafe": 0.72,
+      "yukseklik": 0.03,
+      "kirpilmis": true
+    },
+    {
+      "id": "don",
+      "no": 4,
+      "ad": "Don",
+      "secici": "[data-durak='don']",
+      "yaw": -2.02,
+      "hedef": [
+        0.0,
+        0.29,
+        0.06
+      ],
+      "mesafe": 1.92,
+      "yukseklik": 0.05,
+      "tamKus": true
+    },
+    {
+      "id": "nisane",
+      "no": 5,
+      "ad": "Nişane",
+      "secici": "[data-durak='nisane']",
+      "yaw": -0.52,
+      "hedef": [
+        0.0,
+        0.28,
+        0.12
+      ],
+      "mesafe": 1.98,
+      "yukseklik": 0.08,
+      "tamKus": true
+    },
+    {
+      "id": "kuyruk",
+      "no": 6,
+      "ad": "Kuyruk",
+      "secici": "[data-durak='kuyruk']",
+      "yaw": 2.68,
+      "hedef": [
+        0.0,
+        0.26,
+        -0.02
+      ],
+      "mesafe": 1.62,
+      "yukseklik": -0.18,
+      "tamKus": true
+    },
+    {
+      "id": "goz",
+      "no": 7,
+      "ad": "Göz",
+      "secici": "[data-durak='goz']",
+      "yaw": 1.22,
+      "hedef": [
+        0.0,
+        0.64,
+        0.35
+      ],
+      "mesafe": 0.66,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-ankara-taklacisi.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "mardin-takla",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "sivas-taklacisi",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "urfa-taklacisi",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "mardin-takla",
+      "yaw": 0.76
+    },
+    {
+      "slug": "sivas-taklacisi",
+      "yaw": -0.82
+    },
+    {
+      "slug": "urfa-taklacisi",
+      "yaw": 0.62
+    }
+  ]
+}

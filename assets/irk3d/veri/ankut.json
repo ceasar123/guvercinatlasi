@@ -7,7 +7,7 @@
   },
   "tunek": {
     "genislik": 0.78,
-    "derinlik": 0.50,
+    "derinlik": 0.5,
     "kalinlik": 0.062,
     "zKaydir": 0.13
   },
@@ -75,10 +75,10 @@
       "yaw": 0.85,
       "hedef": [
         0.0,
-        0.3,
-        0.0
+        0.28,
+        0.03
       ],
-      "mesafe": 1.8,
+      "mesafe": 1.98,
       "yukseklik": 0.06,
       "tamKus": true
     },
@@ -88,7 +88,11 @@
       "ad": "Kanat ve kuyruk",
       "secici": "[data-durak='kanat-kuyruk']",
       "yaw": 1.86,
-      "hedef": [0.0, 0.07, 0.09],
+      "hedef": [
+        0.0,
+        0.07,
+        0.09
+      ],
       "mesafe": 1.78,
       "yukseklik": -0.07,
       "kirpilmis": true
@@ -99,8 +103,12 @@
       "ad": "Ayak",
       "secici": "[data-durak='ayak']",
       "yaw": 0.68,
-      "hedef": [0.0, 0.06, 0.0],
-      "mesafe": 1.60,
+      "hedef": [
+        0.0,
+        0.06,
+        0.08
+      ],
+      "mesafe": 1.84,
       "yukseklik": 0.16,
       "kirpilmis": true
     }

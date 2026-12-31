@@ -1,6 +1,6 @@
 # Güvercin Atlası
 
-> Türkiye'nin güvercin ırklarını ve güvercin davranışını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe yazılı atlas. Her sayfada kaynakça vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced atlas of Turkish pigeon breeds; English breed pages are under /en/breeds/.
+> Türkiye'nin güvercin ırklarını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe yazılı atlas. Her sayfada kaynakça vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced atlas of Turkish pigeon breeds; English breed pages are under /en/breeds/.
 
 - YouTube: https://www.youtube.com/@guvercinatlasi
 - Instagram: https://www.instagram.com/guvercinatlasi/
@@ -23,20 +23,6 @@
 - [İskenderun güvercini: kökeni ve ölçüleri](https://guvercinatlasi.com/irklar/iskenderun/): Avrupa'da Scandaroon diye bilinen İskenderun güvercini: tartışmalı kökeni, Hatay ölçümleri, Avrupa tarifi ve ırk sorunu. Akademik kaynaklarıyla.
 - [Tavuskuyruk güvercini: dokuz adlı süs kuşu](https://guvercinatlasi.com/irklar/tavuskuyruk/): Fantail karşılığı süs güvercini Tavuskuyruk: yerel adları, Avrupa kitaplarındaki yelpaze kuyruk ve Türk kaynaklarındaki boşluklar. Kaynaklarıyla.
 - [Hünkâri güvercini: özellikleri, çeşitleri](https://guvercinatlasi.com/irklar/hunkari/): Hünkâri güvercini özellikleri: göğüste gül, sivri tepe, gür paça. Gaga ve ölçüler, altı desen grubu, Oriental Frill farkı ve resmî tescil. Kaynaklı.
-
-## Rehber
-
-- [Rehber: güvercin davranışı ve biyolojisi](https://guvercinatlasi.com/rehber/): Güvercin davranışı ve biyolojisi üzerine kaynaklı yazılar: yön bulma, zekâ, uyku, soğuk, renk, yavru, köken ve sürü.
-- [Güvercin evini nasıl bulur? Yön bulma](https://guvercinatlasi.com/rehber/guvercin-evini-nasil-bulur/): Güvercin evini nasıl bulur? Harita ve pusula, güneş, koku, manyetik alan ve tanıdık manzara üzerine kaynaklı yazı ve tartışmalı noktalar.
-- [Güvercin insan yüzünü tanır mı?](https://guvercinatlasi.com/rehber/guvercin-seni-tanir-mi/): Güvercinler insanları ayırt edebiliyor mu? Mont değişimi, fotoğraf, görsel hafıza ve beyin üzerine deney sonuçları, kaynaklarıyla.
-- [Güvercinler okuyabilir mi? Bilim ne diyor](https://guvercinatlasi.com/rehber/guvercinler-okuyabilir-mi/): Dört güvercin dört harfli kelimeleri kelime olmayanlardan ayırmayı öğrendi (PNAS, 2016). Deney nasıl kuruldu, sonuç neyi gösterip neyi göstermiyor.
-- [Güvercin aynada kendini tanır mı?](https://guvercinatlasi.com/rehber/guvercin-aynada-kendini-tanir-mi/): Güvercin aynada kimi görüyor? 1981 Epstein deneyi, Uchino 2014 ve Bochum 2021 çalışmaları: eğitimle yöneliyor, kendiliğinden tanımıyor.
-- [Güvercin gece nasıl uyur? Kaynaklı rehber](https://guvercinatlasi.com/rehber/guvercin-gece-nasil-uyur/): Güvercin geceleri nasıl uyur, gözü açık kalır mı, sokak lambası uykuyu bozar mı? Laboratuvar çalışmalarından kaynaklı yanıtlar.
-- [Güvercin gece soğuğa nasıl dayanır?](https://guvercinatlasi.com/rehber/guvercin-soguga-nasil-dayanir/): Güvercin sıfır derecede geceyi nasıl geçirir? Göğüs kası titremesi, bacaklardan ısı kaybı ve gece vücut sıcaklığı düşüşü, kaynaklarıyla.
-- [Güvercinin boynu neden renk değiştirir?](https://guvercinatlasi.com/rehber/guvercin-boynu-neden-renk-degistirir/): Güvercin boynundaki yeşil ve mor parıltı, tüydeki keratin korteks girişimiyle oluşan yapısal renktir ve bakış açısına göre değişir. Kaynaklı yazı.
-- [Neden hiç yavru güvercin görmeyiz?](https://guvercinatlasi.com/rehber/yavru-guvercin-neden-gorulmez/): Yavru güvercinler çatılarda, köprülerde görüş dışı yuvada 25 ile 32 gün kalır ve yetişkine benzer çıkar. Güvercin sütü ve ipuçları, kaynaklarıyla.
-- [Sokak güvercini nereden geldi?](https://guvercinatlasi.com/rehber/sokak-guvercini-nereden-geldi/): Sokak güvercini yabani değil, evcil güvercinin soyundan gelen feral bir kuş. Yarış güvercini bağı ve evcilleşme, üç genetik çalışmayla.
-- [Güvercin sürüsünün lideri var mı?](https://guvercinatlasi.com/rehber/guvercin-surusunun-lideri-var-mi/): Güvercin sürüsünün lideri var mı? GPS ile ölçülen liderlik sırası, önde uçan kuş, hız ve deneyim etkisi ve demokratik karar görüşü üzerine kaynaklı yazı.
 
 ## Levhalar ve araçlar
 
@@ -64,7 +50,7 @@
 
 ## Site
 
-- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını ve güvercin davranışını akademik kaynaklara dayanarak anlatan yazılı atlas. İlk ırk sayfası: Şebap.
+- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını akademik kaynaklara dayanarak anlatan yazılı atlas. İlk ırk sayfası: Şebap.
 - [Hakkında](https://guvercinatlasi.com/hakkinda/): Güvercin Atlası nedir, bilgileri nereden alır, görselleri nasıl hazırlanır: kaynak ilkemiz ve kanalımız.
 - [Gizlilik ve Çerez Politikası](https://guvercinatlasi.com/gizlilik/): Güvercin Atlası gizlilik ve çerez politikası: çerez ve analitik kullanmıyoruz; tek form e-posta bülteni. Barındırma ve gömülü videolar hakkında bilgiler.
 - [İletişim](https://guvercinatlasi.com/iletisim/): Güvercin Atlası ile iletişim: düzeltme ve kaynak önerileri için e-posta adresimiz ve YouTube kanalımız.

@@ -1,50 +1,55 @@
 # Güvercin Atlası
 
-> Türkiye'nin güvercin ırklarını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe 3D ve yazılı atlas. Ana sayfa (/) ve İngilizce ana sayfa (/en/) doğrudan 3D Güvercinlik direği, sekizgen kümes kitaplık ve yem avlusudur. Her sayfada kaynakça vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced 3D and written atlas of Turkish pigeon breeds; the English 3D loft homepage is at /en/ and breed pages are under /en/breeds/.
+> Türkiye'nin 13 yerli güvercin ırkını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe ve İngilizce 3D yazılı atlas. Ana sayfa (/) ve İngilizce ana sayfa (/en/) doğrudan 3D Güvercinlik direği, sekizgen kümes kitaplık ve yem avlusudur. Her ırk sayfasında kaynakça ve kaynaklı sık sorulan sorular vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar ve 3D modeller yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced 3D and written atlas of 13 Turkish pigeon breeds; the English 3D loft homepage is at /en/ and breed pages with a comparison table are under /en/breeds/.
 
 - YouTube: https://www.youtube.com/@guvercinatlasi
 - Instagram: https://www.instagram.com/guvercinatlasi/
 - Levha posterleri (Etsy): https://atlasofpigeons.etsy.com
 - İletişim: iletisim@guvercinatlasi.com
 
-## Irk Atlası
+## Irk Atlası ve Karşılaştırma Tablosu (13 Irk)
 
-- [Irk Atlası: Türk güvercin ırkları](https://guvercinatlasi.com/irklar/): Türk güvercin ırkları, kullanım amacına göre gruplanmış dizin: taklacı, dalıcı, makaracı, dönücü, posta, form ve süs ırkları.
-- [Şebap güvercini (Şebap kuşu): özellikleri ve renkleri](https://guvercinatlasi.com/irklar/sebap/): Şebap kuşu Şanlıurfa'ya özgü, iri başlı, paçalı süs güvercini. Özellikleri, beş renk çeşidi, puan tablosu ve DNA'sı; akademik kaynaklarıyla.
-- [Mısıri güvercini: özellikleri ve çok kısa gagası](https://guvercinatlasi.com/irklar/misiri/): Mısıri güvercini İstanbul'un küçük, küp başlı süs kuşu. Gagası ortalama 9,8 mm; araştırmacılara göre Türkiye'de kayıtlı en kısa gaga.
+- [Türk Güvercin Irkları: 13 Irk, Özellikleri ve Tablosu](https://guvercinatlasi.com/irklar/): Türkiye'nin 13 yerli güvercin ırkı: taklacı, dalıcı, makaracı, dönücü, form ve süs grupları, karşılaştırmalı ölçü tablosu ve kaynaklı dosyalar.
+- [Türk Güvercin Irkları Karşılaştırma Tablosu (13 Irk)](https://guvercinatlasi.com/irklar/#tablo): 13 ırkın yerel adları, kullanım grubu, yöresi, akademik ortalama ağırlıkları, resmî tescil durumu ve ücretsiz PDF bağlantıları.
+- [Adana güvercini: özellikleri, dalışı ve gerdanı](https://guvercinatlasi.com/irklar/adana-dalicisi/): Çukurova'nın gerdanlı dalıcısı Adana güvercini: pırıltıya dik dalışı, renk ve işaret adları, beden ölçüleri, akrabalığı ve tescil durumu. Kaynaklı.
 - [Ankara taklacısı güvercini: adı, ölçüleri](https://guvercinatlasi.com/irklar/ankara-taklacisi/): Ankara'da yetiştirilen taklacı güvercin: hangi ırk olduğu, 199 kuşluk ölçüm, paça ve renk, Kırıkkale karşılaştırması ve tescil durumu. Kaynaklı.
-- [Kelebek güvercini: Edremit Kelebeği](https://guvercinatlasi.com/irklar/kelebek/): Edremit Kelebeği: 2012'de Resmî Gazete'de tescil, gaga-kuyruk ekseninde dönüş, renk çeşitleri ve resmî tanımın sayıları. Akademik kaynaklarıyla.
-- [Mardin güvercini: takla, fişekleme ve adı](https://guvercinatlasi.com/irklar/mardin-takla/): Takla, oyun kuşu ya da damcı diye de bilinen Mardin güvercini: adı, fişekleyen uçuşu, beyin çalışması, 22 ırk arasındaki yeri ve tescil durumu. Kaynaklı.
-- [Urfa taklacısı güvercini: Yapışan, paça](https://guvercinatlasi.com/irklar/urfa-taklacisi/): Şanlıurfa'nın paçalı taklacısı Yapışan: kuşçu kültüründeki yeri, 128 kuşluk ölçüm, Gök, Arap ve Beyaz çeşitleri, adın iki anlamı ve tescil durumu.
-- [Sivas taklacısı güvercini: tarif ve tescil](https://guvercinatlasi.com/irklar/sivas-taklacisi/): Sivas taklacısı güvercini: yerli ırk listelerindeki yeri, araştırmacıların basına verdiği tarif ve tescil konusunda belgelenenler. Kaynaklı.
-- [Adana güvercini: dalışı ve gerdanı](https://guvercinatlasi.com/irklar/adana-dalicisi/): Çukurova'nın gerdanlı dalıcısı Adana güvercini: pırıltıya dik dalışı, renk ve işaret adları, beden ölçüleri, akrabalığı ve tescil durumu. Kaynaklı.
-- [Bursa Oynarı güvercini: tescil ve tipler](https://guvercinatlasi.com/irklar/bursa-oynari/): Bursa'nın ak kanatlı ak kuyruklu uçuş güvercini: 2010 tescili, Karabaş'tan Kalaça'ya tipleri, iki ölçüm çalışması ve makaracı uçuşu. Kaynaklı.
 - [Angut (Ankut) güvercini: özellikleri ve renkleri](https://guvercinatlasi.com/irklar/ankut/): Angut güvercini Şanlıurfa'ya özgü, ensesi tepeli, paçalı bir form kuşu. Özellikleri, dört rengi, 146 kuşluk ölçüm ve Ankut adıyla farkı.
-- [İskenderun güvercini: kökeni ve ölçüleri](https://guvercinatlasi.com/irklar/iskenderun/): Avrupa'da Scandaroon diye bilinen İskenderun güvercini: tartışmalı kökeni, Hatay ölçümleri, Avrupa tarifi ve ırk sorunu. Akademik kaynaklarıyla.
-- [Tavuskuyruk güvercini: dokuz adlı süs kuşu](https://guvercinatlasi.com/irklar/tavuskuyruk/): Fantail karşılığı süs güvercini Tavuskuyruk: yerel adları, Avrupa kitaplarındaki yelpaze kuyruk ve Türk kaynaklarındaki boşluklar. Kaynaklarıyla.
+- [Bursa Oynarı güvercini: özellikleri, tipleri ve uçuşu](https://guvercinatlasi.com/irklar/bursa-oynari/): Bursa'nın ak kanatlı ak kuyruklu uçuş güvercini: 2010 tescili, Karabaş'tan Kalaça'ya tipleri, iki ölçüm çalışması ve makaracı uçuşu. Kaynaklı.
 - [Hünkâri güvercini: özellikleri, çeşitleri](https://guvercinatlasi.com/irklar/hunkari/): Hünkâri güvercini özellikleri: göğüste gül, sivri tepe, gür paça. Gaga ve ölçüler, altı desen grubu, Oriental Frill farkı ve resmî tescil. Kaynaklı.
+- [İskenderun (Scandaroon) güvercini: özellikleri ve kökeni](https://guvercinatlasi.com/irklar/iskenderun/): İskenderun (Scandaroon) güvercini özellikleri, Hatay ölçümleri, kıvrık gagası, tartışmalı kökeni ve Avrupa tarifi. Akademik kaynaklarıyla.
+- [Edremit Kelebek güvercini: özellikleri, renkleri ve dönüşü](https://guvercinatlasi.com/irklar/kelebek/): Edremit Kelebeği: 2012'de Resmî Gazete'de tescil, gaga-kuyruk ekseninde dönüş, renk çeşitleri ve resmî tanımın sayıları. Akademik kaynaklarıyla.
+- [Mardin Taklacı güvercini: özellikleri, takla ve fişekleme](https://guvercinatlasi.com/irklar/mardin-takla/): Takla, oyun kuşu ya da damcı diye de bilinen Mardin güvercini: adı, fişekleyen uçuşu, beyin çalışması, 22 ırk arasındaki yeri ve tescil durumu. Kaynaklı.
+- [Mısıri güvercini: 1 cm'yi bulmayan gaga ve özellikleri](https://guvercinatlasi.com/irklar/misiri/): Mısıri'nin gagası ortalama 9,8 mm, yumurtalarının yalnız %60'ından yavru çıkıyor. İstanbul'un küp başlı süs kuşu: özellikleri ve kaynakları.
+- [Şebap güvercini: renkleri ve 150 puanlık standart](https://guvercinatlasi.com/irklar/sebap/): Şanlıurfa'nın iri başlı, paçalı süs kuşu Şebap: Miski, Arap ve diğer renkleri, federasyonun 150 puanlık tablosu ve eleme sebepleri. Kaynaklarıyla.
+- [Sivas taklacısı güvercini: tarif ve tescil](https://guvercinatlasi.com/irklar/sivas-taklacisi/): Sivas taklacısı güvercini: yerli ırk listelerindeki yeri, araştırmacıların basına verdiği tarif ve tescil konusunda belgelenenler. Kaynaklı.
+- [Tavuskuyruk güvercini: dokuz adlı süs kuşu](https://guvercinatlasi.com/irklar/tavuskuyruk/): Fantail karşılığı süs güvercini Tavuskuyruk: yerel adları, Avrupa kitaplarındaki yelpaze kuyruk ve Türk kaynaklarındaki boşluklar. Kaynaklarıyla.
+- [Urfa taklacısı güvercini: Yapışan, paça](https://guvercinatlasi.com/irklar/urfa-taklacisi/): Şanlıurfa'nın paçalı taklacısı Yapışan: kuşçu kültüründeki yeri, 128 kuşluk ölçüm, Gök, Arap ve Beyaz çeşitleri, adın iki anlamı ve tescil durumu.
 
-## Levhalar ve araçlar
+## Ücretsiz PDF Fasiküller, Levhalar ve Araçlar
 
-- [Ücretsiz PDF: Güvercin Atlası Fasikül 1, Şebap ve Mısıri](https://guvercinatlasi.com/fasikul/): Güvercin Atlası Cilt 1, Fasikül 1: Şebap ve Mısıri. 28 sayfa, 21 levha, her bilgi kaynaklı. Ücretsiz Türkçe PDF.
-- [Ücretsiz PDF: Mardin Takla İnternet Fasikülü](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_MardinTakla_TR.pdf): Mardin Takla tek-ırk internet fasikülü. 16 sayfa, 2,9 MB, 10 kaynak (Savaş & Erdem 2021, 2026; Özmen 1981; Yılmaz vd. 2012; Çalışlar vd. 2025; Üçtepe vd. 2023; Akbağ vd. 2026; Türk Haber 2022; Türk Patent Coğrafi İşaretler Portalı). Ücretsiz Türkçe PDF (https://guvercinatlasi.com/fasikul/#mardin-takla).
-- [Ücretsiz PDF: Kelebek İnternet Fasikülü](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_Kelebek_TR.pdf): Kelebek (Edremit Kelebeği) tek-ırk internet fasikülü. 16 sayfa, 3,2 MB, 5 kaynak (Erdem vd. 2018, 2024; Resmî Gazete 2012/61 Ek-49; Savaş & Erdem 2021, 2026). Ücretsiz Türkçe PDF (https://guvercinatlasi.com/fasikul/#kelebek).
-- [Ücretsiz PDF: Adana Dalıcısı İnternet Fasikülü](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_AdanaDalicisi_TR.pdf): Adana Dalıcısı tek-ırk internet fasikülü. 16 sayfa, 2,8 MB, 11 kaynak (Özbaşer vd. 2018; Özbek 2022, 2023, 2024, 2026; Savaş & Erdem 2021, 2022, 2026; Yılmaz & Boz 2012; Resmî Gazete 2013/46 Ek-53; Tarım ve Orman Bakanlığı 2022). Ücretsiz Türkçe PDF (https://guvercinatlasi.com/fasikul/#adana-dalicisi).
-- [Ücretsiz PDF: Bursa Oynarı İnternet Fasikülü](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_BursaOynari_TR.pdf): Bursa Oynarı tek-ırk internet fasikülü. 16 sayfa, 2,8 MB, 9 kaynak (Resmî Gazete 2010/27 Ek-41; Balcı vd. 2018; Şimşek vd. 2024; Savaş & Erdem 2021, 2026; Yılmaz & Boz 2012; Bursa Büyükşehir Belediyesi 2013 / Uludağ Üniv. 2010 raporu; VDT). Ücretsiz Türkçe PDF (https://guvercinatlasi.com/fasikul/#bursa-oynari).
+- [Ücretsiz PDF Fasiküller: Güvercin Atlası](https://guvercinatlasi.com/fasikul/): Güvercin Atlası ücretsiz Türkçe PDF fasikülleri: Şebap ve Mısıri (28 s.) ile Mardin Takla, Kelebek, Adana Dalıcısı ve Bursa Oynarı (16 s.).
+- [Ücretsiz PDF: Güvercin Atlası Cilt 1, Fasikül 1: Şebap ve Mısıri](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf): Şebap ve Mısıri: 28 sayfa, 21 levha, 12 kaynak. Ücretsiz Türkçe PDF. (https://guvercinatlasi.com/fasikul/)
+- [Ücretsiz PDF: Güvercin Atlası İnternet Fasikülü: Mardin Takla](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_MardinTakla_TR.pdf): Mardin Takla tek-ırk internet fasikülü: 16 sayfa, 2,9 MB, 10 kaynak. Ücretsiz Türkçe PDF. (https://guvercinatlasi.com/fasikul/#mardin-takla)
+- [Ücretsiz PDF: Güvercin Atlası İnternet Fasikülü: Kelebek (Edremit Kelebeği)](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_Kelebek_TR.pdf): Kelebek (Edremit Kelebeği) tek-ırk internet fasikülü: 16 sayfa, 3,2 MB, 5 kaynak. Ücretsiz Türkçe PDF. (https://guvercinatlasi.com/fasikul/#kelebek)
+- [Ücretsiz PDF: Güvercin Atlası İnternet Fasikülü: Adana Dalıcısı](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_AdanaDalicisi_TR.pdf): Adana Dalıcısı tek-ırk internet fasikülü: 16 sayfa, 2,8 MB, 11 kaynak. Ücretsiz Türkçe PDF. (https://guvercinatlasi.com/fasikul/#adana-dalicisi)
+- [Ücretsiz PDF: Güvercin Atlası İnternet Fasikülü: Bursa Oynarı](https://guvercinatlasi.com/assets/indir/GuvercinAtlasi_BursaOynari_TR.pdf): Bursa Oynarı tek-ırk internet fasikülü: 16 sayfa, 2,8 MB, 9 kaynak. Ücretsiz Türkçe PDF. (https://guvercinatlasi.com/fasikul/#bursa-oynari)
+- [Ücretsiz PDF: Güvercin Tüy Rengi Tanıma Kartı](https://guvercinatlasi.com/tuy-rengi-karti/): Türk güvercinlerinde 16 renk adı ve 15 desen, nişane adı; her satır yazar, yıl ve sayfayla kaynaklı. A4 ve Letter, 2 sayfa, ücretsiz PDF.
+- [Güvercin Terimleri Sözlüğü: 135 Terim](https://guvercinatlasi.com/sozluk/): Türk güvercinciliğinin 135 terimi; İngilizce karşılık, okunuş ve kaynakla. Takla, fişekleme, paça, pul, şal, Bango.
 - [Gravür levhalar: Türk güvercin ırkları](https://guvercinatlasi.com/levhalar/): Türk güvercin ırklarının gravür levha posterleri: Irk Atlası'ndan on iki ırk için birer levha, ırk sayfası ve Etsy bağlantısıyla.
 - [Hangi güvercin ırkısın?](https://guvercinatlasi.com/irk-testi/): Yedi kısa soruya cevap ver, Türkiye'nin yerli güvercin ırklarından hangisine benzediğini öğren. Veri toplanmaz, çerez yok.
-- [Güvercinlik (Ana sayfa): 3D Türk güvercin ırkları ve ücretsiz atlas kitaplığı](https://guvercinatlasi.com/): On üç Türk güvercin ırkı tek ahşap güvercinlik direğinde; alt katında ücretsiz PDF atlasların durduğu sekizgen kümes kitaplık ve yem avlusu.
+- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını akademik kaynaklara dayanarak anlatan 3D ve yazılı atlas: 13 ırk, ücretsiz PDF fasiküller ve kaynaklı sayfalar.
 
-## English
+## English (13 Breeds & Comparison Table)
 
 - [Atlas of Pigeons: 3D Turkish Pigeon Breeds, Sourced](https://guvercinatlasi.com/en/): Thirteen Turkish pigeon breeds on a 3D rotating loft pole, with an octagonal loft library, sourced breed pages, and free printable guides.
-- [Turkish Pigeon Breeds: A Sourced Atlas](https://guvercinatlasi.com/en/breeds/): Thirteen Turkish pigeon breeds, from the Adana Dewlap to the Urfa Tumbler, described only from published sources, with engraved atlas plates.
-- [Hunkari (Classic Oriental Frill) Pigeon](https://guvercinatlasi.com/en/breeds/hunkari/): Hunkari (Classic Manisa Hunkari / Old Fashioned Oriental Frill): chest frill, peak crest, feathered feet, six pattern groups, and 2020 official registration. Sourced.
+- [Turkish Pigeon Breeds: 13 Breeds, Traits & Comparison Table](https://guvercinatlasi.com/en/breeds/): Thirteen Turkish pigeon breeds with a sourced comparison table: tumblers, divers, rollers, spinners, form and ornamental breeds, plus free PDF guides.
+- [Turkish Pigeon Breeds Comparison Table (13 Breeds)](https://guvercinatlasi.com/en/breeds/#table): Sourced comparison table covering local names, group, region, average weight, official registration, and free Turkish PDF guides.
 - [Adana Dewlap Pigeon: Dive and Dewlap](https://guvercinatlasi.com/en/breeds/adana-dalicisi/): Adana Dewlap, the dewlap diver of Çukurova: its near-vertical dive at a glint, color and marking names, body size, relatives, registration. Sourced.
 - [Ankara Tumbler Pigeon: Name, Not Breed](https://guvercinatlasi.com/en/breeds/ankara-taklacisi/): The tumbler pigeon raised in Ankara: which breed it is, measurements of 199 birds, leg feathering and color, Kırıkkale comparison, registration. Sourced.
 - [Ankut (Angut) Pigeon: Two Names](https://guvercinatlasi.com/en/breeds/ankut/): Is the Angut measured in Şanlıurfa the same bird as the singing Ankut of the compilations? 146 birds measured, colors, and where sources disagree.
 - [Bursa Roller Pigeon: Types and Flight](https://guvercinatlasi.com/en/breeds/bursa-oynari/): Bursa Roller (Bursa Oynarı): black-bodied, white-winged flight pigeon. 2010 registration, types, two measurement studies, roller or tumbler. Sourced.
-- [Scandaroon Pigeon: Disputed Origin](https://guvercinatlasi.com/en/breeds/iskenderun/): Scandaroon (Iskenderun pigeon): a large, long-necked breed. Hatay measurements, old European sources, disputed origin, no official registration. Sourced.
+- [Hunkari (Oriental Frill) Pigeon: Traits, Crest & History](https://guvercinatlasi.com/en/breeds/hunkari/): Hunkari (Manisa Hunkari / Classic Oriental Frill): chest frill, peak crest, feathered feet, six pattern groups, and 2020 official registration.
+- [Scandaroon Pigeon: Traits, Size & Origin](https://guvercinatlasi.com/en/breeds/iskenderun/): Scandaroon (Iskenderun) pigeon traits, body measurements from Hatay, long curved beak, European records, and disputed origin. Cited academic sources.
 - [Kelebek Pigeon: Edremit Spinning Breed](https://guvercinatlasi.com/en/breeds/kelebek/): Kelebek (Edremit Kelebek) pigeon: spins on its beak-to-tail axis. 2012 registration, 83-bird measurement, colors, other Kelebek types. Sourced.
 - [Mardin Clap Tumbler Pigeon: Takla Flight](https://guvercinatlasi.com/en/breeds/mardin-takla/): Mardin Clap Tumbler (Takla): a Turkish tumbler pigeon known for its dive and steep climb. Names, flight, brain study, breed status. Cited sources.
 - [Turkish Misiri Pigeon: Short Beak](https://guvercinatlasi.com/en/breeds/misiri/): Turkish Misiri, Istanbul's short-beaked ornamental pigeon: names, history, how to recognize it, patterns, and how a short beak affects breeding. Cited.
@@ -56,9 +61,6 @@
 
 ## Site
 
-- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını akademik kaynaklara dayanarak anlatan 3D ve yazılı atlas: 13 ırk, ücretsiz PDF fasiküller ve kaynaklı sayfalar.
 - [Hakkında](https://guvercinatlasi.com/hakkinda/): Güvercin Atlası nedir, bilgileri nereden alır, görselleri nasıl hazırlanır: kaynak ilkemiz ve kanalımız.
-- [Gizlilik ve Çerez Politikası](https://guvercinatlasi.com/gizlilik/): Güvercin Atlası gizlilik ve çerez politikası: çerez ve analitik kullanmıyoruz; tek form e-posta bülteni. Barındırma ve gömülü videolar hakkında bilgiler.
+- [Gizlilik ve Çerez Politikası](https://guvercinatlasi.com/gizlilik/): Güvercin Atlası gizlilik politikası: çerez kullanmıyoruz, yalnız çerezsiz sayaç var; tek form e-posta bülteni. Barındırma ve gömülü videolar.
 - [İletişim](https://guvercinatlasi.com/iletisim/): Güvercin Atlası ile iletişim: düzeltme ve kaynak önerileri için e-posta adresimiz ve YouTube kanalımız.
-- [Ücretsiz PDF: Güvercin Tüy Rengi Tanıma Kartı](https://guvercinatlasi.com/tuy-rengi-karti/): Türk güvercinlerinde 16 renk adı ve 15 desen, nişane adı; her satır yazar, yıl ve sayfayla kaynaklı. A4 ve Letter, 2 sayfa, ücretsiz PDF.
-- [Güvercin terimleri sözlüğü: takla, paça, pul ve fazlası](https://guvercinatlasi.com/sozluk/): Türk güvercinciliğinin 135 terimi; İngilizce karşılık, okunuş ve kaynakla. Takla, fişekleme, paça, pul, şal, Bango.

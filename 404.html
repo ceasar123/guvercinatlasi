@@ -12,6 +12,18 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
+<style id="stil-404">
+.oda>.kartlar-404{width:min(var(--bant),100% - 2*var(--pay));display:grid;grid-template-columns:1fr;gap:18px;margin:32px auto 0;text-align:left}
+.kart-404{display:block;padding:22px 20px;border:1px solid var(--murekkep);border-bottom:4px solid var(--murekkep);background:var(--kagit-acik);text-decoration:none;color:var(--kemik);transition:background .15s,color .15s}
+.kart-404:hover,.kart-404:focus-visible{background:var(--murekkep);color:var(--kagit-acik)}
+.kart-404 .etiket-404{display:inline-block;position:relative;padding-bottom:6px;margin-bottom:10px;font:550 13px/18px var(--levha);letter-spacing:.09em;text-transform:uppercase;color:var(--gumus)}
+.kart-404 .etiket-404::after{content:"";position:absolute;left:0;bottom:0;width:24px;height:2px;background:var(--kirmizi)}
+.kart-404 h2{font-family:var(--metin);font-style:italic;font-weight:500;font-variation-settings:normal;text-transform:none;letter-spacing:0;font-size:24px;line-height:30px;margin:0 0 8px;color:inherit}
+.kart-404 p{margin:0;font-size:17px;line-height:24px;color:var(--gumus)}
+.kart-404:hover .etiket-404,.kart-404:hover p,.kart-404:focus-visible .etiket-404,.kart-404:focus-visible p{color:var(--kagit-acik)}
+@media (min-width:768px){.oda>.kartlar-404{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media (min-width:1024px){.oda>.kartlar-404{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -27,6 +39,33 @@
 <h1 style="margin:0 auto .6em;text-align:center;line-height:1.18">Bu sayfa artık yok</h1>
 <p>Güvercin Atlası yalnız ırklara odaklanıyor. Aradığınız sayfa kaldırılmış ya da adresi yanlış yazılmış olabilir.</p>
 <p class="dugme-satir"><a class="dugme" href="/irklar/">Irk Atlası'na git</a></p>
+<div class="kartlar-404" aria-label="Önerilen sayfalar">
+  <a class="kart-404" href="/">
+    <span class="etiket-404">Ana sayfa</span>
+    <h2>3D Güvercinlik</h2>
+    <p>On üç Türk güvercin ırkı ahşap direkte; alt katta ücretsiz kümes kitaplık ve yem avlusu.</p>
+  </a>
+  <a class="kart-404" href="/irklar/">
+    <span class="etiket-404">Dizin ve tablo</span>
+    <h2>13 Irk Atlası ve Tablosu</h2>
+    <p>Kullanım grupları, Türkiye ırk haritası ve kaynaklı karşılaştırma tablosu.</p>
+  </a>
+  <a class="kart-404" href="/fasikul/">
+    <span class="etiket-404">Ücretsiz PDF</span>
+    <h2>5 Ücretsiz PDF Fasikül</h2>
+    <p>Şebap ve Mısıri (28 s.) ile Mardin Takla, Kelebek, Adana Dalıcısı ve Bursa Oynarı (16 s.).</p>
+  </a>
+  <a class="kart-404" href="/sozluk/">
+    <span class="etiket-404">Kaynaklı sözlük</span>
+    <h2>135 Terimli Sözlük</h2>
+    <p>Türk güvercinciliğinin uçuş, beden, renk ve kümes terimleri; İngilizce karşılık ve okunuşlarıyla.</p>
+  </a>
+  <a class="kart-404" href="/en/" hreflang="en" lang="en">
+    <span class="etiket-404">English</span>
+    <h2>English Breed Atlas</h2>
+    <p>3D Turkish pigeon loft pole and thirteen sourced breed files in English.</p>
+  </a>
+</div>
 </section>
 </main>
 <footer class="alt">

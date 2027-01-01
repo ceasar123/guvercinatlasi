@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /onizleme/
+Disallow: /pilot_sebap/
+Disallow: /_kaynak/
 
 Sitemap: https://guvercinatlasi.com/sitemap.xml

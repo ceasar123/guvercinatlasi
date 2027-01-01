@@ -1,42 +1,885 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://guvercinatlasi.com/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/sebap/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/hakkinda/</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/gizlilik/</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/iletisim/</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/fasikul/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/tuy-rengi-karti/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/misiri/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/ankara-taklacisi/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/kelebek/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/mardin-takla/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/urfa-taklacisi/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/sivas-taklacisi/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/adana-dalicisi/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/bursa-oynari/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/ankut/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/iskenderun/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/tavuskuyruk/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/irklar/hunkari/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/hunkari/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/adana-dalicisi/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/ankara-taklacisi/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/ankut/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/bursa-oynari/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/iskenderun/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/kelebek/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/mardin-takla/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/misiri/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/sebap/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/sivas-taklacisi/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/tavuskuyruk/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/breeds/urfa-taklacisi/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://guvercinatlasi.com/levhalar/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://guvercinatlasi.com/en/plates/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://guvercinatlasi.com/irk-testi/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://guvercinatlasi.com/sozluk/</loc><lastmod>2026-12-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://guvercinatlasi.com/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/"/>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/"/>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/fasikul/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul1-b3-kapak.webp</image:loc>
+      <image:title>Güvercin Atlası Cilt 1, Fasikül 1 kapağı: parşömen zemin üzerinde ahşap güvercinlik direğinin iki tüneğinde 3D Mısıri ve Şebap modelleri, altta Şebap ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul1-b3-s07.webp</image:loc>
+      <image:title>Fasikül sayfa 7: ahşap tünek üzerinde beş açıdan (ön, çapraz, yan, arka çapraz, arka) 3D Şebap modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul1-b3-s09.webp</image:loc>
+      <image:title>Fasikül sayfa 9: beş Şebap renk çeşidi (Miski, Kürenk, Çakmaklı, Gök, Arap) çerçeveli gravür levhalarda ölçülen oranlarıyla ve sağ altta 3D Miski modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul1-b3-s20.webp</image:loc>
+      <image:title>Fasikül sayfa 20: ahşap çerçevede 66 Mısıri&apos;nin erkek ve dişi ölçüm fişi, aynı ölçekte göz ve gaga şeması ve sağda kumpas.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-mardin-takla-kapak.webp</image:loc>
+      <image:title>Mardin Takla internet fasikülü kapağı: parşömen zemin üzerinde ahşap güvercinlik direği ve tüneğinde 3D Mardin Takla modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-mardin-takla-o1.webp</image:loc>
+      <image:title>Mardin Takla fasikülü sayfa 5: ahşap tünek üzerinde ön, çapraz, yan, arka çapraz ve arka açılardan 3D Mardin Takla modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-mardin-takla-o2.webp</image:loc>
+      <image:title>Mardin Takla fasikülü sayfa 8: Takla, Baska ve Posta beyin ve canlı ağırlık ahşap cetvelleri ile 22 yerli ırk arasında göreli Öklid mesafesi şeması ve 3D...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-mardin-takla-o3.webp</image:loc>
+      <image:title>Mardin Takla fasikülü sayfa 11: çivi ve telle asılı ahşap çerçevede açık mavi-gri gövdeli, çift siyah kanat bantlı ve beyaz paçalı Mardin Takla gravür levhası.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-kelebek-kapak.webp</image:loc>
+      <image:title>Kelebek internet fasikülü kapağı: parşömen zemin üzerinde ahşap güvercinlik direği ve tüneğinde beyaz 3D Edremit Kelebeği modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-kelebek-o1.webp</image:loc>
+      <image:title>Kelebek fasikülü sayfa 5: ahşap tünek üzerinde ön, çapraz, yan, arka çapraz ve arka açılardan 3D Edremit Kelebeği modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-kelebek-o2.webp</image:loc>
+      <image:title>Kelebek fasikülü sayfa 8: Edremit ve Muradiye Kelebekleri canlı ağırlık ahşap cetveli, Edremit renk dağılımı şeması, iki çalışmanın sayısal özeti ve 3D...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-kelebek-o3.webp</image:loc>
+      <image:title>Kelebek fasikülü sayfa 11: çivi ve telle asılı ahşap çerçevede beyaz gövdeli, siyah kuyruk uçlu ve beyaz paçalı Edremit Kelebeği gravür levhası.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-adana-dalicisi-kapak.webp</image:loc>
+      <image:title>Adana Dalıcısı internet fasikülü kapağı: parşömen zemin üzerinde ahşap güvercinlik direği ve tüneğinde 3D Adana Dalıcısı modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-adana-dalicisi-o1.webp</image:loc>
+      <image:title>Adana Dalıcısı fasikülü sayfa 5: ahşap tünek üzerinde ön, çapraz, yan, arka çapraz ve arka açılardan 3D Adana Dalıcısı modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-adana-dalicisi-o2.webp</image:loc>
+      <image:title>Adana Dalıcısı fasikülü sayfa 4: yan profil 3D Adana Dalıcısı üzerinde baş ve düz alın, gerdan, beyaz yanak ve küpeli boyun, benekli kanat, bacaklar ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-adana-dalicisi-o3.webp</image:loc>
+      <image:title>Adana Dalıcısı fasikülü sayfa 11: çivi ve telle asılı ahşap çerçevede koyu kurşuni-siyah gövdeli, beyaz küpeli boyunlu, benekli kanatlı ve çıplak kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-bursa-oynari-kapak.webp</image:loc>
+      <image:title>Bursa Oynarı internet fasikülü kapağı: parşömen zemin üzerinde ahşap güvercinlik direği ve tüneğinde siyah gövdeli, ak kanatlı ve ak kuyruklu 3D Bursa...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-bursa-oynari-o1.webp</image:loc>
+      <image:title>Bursa Oynarı fasikülü sayfa 5: ahşap tünek üzerinde ön, çapraz, yan, arka çapraz ve arka açılardan 3D Bursa Oynarı modeli.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-bursa-oynari-o2.webp</image:loc>
+      <image:title>Bursa Oynarı fasikülü sayfa 4: yan profil 3D Bursa Oynarı üzerinde göz ve halka, baş ve gaga, şal boyun parıltısı, siyah gövde ve akkanat, akkuyruk ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/fasikul-bursa-oynari-o3.webp</image:loc>
+      <image:title>Bursa Oynarı fasikülü sayfa 11: çivi ve telle asılı ahşap çerçevede siyah gövdeli, beyaz göz halkalı, ak kanatlı, ak kuyruklu ve çıplak kırmızı bacaklı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Ücretsiz PDF Güvercin Atlası Fasikülleri</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/tuy-rengi-karti/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/levhalar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/levhalar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/plates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/levhalar/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-adana-dalicisi.webp</image:loc>
+      <image:title>Levha I: Adana dalıcısı. Koyu kurşuni-siyah tüylü, yanakları ve boyun yanları beyaz, kanatları beyaz benekli ve kanat uçları beyaz, çıplak kırmızı bacaklı,...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankara-taklacisi.webp</image:loc>
+      <image:title>Levha II: Ankara taklacısı. Açık krem-beyaz tüylü, kanat uçları ve kuyruğu uçuk boz-gri tonlu, düz başlı, pembe gagalı ve beyaz paçalı bir güvercin yandan....</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankut.webp</image:loc>
+      <image:title>Levha III: Ankut (Angut). Düz koyu kızıl-kahverengi tüylü, başının arkasında dik tepesi ve alnında küçük perçemi olan, ayaklarını örten uzun koyu kızıl...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-bursa-oynari.webp</image:loc>
+      <image:title>Levha IV: Bursa Oynarı. Siyah gövdeli, boynu mor ve yeşil parlayan, beyaz göz halkalı, açık pembe gagalı, kanat uçları ve kuyruğu beyaz, çıplak kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-iskenderun.webp</image:loc>
+      <image:title>Levha V: İskenderun. Siyah-beyaz alaca (başı, ensesi, boyun arkası ve kuyruk ucu siyah, gövdesi ve kanatları beyaz), uzun kıvrık açık pembe gagalı, kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-kelebek.webp</image:loc>
+      <image:title>Levha VI: Kelebek. Beyaz gövdeli, kuyruk ucu siyah, koyu gözlü, açık pembe gagalı, düz başlı ve beyaz paçalı bir güvercin yandan. Çerçeveli krem zemin...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-mardin-takla.webp</image:loc>
+      <image:title>Levha VII: Mardin (Takla). Açık mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, düz başlı ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-misiri.webp</image:loc>
+      <image:title>Levha VIII: Mısıri. Beyaz gövdeli, kanat örtüsü ve kuyruğu mavi-gri, çok kısa pembe gagalı, iri koyu gözlü, göğsünde kıvrık tüyleri ve çıplak kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sebap.webp</image:loc>
+      <image:title>Levha IX: Şebap. Krem-beyaz gövdeli, göğsü yumuşak turuncu, kanadı kahverengi pullu, pembe gagalı, açık gözlü, uzun beyaz paçalı bir güvercin otlu zemin...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sivas-taklacisi.webp</image:loc>
+      <image:title>Levha X: Sivas taklacısı. Koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü,...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-tavuskuyruk.webp</image:loc>
+      <image:title>Levha XI: Tavuskuyruk. Bembeyaz tüylü, göğsü öne kabarık, başı geriye yaslı, kuyruğunu yelpaze gibi dik açmış, çıplak kırmızı bacaklı bir güvercin yandan....</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-urfa-taklacisi.webp</image:loc>
+      <image:title>Levha XII: Urfa taklacısı. Mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, turuncu gözlü, düz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Gravür levhalar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/sozluk/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irk-testi/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/hakkinda/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/iletisim/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/gizlilik/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/adana-dalicisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/adana-dalicisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/adana-dalicisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/adana-dalicisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-adana-dalicisi.webp</image:loc>
+      <image:title>Adana dalıcısı 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-adana-dalicisi.webp</image:loc>
+      <image:title>Gravür tarzı çizim: koyu kurşuni-siyah tüylü, yanakları ve boyun yanları beyaz, kanatları beyaz benekli ve kanat uçları beyaz, çıplak kırmızı bacaklı, düz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-adana-dalicisi.webp</image:loc>
+      <image:title>Atlas levhası I: koyu kurşuni-siyah tüylü, yanakları ve boyun yanları beyaz, kanatları beyaz benekli ve kanat uçları beyaz, çıplak kırmızı bacaklı, düz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-adana-dalicisi.jpg</image:loc>
+      <image:title>Adana dalıcısı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/ankara-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/ankara-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/ankara-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/ankara-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-ankara-taklacisi.webp</image:loc>
+      <image:title>Ankara taklacısı güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-ankara-taklacisi.webp</image:loc>
+      <image:title>Gravür tarzı çizim: açık krem-beyaz tüylü, kanat uçları ve kuyruğu uçuk boz-gri tonlu, düz başlı, pembe gagalı ve beyaz paçalı bir güvercin yandan.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankara-taklacisi.webp</image:loc>
+      <image:title>Atlas levhası II: açık krem-beyaz tüylü, kanat uçları ve kuyruğu uçuk boz-gri tonlu, düz başlı, pembe gagalı ve beyaz paçalı bir güvercin yandan.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-ankara-taklacisi.jpg</image:loc>
+      <image:title>Ankara taklacısı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/ankut/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/ankut/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/ankut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/ankut/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-ankut.webp</image:loc>
+      <image:title>Angut (Ankut) güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-ankut.webp</image:loc>
+      <image:title>Gravür tarzı çizim: düz koyu kızıl-kahverengi tüylü, başının arkasında dik tepesi ve alnında küçük perçemi olan, ayaklarını örten uzun koyu kızıl paçalı bir...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankut.webp</image:loc>
+      <image:title>Atlas levhası III: düz koyu kızıl-kahverengi tüylü, başının arkasında dik tepesi ve alnında küçük perçemi olan, ayaklarını örten uzun koyu kızıl paçalı bir...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-ankut.jpg</image:loc>
+      <image:title>Angut (Ankut) güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/bursa-oynari/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/bursa-oynari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/bursa-oynari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/bursa-oynari/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-bursa-oynari.webp</image:loc>
+      <image:title>Bursa Oynarı 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-bursa-oynari.webp</image:loc>
+      <image:title>Gravür tarzı çizim: siyah gövdeli, boynu mor ve yeşil parlayan, beyaz göz halkalı, açık pembe gagalı, kanat uçları ve kuyruğu beyaz, çıplak kırmızı bacaklı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-bursa-oynari.webp</image:loc>
+      <image:title>Atlas levhası IV: siyah gövdeli, boynu mor ve yeşil parlayan, beyaz göz halkalı, açık pembe gagalı, kanat uçları ve kuyruğu beyaz, çıplak kırmızı bacaklı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-bursa-oynari.jpg</image:loc>
+      <image:title>Bursa Oynarı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/hunkari/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/hunkari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/hunkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/hunkari/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-hunkari.webp</image:loc>
+      <image:title>Hünkâri güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-hunkari.webp</image:loc>
+      <image:title>Gravür tarzı çizim: beyaz gövdeli, siyah kanat örtüsünde iki beyaz çizgi ve beyaz uzun uçuş tüyleri bulunan, kuyruğu siyah ve beyaz noktalı, başının arkası...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-hunkari.jpg</image:loc>
+      <image:title>Hünkâri güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/iskenderun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/iskenderun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/iskenderun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/iskenderun/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-iskenderun.webp</image:loc>
+      <image:title>İskenderun güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-iskenderun.webp</image:loc>
+      <image:title>Gravür tarzı çizim: siyah-beyaz alaca (başı, ensesi, boyun arkası ve kuyruk ucu siyah, gövdesi ve kanatları beyaz), uzun kıvrık açık pembe gagalı, kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-iskenderun.webp</image:loc>
+      <image:title>Atlas levhası V: siyah-beyaz alaca (başı, ensesi, boyun arkası ve kuyruk ucu siyah, gövdesi ve kanatları beyaz), uzun kıvrık açık pembe gagalı, kırmızı göz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-iskenderun.jpg</image:loc>
+      <image:title>İskenderun güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/kelebek/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/kelebek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/kelebek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/kelebek/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-kelebek.webp</image:loc>
+      <image:title>Kelebek güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-kelebek.webp</image:loc>
+      <image:title>Gravür tarzı çizim: beyaz gövdeli, kuyruk ucu siyah, koyu gözlü, açık pembe gagalı, düz başlı ve beyaz paçalı bir güvercin yandan.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-kelebek.webp</image:loc>
+      <image:title>Atlas levhası VI: beyaz gövdeli, kuyruk ucu siyah, koyu gözlü, açık pembe gagalı, düz başlı ve beyaz paçalı bir güvercin yandan.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-kelebek.jpg</image:loc>
+      <image:title>Kelebek güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/mardin-takla/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/mardin-takla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/mardin-takla/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/mardin-takla/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-mardin-takla.webp</image:loc>
+      <image:title>Mardin (Takla) güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-mardin-takla.webp</image:loc>
+      <image:title>Gravür tarzı çizim: açık mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, düz başlı ve beyaz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-mardin-takla.webp</image:loc>
+      <image:title>Atlas levhası VII: açık mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, düz başlı ve beyaz...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-mardin-takla.jpg</image:loc>
+      <image:title>Mardin (Takla) güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/misiri/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/misiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/misiri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/misiri/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-misiri.webp</image:loc>
+      <image:title>Mısıri güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-misiri.webp</image:loc>
+      <image:title>Gravür tarzı çizim: beyaz gövdeli, kanat örtüsü ve kuyruğu mavi-gri, çok kısa pembe gagalı, iri koyu gözlü, göğsünde kıvrık tüyleri ve çıplak kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-misiri.webp</image:loc>
+      <image:title>Atlas levhası VIII: beyaz gövdeli, kanat örtüsü ve kuyruğu mavi-gri, çok kısa pembe gagalı, iri koyu gözlü, göğsünde kıvrık tüyleri ve çıplak kırmızı...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-misiri.jpg</image:loc>
+      <image:title>Mısıri güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/sebap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sebap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sebap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sebap/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-sebap.webp</image:loc>
+      <image:title>Şebap güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/levha-sebap.webp</image:loc>
+      <image:title>Gravür tarzı çizim: krem-beyaz gövdeli, göğsü yumuşak turuncu, kanadı kahverengi pullu, pembe gagalı, açık gözlü, uzun beyaz paçalı bir güvercin otlu zemin...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/sebap-cakmakli.webp</image:loc>
+      <image:title>Gravür tarzı çizim: krem tüylü, kanadında siyah pul deseni olan, gagası mavimsi gri Çakmaklı çeşidi bir Şebap güvercini, beyaz paça tüyleriyle pirinç bir...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/sebap-arap.webp</image:loc>
+      <image:title>Gravür tarzı çizim: baştan ayağa parlak siyah tüylü, gözü inci beyazı, ayakları siyah paça tüyleriyle örtülü Arap çeşidi bir Şebap güvercini koyu kızıl...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-boitard-1824-pl10.webp</image:loc>
+      <image:title>1824 tarihli elle renklendirilmiş gravür: gagasının üstünde ve gözlerinin çevresinde kırmızı, etli çıkıntılar olan, kızıl kahve tüylü iri bir güvercin yeşil...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-selby-1835-pl16.webp</image:loc>
+      <image:title>1835 tarihli elle renklendirilmiş gravür: koyu gri tüylü, boynu yeşil ve mor parlayan, gözünün çevresinde sarımsı çıplak deri ve gagasının üstünde açık...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sebap.webp</image:loc>
+      <image:title>Atlas levhası IX: krem-beyaz gövdeli, göğsü yumuşak turuncu, kanadı kahverengi pullu, pembe gagalı, açık gözlü, uzun beyaz paçalı bir güvercin otlu zemin...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Şebap güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/sivas-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sivas-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-sivas-taklacisi.webp</image:loc>
+      <image:title>Sivas taklacısı 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-sivas-taklacisi.webp</image:loc>
+      <image:title>Gravür tarzı çizim: koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü, ayakları...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sivas-taklacisi.webp</image:loc>
+      <image:title>Atlas levhası X: koyu mavi-gri tüylü, kanadında çift koyu bant ve koyu kuyruk ucu bulunan, turuncu gözlü, düz başlı ve incikleri kısa gri tüylü, ayakları...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sivas-taklacisi.jpg</image:loc>
+      <image:title>Sivas taklacısı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/tavuskuyruk/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/tavuskuyruk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/tavuskuyruk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/tavuskuyruk/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-tavuskuyruk.webp</image:loc>
+      <image:title>Tavuskuyruk güvercini 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-selby-1835-pl13.webp</image:loc>
+      <image:title>1835 tarihli elle renklendirilmiş gravür: beyaz gövdeli, kuyruğunu yelpaze gibi dik açmış, başını geriye atmış bir güvercin yandan; altında &apos;Columba livia,...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-tavuskuyruk.webp</image:loc>
+      <image:title>Atlas levhası XI: bembeyaz tüylü, göğsü öne kabarık, başı geriye yaslı, kuyruğunu yelpaze gibi dik açmış, çıplak kırmızı bacaklı bir güvercin yandan.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-tavuskuyruk.jpg</image:loc>
+      <image:title>Tavuskuyruk güvercini</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/irklar/urfa-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/urfa-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/urfa-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/urfa-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-urfa-taklacisi.webp</image:loc>
+      <image:title>Urfa taklacısı (Yapışan) 3D modeli, kendi ahşap tüneğinde</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-urfa-taklacisi.webp</image:loc>
+      <image:title>Gravür tarzı çizim: mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, turuncu gözlü, düz başlı ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-urfa-taklacisi.webp</image:loc>
+      <image:title>Atlas levhası XII: mavi-gri (gök) gövdeli, boynu yeşil ve mor parlayan, kanadında çift siyah bant ve koyu kuyruk bandı bulunan, turuncu gözlü, düz başlı ve...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-urfa-taklacisi.jpg</image:loc>
+      <image:title>Urfa taklacısı (Yapışan)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/"/>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/"/>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/plates/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/levhalar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/plates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/levhalar/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-adana-dalicisi.webp</image:loc>
+      <image:title>Plate I: Adana Dewlap. A dark slate-black pigeon in side view with white cheeks and neck sides, white-speckled wings with white primary tips, a flat...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankara-taklacisi.webp</image:loc>
+      <image:title>Plate II: Ankara Tumbler. A pale cream-white pigeon in side view with faint buff-grey wing tips and tail, a plain smooth head, a pink beak, and white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankut.webp</image:loc>
+      <image:title>Plate III: Ankut (Angut). A solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-bursa-oynari.webp</image:loc>
+      <image:title>Plate IV: Bursa Roller. A glossy black pigeon in side view with a green and purple neck sheen, pale eye rings, a pale pink beak, white wing tips, a white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-iskenderun.webp</image:loc>
+      <image:title>Plate V: Scandaroon (Iskenderun). A black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-kelebek.webp</image:loc>
+      <image:title>Plate VI: Kelebek (Edremit Kelebek). A white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-mardin-takla.webp</image:loc>
+      <image:title>Plate VII: Mardin Clap Tumbler. A pale blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, a plain...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-misiri.webp</image:loc>
+      <image:title>Plate VIII: Turkish Misiri. A small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sebap.webp</image:loc>
+      <image:title>Plate IX: Turkish Sebap. A cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sivas-taklacisi.webp</image:loc>
+      <image:title>Plate X: Sivas Tumbler. A dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-tavuskuyruk.webp</image:loc>
+      <image:title>Plate XI: Turkish Fantail (Tavuskuyruk). A pure white pigeon in side view with a puffed-out chest, head curved back, large upright fan-shaped tail, and bare...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-urfa-taklacisi.webp</image:loc>
+      <image:title>Plate XII: Urfa Tumbler. A blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, an orange eye, a plain...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Engraved plates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/adana-dalicisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/adana-dalicisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/adana-dalicisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/adana-dalicisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-adana-dalicisi.webp</image:loc>
+      <image:title>Adana Dewlap (Adana dalıcısı) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-adana-dalicisi.webp</image:loc>
+      <image:title>Engraving-style drawing: a dark slate-black pigeon in side view with white cheeks and neck sides, white-speckled wings with white primary tips, a flat...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-adana-dalicisi.webp</image:loc>
+      <image:title>Atlas plate I: a dark slate-black pigeon in side view with white cheeks and neck sides, white-speckled wings with white primary tips, a flat forehead, and...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Adana Dewlap (Adana dalıcısı) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/ankara-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/ankara-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/ankara-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/ankara-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-ankara-taklacisi.webp</image:loc>
+      <image:title>Ankara Tumbler pigeon 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-ankara-taklacisi.webp</image:loc>
+      <image:title>Engraving-style drawing: a pale cream-white pigeon in side view with faint buff-grey wing tips and tail, a plain smooth head, a pink beak, and white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankara-taklacisi.webp</image:loc>
+      <image:title>Atlas plate II: a pale cream-white pigeon in side view with faint buff-grey wing tips and tail, a plain smooth head, a pink beak, and white feathered feet.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Ankara Tumbler (Ankara taklacısı) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/ankut/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/ankut/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/ankut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/ankut/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-ankut.webp</image:loc>
+      <image:title>Ankut (Angut) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-ankut.webp</image:loc>
+      <image:title>Engraving-style drawing: a solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and long...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-ankut.webp</image:loc>
+      <image:title>Atlas plate III: a solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and long dark...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Ankut (Angut) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/bursa-oynari/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/bursa-oynari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/bursa-oynari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/bursa-oynari/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-bursa-oynari.webp</image:loc>
+      <image:title>Bursa Roller 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-bursa-oynari.webp</image:loc>
+      <image:title>Engraving-style drawing: a glossy black pigeon in side view with a green and purple neck sheen, pale eye rings, a pale pink beak, white wing tips, a white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-bursa-oynari.webp</image:loc>
+      <image:title>Atlas plate IV: a glossy black pigeon in side view with a green and purple neck sheen, pale eye rings, a pale pink beak, white wing tips, a white tail, and...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Bursa Roller (Bursa Oynarı)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/hunkari/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/hunkari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/hunkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/hunkari/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-hunkari.webp</image:loc>
+      <image:title>Hunkari (Classic Oriental Frill) 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-hunkari.webp</image:loc>
+      <image:title>Engraving-style drawing: a Hunkari pigeon in side view with a white body, black wing shields carrying two white bars and white primary flight feathers, a...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-hunkari.jpg</image:loc>
+      <image:title>Hunkari (Classic Oriental Frill)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/iskenderun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/iskenderun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/iskenderun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/iskenderun/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-iskenderun.webp</image:loc>
+      <image:title>Scandaroon (Iskenderun pigeon) 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-iskenderun.webp</image:loc>
+      <image:title>Engraving-style drawing: a black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and wings, a...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-iskenderun.webp</image:loc>
+      <image:title>Atlas plate V: a black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and wings, a long...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Scandaroon (Iskenderun pigeon)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/kelebek/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/kelebek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/kelebek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/kelebek/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-kelebek.webp</image:loc>
+      <image:title>Kelebek pigeon (Edremit Kelebek) 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-kelebek.webp</image:loc>
+      <image:title>Engraving-style drawing: a white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered feet.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-kelebek.webp</image:loc>
+      <image:title>Atlas plate VI: a white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered feet.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Kelebek pigeon (Edremit Kelebek)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/mardin-takla/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/mardin-takla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/mardin-takla/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/mardin-takla/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-mardin-takla.webp</image:loc>
+      <image:title>Mardin Clap Tumbler (Takla) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-mardin-takla.webp</image:loc>
+      <image:title>Engraving-style drawing: a pale blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, a plain smooth...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-mardin-takla.webp</image:loc>
+      <image:title>Atlas plate VII: a pale blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, a plain smooth head, and...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Mardin Clap Tumbler (Takla) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/misiri/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/misiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/misiri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/misiri/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-misiri.webp</image:loc>
+      <image:title>Turkish Misiri (Mısıri) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-misiri.webp</image:loc>
+      <image:title>Engraving-style drawing: a small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-misiri.webp</image:loc>
+      <image:title>Atlas plate VIII: a small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled feathers...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Turkish Misiri (Mısıri) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/sebap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sebap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sebap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sebap/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-sebap.webp</image:loc>
+      <image:title>Turkish Sebap (Şebap) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/levha-sebap.webp</image:loc>
+      <image:title>Engraving-style drawing: a cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/sebap-cakmakli.webp</image:loc>
+      <image:title>Engraving-style drawing: a Şebap pigeon of the Çakmaklı variety, with cream plumage, a black scale pattern on the wing, and a bluish gray beak, standing on...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/sebap-arap.webp</image:loc>
+      <image:title>Engraving-style drawing: a Şebap pigeon of the Arap variety, with glossy black plumage from head to foot, a pearl-white eye, and feet covered with black leg...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-boitard-1824-pl10.webp</image:loc>
+      <image:title>Hand-colored engraving from 1824: a large pigeon with reddish-brown plumage and red, fleshy growths above the beak and around the eyes, seen from the side...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-selby-1835-pl16.webp</image:loc>
+      <image:title>Hand-colored engraving from 1835: a large pigeon with dark gray plumage, a neck shining green and purple, yellowish bare skin around the eye, and a...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sebap.webp</image:loc>
+      <image:title>Atlas plate IX: a cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white feathered...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Turkish Sebap (Şebap) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/sivas-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sivas-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-sivas-taklacisi.webp</image:loc>
+      <image:title>Sivas Tumbler 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-sivas-taklacisi.webp</image:loc>
+      <image:title>Engraving-style drawing: a dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-sivas-taklacisi.webp</image:loc>
+      <image:title>Atlas plate X: a dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short grey...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Sivas Tumbler</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/tavuskuyruk/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/tavuskuyruk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/tavuskuyruk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/tavuskuyruk/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-tavuskuyruk.webp</image:loc>
+      <image:title>Turkish Fantail (Tavuskuyruk) pigeon 3D model on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/tarihi-selby-1835-pl13.webp</image:loc>
+      <image:title>Hand-coloured engraving from 1835: a white pigeon in side view with its tail spread upright like a fan and its head thrown back; captioned &apos;Columba livia,...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-tavuskuyruk.webp</image:loc>
+      <image:title>Atlas plate XI: a pure white pigeon in side view with a puffed-out chest, head curved back, large upright fan-shaped tail, and bare red legs.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Turkish Fantail (Tavuskuyruk) pigeon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://guvercinatlasi.com/en/breeds/urfa-taklacisi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/urfa-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/urfa-taklacisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/urfa-taklacisi/"/>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/irk3d/acilis-urfa-taklacisi.webp</image:loc>
+      <image:title>Urfa Tumbler (Yapışan) 3D model, on its wooden perch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/portre-urfa-taklacisi.webp</image:loc>
+      <image:title>Engraving-style drawing: a blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, an orange eye, a plain...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/g3d/plaka-urfa-taklacisi.webp</image:loc>
+      <image:title>Atlas plate XII: a blue-grey pigeon in side view with a green and purple neck sheen, two black wing bars, a dark tail band, an orange eye, a plain smooth...</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://guvercinatlasi.com/assets/img/og-sebap.jpg</image:loc>
+      <image:title>Urfa Tumbler (Yapışan)</image:title>
+    </image:image>
+  </url>
 </urlset>

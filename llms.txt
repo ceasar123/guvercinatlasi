@@ -1,6 +1,6 @@
 # Güvercin Atlası
 
-> Türkiye'nin güvercin ırklarını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe yazılı atlas. Her sayfada kaynakça vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced atlas of Turkish pigeon breeds; English breed pages are under /en/breeds/.
+> Türkiye'nin güvercin ırklarını yalnız kaynağı gösterilebilen bilgilerle anlatan Türkçe 3D ve yazılı atlas. Ana sayfa (/) ve İngilizce ana sayfa (/en/) doğrudan 3D Güvercinlik direği, sekizgen kümes kitaplık ve yem avlusudur. Her sayfada kaynakça vardır; belgelenemeyen bilgi "belgelenemiyor" diye yazılır. Gravür levhalar yapay zekâ ile üretilmiş çizimlerdir, fotoğraf değildir. English: a sourced 3D and written atlas of Turkish pigeon breeds; the English 3D loft homepage is at /en/ and breed pages are under /en/breeds/.
 
 - YouTube: https://www.youtube.com/@guvercinatlasi
 - Instagram: https://www.instagram.com/guvercinatlasi/
@@ -29,11 +29,13 @@
 - [Ücretsiz PDF: Güvercin Atlası Fasikül 1, Şebap ve Mısıri](https://guvercinatlasi.com/fasikul/): Güvercin Atlası Cilt 1, Fasikül 1: Şebap ve Mısıri. 28 sayfa, 21 levha, her bilgi kaynaklı. Ücretsiz Türkçe PDF.
 - [Gravür levhalar: Türk güvercin ırkları](https://guvercinatlasi.com/levhalar/): Türk güvercin ırklarının gravür levha posterleri: Irk Atlası'ndan on iki ırk için birer levha, ırk sayfası ve Etsy bağlantısıyla.
 - [Hangi güvercin ırkısın?](https://guvercinatlasi.com/irk-testi/): Yedi kısa soruya cevap ver, Türkiye'nin yerli güvercin ırklarından hangisine benzediğini öğren. Veri toplanmaz, çerez yok.
-- [Güvercinlik: 3D Türk güvercin ırkları ve ücretsiz atlas kitaplığı](https://guvercinatlasi.com/guvercinlik/): On üç Türk güvercin ırkı tek ahşap güvercinlik direğinde; alt katında ücretsiz PDF atlasların durduğu sekizgen kümes kitaplık ve yem avlusu.
+- [Güvercinlik (Ana sayfa): 3D Türk güvercin ırkları ve ücretsiz atlas kitaplığı](https://guvercinatlasi.com/): On üç Türk güvercin ırkı tek ahşap güvercinlik direğinde; alt katında ücretsiz PDF atlasların durduğu sekizgen kümes kitaplık ve yem avlusu.
 
 ## English
 
-- [Turkish Pigeon Breeds: A Sourced Atlas](https://guvercinatlasi.com/en/breeds/): Twelve Turkish pigeon breeds, from the Adana Dewlap to the Urfa Tumbler, described only from published sources, with engraved atlas plates.
+- [Atlas of Pigeons: 3D Turkish Pigeon Breeds, Sourced](https://guvercinatlasi.com/en/): Thirteen Turkish pigeon breeds on a 3D rotating loft pole, with an octagonal loft library, sourced breed pages, and free printable guides.
+- [Turkish Pigeon Breeds: A Sourced Atlas](https://guvercinatlasi.com/en/breeds/): Thirteen Turkish pigeon breeds, from the Adana Dewlap to the Urfa Tumbler, described only from published sources, with engraved atlas plates.
+- [Hunkari (Classic Oriental Frill) Pigeon](https://guvercinatlasi.com/en/breeds/hunkari/): Hunkari (Classic Manisa Hunkari / Old Fashioned Oriental Frill): chest frill, peak crest, feathered feet, six pattern groups, and 2020 official registration. Sourced.
 - [Adana Dewlap Pigeon: Dive and Dewlap](https://guvercinatlasi.com/en/breeds/adana-dalicisi/): Adana Dewlap, the dewlap diver of Çukurova: its near-vertical dive at a glint, color and marking names, body size, relatives, registration. Sourced.
 - [Ankara Tumbler Pigeon: Name, Not Breed](https://guvercinatlasi.com/en/breeds/ankara-taklacisi/): The tumbler pigeon raised in Ankara: which breed it is, measurements of 199 birds, leg feathering and color, Kırıkkale comparison, registration. Sourced.
 - [Ankut (Angut) Pigeon: Two Names](https://guvercinatlasi.com/en/breeds/ankut/): Is the Angut measured in Şanlıurfa the same bird as the singing Ankut of the compilations? 146 birds measured, colors, and where sources disagree.
@@ -50,7 +52,7 @@
 
 ## Site
 
-- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını akademik kaynaklara dayanarak anlatan yazılı atlas. İlk ırk sayfası: Şebap.
+- [Güvercin Atlası: Türk güvercin ırkları, kaynaklarıyla](https://guvercinatlasi.com/): Türkiye'nin güvercin ırklarını akademik kaynaklara dayanarak anlatan 3D ve yazılı atlas: 13 ırk, ücretsiz PDF fasiküller ve kaynaklı sayfalar.
 - [Hakkında](https://guvercinatlasi.com/hakkinda/): Güvercin Atlası nedir, bilgileri nereden alır, görselleri nasıl hazırlanır: kaynak ilkemiz ve kanalımız.
 - [Gizlilik ve Çerez Politikası](https://guvercinatlasi.com/gizlilik/): Güvercin Atlası gizlilik ve çerez politikası: çerez ve analitik kullanmıyoruz; tek form e-posta bülteni. Barındırma ve gömülü videolar hakkında bilgiler.
 - [İletişim](https://guvercinatlasi.com/iletisim/): Güvercin Atlası ile iletişim: düzeltme ve kaynak önerileri için e-posta adresimiz ve YouTube kanalımız.

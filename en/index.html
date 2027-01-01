@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas of Pigeons: 3D Turkish Pigeon Breeds, Sourced</title>
+<meta name="description" content="Thirteen Turkish pigeon breeds on a 3D rotating loft pole, with an octagonal loft library, sourced breed pages, and free printable guides.">
+<link rel="canonical" href="https://guvercinatlasi.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas of Pigeons">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Atlas of Pigeons: 3D Turkish Pigeon Breeds, Sourced">
+<meta property="og:description" content="Thirteen Turkish pigeon breeds on a 3D rotating loft pole, with an octagonal loft library, sourced breed pages, and free printable guides.">
+<meta property="og:url" content="https://guvercinatlasi.com/en/">
+<meta property="og:image" content="https://guvercinatlasi.com/assets/img/og-guvercinlik.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7EEDE">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/">
+<link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/">
+<link rel="preload" href="/guvercinlik/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/guvercinlik/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/guvercinlik/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/guvercinlik/stil.css">
+<script>
+(()=>{
+  const c = navigator.connection;
+  const tasarruf = !!(c && (c.saveData || /2g|3g/.test(c.effectiveType || "")));
+  const azalt = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const v = document.createElement("canvas");
+  let gl = null;
+  try { gl = v.getContext("webgl2") || v.getContext("webgl"); } catch (e) {}
+  const p = new URLSearchParams(location.search);
+  const gorunum = p.get("gorunum") === "gravur" ? "gravur" : "renk";
+  document.documentElement.dataset.gorunum = gorunum;
+  if (!tasarruf && !azalt && gl) {
+    document.documentElement.classList.add("gv-3d");
+  } else {
+    document.documentElement.classList.add("gv-duz");
+  }
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://guvercinatlasi.com/#org","name":"Atlas of Pigeons","alternateName":"Güvercin Atlası","url":"https://guvercinatlasi.com/en/","logo":"https://guvercinatlasi.com/favicon.svg","email":"iletisim@guvercinatlasi.com","sameAs":["https://www.youtube.com/@guvercinatlasi","https://www.instagram.com/guvercinatlasi/","https://atlasofpigeons.etsy.com"]},{"@type":"WebSite","@id":"https://guvercinatlasi.com/en/#site","url":"https://guvercinatlasi.com/en/","name":"Atlas of Pigeons","inLanguage":"en","publisher":{"@id":"https://guvercinatlasi.com/#org"}}]}</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+
+<header class="ust">
+  <nav class="menu" aria-label="Main menu">
+    <ul class="sol">
+      <li class="ev"><a href="/en/" aria-current="page">Home</a></li>
+      <li><a href="/en/breeds/">Breed Atlas</a></li>
+      <li><a href="/en/plates/">Plates</a></li>
+    </ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/guvercinlik/marka/GA_logo_kucuk_ikisatir_acik.svg"><img src="/guvercinlik/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="3000" height="491"></picture></a>
+    <ul class="sag">
+      <li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li>
+      <li class="dil"><a href="/" hreflang="tr" lang="tr">Türkçe</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="icerik">
+  <!-- SECTIONS 1 & 2: SINGLE POLE — UPPER TIER (BREEDS) + LOWER TIER (LOFT LIBRARY) -->
+  <div class="direk-kitaplik-sarici" id="direk-kitaplik-sarici">
+    <div class="direk-sahne" id="direk-sahne">
+      <canvas id="direk-tuval" aria-label="Rotating wooden pigeon loft pole featuring 13 Turkish pigeon breeds, with an octagonal loft library on the lower level" tabindex="0"></canvas>
+
+      <!-- Upper tier heading -->
+      <div class="direk-baslik" id="direk-baslik">
+        <span class="etiket">Written atlas</span>
+        <h1>Atlas of Pigeons</h1>
+        <p class="giris">Turkish pigeon breeds, described only from published sources, in plain language.</p>
+      </div>
+
+      <!-- Lower tier (library) heading -->
+      <div class="kitaplik-baslik" id="kitaplik-baslik" aria-hidden="true">
+        <span class="etiket">Loft Library</span>
+        <h2>Take a free guide from the shelf</h2>
+        <p class="giris">An octagonal birdhouse on the lower tier of the pole; each arched nest niche holds an atlas shelf.</p>
+      </div>
+
+      <div class="gorunum-sec" role="group" aria-label="View mode">
+        <a href="?gorunum=renk" class="gorunum-bag" data-mod="renk">Color</a>
+        <a href="?gorunum=gravur" class="gorunum-bag" data-mod="gravur">Engraving</a>
+      </div>
+
+      <!-- Upper tier bottom control bar -->
+      <div class="direk-altbar" id="direk-altbar">
+        <div class="direk-denetim">
+          <button type="button" class="yon-dugme" id="onceki-kus" aria-label="Turn to previous breed">Previous</button>
+          <button type="button" class="aktif-kus" id="aktif-kus" aria-live="polite">
+            <span class="aktif-no" id="aktif-no">01 / 13</span>
+            <span class="aktif-ad" id="aktif-ad">Hunkari (Classic Oriental Frill)</span>
+          </button>
+          <button type="button" class="yon-dugme" id="sonraki-kus" aria-label="Turn to next breed">Next</button>
+        </div>
+        <p class="direk-ipucu"><span class="ipucu-masaustu">Drag, scroll, or use arrow keys to turn · Press Enter to select</span><span class="ipucu-telefon">Spin, tap a bird</span></p>
+      </div>
+
+      <!-- Lower tier (library) bottom control bar -->
+      <div class="kitaplik-altbar" id="kitaplik-altbar" aria-hidden="true">
+        <div class="direk-denetim kitaplik-denetim">
+          <button type="button" class="yon-dugme" id="kitap-onceki-yuz" aria-label="Turn to previous face">Previous</button>
+          <button type="button" class="aktif-kus" id="kitap-aktif-goz" aria-live="polite">
+            <span class="aktif-no" id="kitap-aktif-no">FACE 01 / 08 · TOP NICHE</span>
+            <span class="aktif-ad" id="kitap-aktif-ad">Fascicle 1: Sebap &amp; Misiri</span>
+          </button>
+          <button type="button" class="yon-dugme" id="kitap-sonraki-yuz" aria-label="Turn to next face">Next</button>
+        </div>
+        <div class="kitaplik-satir-sec" role="group" aria-label="Row selection">
+          <button type="button" class="satir-btn etkin" id="kitap-ust-btn" data-sira="0">Top row</button>
+          <button type="button" class="satir-btn" id="kitap-alt-btn" data-sira="1">Lower row</button>
+        </div>
+        <p class="direk-ipucu">Drag or use arrow keys to turn · Up/Down to pick a niche · Enter to take · Esc to shelve</p>
+      </div>
+
+      <!-- My guides pocket -->
+      <div class="cep-sarici" id="cep-sarici" aria-hidden="true">
+        <button type="button" class="cep-dugme" id="cep-dugme" aria-expanded="false" aria-controls="cep-panel">
+          <span class="cep-baslik">My guides</span>
+          <span class="cep-sayi" id="cep-sayi">0</span>
+        </button>
+        <div class="cep-panel" id="cep-panel" hidden>
+          <p class="cep-bos" id="cep-bos">No downloaded guides yet. Pick a book from the shelf to download for free.</p>
+          <ul class="cep-liste" id="cep-liste"></ul>
+        </div>
+      </div>
+
+      <!-- Selected breed paper overlay (pole) -->
+      <aside class="irk-perde" id="irk-perde" aria-hidden="true" aria-labelledby="perde-baslik">
+        <div class="irk-perde-ic">
+          <div class="perde-ust">
+            <span class="perde-no" id="perde-no">01 / 13</span>
+            <button type="button" class="perde-geri" id="perde-geri">Back</button>
+          </div>
+          <h2 id="perde-baslik">Hunkari (Classic Oriental Frill)</h2>
+          <p class="perde-cumle" id="perde-cumle">A rosette of frilled feathers on the chest, a pointed crest at the back of the head, and dense leg feathering.</p>
+          <div class="perde-eylem">
+            <a class="dugme kanal" id="perde-bag" href="/en/breeds/hunkari/">Open breed page</a>
+            <button type="button" class="dugme" id="perde-kapat">Back to pole</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Book card taken from shelf (in hand / cover open) -->
+      <aside class="kitap-kart" id="kitap-kart" aria-hidden="true" aria-labelledby="kitap-kart-baslik">
+        <div class="kitap-kart-ust">
+          <span class="perde-no" id="kitap-kart-tur">FREE ATLAS · PDF</span>
+          <button type="button" class="perde-geri" id="kitap-rafa-ust">Return to shelf</button>
+        </div>
+        <h3 id="kitap-kart-baslik">Fascicle 1: Sebap &amp; Misiri</h3>
+        <p class="kitap-kart-meta" id="kitap-kart-meta"></p>
+        <div class="kitap-sayfa-denetim" id="kitap-sayfa-denetim">
+          <button type="button" class="dugme kitap-kapak-btn" id="kitap-kapak-btn">Open cover</button>
+          <div class="kitap-sayfa-oklar" id="kitap-sayfa-oklar" hidden>
+            <button type="button" class="yon-dugme" id="kitap-sayfa-onceki" aria-label="Previous page">Previous</button>
+            <span class="kitap-sayfa-bilgi" id="kitap-sayfa-bilgi">1 / 3</span>
+            <button type="button" class="yon-dugme" id="kitap-sayfa-sonraki" aria-label="Next page">Next</button>
+          </div>
+        </div>
+        <p class="kitap-kart-not" id="kitap-kart-not">Drag to turn in your hand; open the cover to inspect real page previews.</p>
+        <div class="perde-eylem">
+          <a class="dugme kanal" id="kitap-indir-bag" href="/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf" download>Free download</a>
+          <button type="button" class="dugme" id="kitap-rafa-btn">Return to shelf</button>
+        </div>
+      </aside>
+
+      <!-- In-preparation guide (eggs) & empty nest card -->
+      <aside class="yumurta-kart" id="yumurta-kart" aria-hidden="true" aria-labelledby="yumurta-kart-baslik">
+        <div class="kitap-kart-ust">
+          <span class="perde-no" id="yumurta-kart-etiket">NEST NICHE</span>
+          <button type="button" class="perde-geri" id="yumurta-kapat-ust">Close</button>
+        </div>
+        <h3 id="yumurta-kart-baslik"></h3>
+        <p class="perde-cumle" id="yumurta-kart-metin"></p>
+        <div class="perde-eylem">
+          <a class="dugme kanal" id="yumurta-irk-bag" href="/en/breeds/">Open breed page</a>
+          <button type="button" class="dugme" id="yumurta-kapat-btn">Back to shelf</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Scroll tracks (Section 1: pole & breeds -> Section 2: loft library) -->
+    <section class="direk-bolum" id="direk-bolum" aria-label="Pigeon loft pole"></section>
+    <section class="kitaplik-bolum" id="kitaplik-bolum" aria-label="Loft library"></section>
+  </div>
+
+  <!-- SECTION 3: FEEDING COURTYARD (physics lazy-loaded near viewport) -->
+  <section class="yem-bolum" id="yem-avlusu" aria-labelledby="yem-baslik">
+    <div class="yem-ust">
+      <p class="yem-etiket">Courtyard</p>
+      <h2 id="yem-baslik">Feeding courtyard</h2>
+      <p class="yem-aciklama">Grab, drag, release.</p>
+    </div>
+    <div class="yem-cerceve" id="yem-cerceve">
+      <canvas id="yem-tuval" aria-label="Feeding courtyard"></canvas>
+      <div class="yem-arac">
+        <button type="button" class="dugme yem-serp" id="yem-serp">Scatter again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: FLAT HTML FREE GUIDES (no-JS direct download) + BREED DIRECTORY -->
+  <section class="oda bolum atlas-duz-bolum" id="atlas-dizini" data-no="LIBRARY" aria-labelledby="atlas-dizin-baslik">
+    <h2 id="atlas-dizin-baslik">Free Printable Guides</h2>
+    <ul class="atlas-duz-izgara">
+      <li class="atlas-duz-kart hazir" id="atlas-liste-fasikul-1">
+        <figure class="atlas-duz-kapak">
+          <img src="/assets/img/fasikul1-b3-kapak.webp" width="910" height="1287" loading="lazy" alt="Cover of Fascicle 1: Sebap &amp; Misiri">
+        </figure>
+        <div class="atlas-duz-metin">
+          <span class="dizin-no">Free Turkish PDF</span>
+          <h3>Fascicle 1: Sebap &amp; Misiri</h3>
+          <p class="atlas-duz-meta">28 pp. · 9.5 MB · Turkish PDF</p>
+          <div class="atlas-duz-eylem">
+            <a class="dugme kanal" href="/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf" download>Free download</a>
+            <a class="dugme" href="/fasikul/">Open page (TR)</a>
+          </div>
+        </div>
+      </li>
+      <li class="atlas-duz-kart hazir" id="atlas-liste-tuy-rengi-karti">
+        <figure class="atlas-duz-kapak">
+          <img src="/assets/img/tuy-rengi-karti-s1.webp" width="640" height="800" loading="lazy" alt="Cover of Plumage Color Chart">
+        </figure>
+        <div class="atlas-duz-metin">
+          <span class="dizin-no">Free Turkish PDF</span>
+          <h3>Plumage Color Chart</h3>
+          <p class="atlas-duz-meta">2 pp. · 1.4 MB · Turkish PDF</p>
+          <div class="atlas-duz-eylem">
+            <a class="dugme kanal" href="/assets/indir/GuvercinAtlasi_TuyRengiKarti_A4.pdf" download>Free download</a>
+            <a class="dugme" href="/tuy-rengi-karti/">Open page (TR)</a>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <h3 class="atlas-bekleyen-baslik">Breed guides in preparation</h3>
+    <ul class="atlas-bekleyen-liste">
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/hunkari/"><strong>Hunkari</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/sebap/"><strong>Turkish Sebap</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/mardin-takla/"><strong>Mardin Tumbler</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/misiri/"><strong>Turkish Misiri</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/adana-dalicisi/"><strong>Adana Dewlap</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/ankut/"><strong>Ankut</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/iskenderun/"><strong>Scandaroon</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/kelebek/"><strong>Kelebek</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/tavuskuyruk/"><strong>Turkish Fantail</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/ankara-taklacisi/"><strong>Ankara Tumbler</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/bursa-oynari/"><strong>Bursa Roller</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/urfa-taklacisi/"><strong>Urfa Tumbler</strong><span>guide in preparation</span></a></li>
+      <li class="atlas-bekleyen-oge"><a href="/en/breeds/sivas-taklacisi/"><strong>Sivas Tumbler</strong><span>guide in preparation</span></a></li>
+    </ul>
+  </section>
+
+  <section class="oda bolum dizin-bolum" id="irk-dizini" data-no="13 BREEDS" aria-labelledby="dizin-baslik">
+    <h2 id="dizin-baslik">Breed Atlas</h2>
+    <ul class="dizin-izgara">
+      <li class="dizin-kart" id="liste-hunkari">
+        <a class="dizin-bag" href="/en/breeds/hunkari/">
+          <figure class="dizin-plaka">
+            <img src="/guvercinlik/plaka-hunkari.webp" width="640" height="800" loading="lazy" alt="Hunkari (Classic Oriental Frill) engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">01</span>
+            <h3>Hunkari (Classic Oriental Frill)</h3>
+            <p>A rosette of frilled feathers on the chest, a pointed crest at the back of the head, and dense leg feathering.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-sebap">
+        <a class="dizin-bag" href="/en/breeds/sebap/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-sebap.webp" width="640" height="800" loading="lazy" alt="Turkish Sebap (Şebap) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">02</span>
+            <h3>Turkish Sebap (Şebap) pigeon</h3>
+            <p>An ornamental pigeon native to Şanlıurfa, with a large head and fluffy plumage.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-mardin-takla">
+        <a class="dizin-bag" href="/en/breeds/mardin-takla/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-mardin-takla.webp" width="640" height="800" loading="lazy" alt="Mardin Clap Tumbler (Takla) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">03</span>
+            <h3>Mardin Clap Tumbler (Takla) pigeon</h3>
+            <p>A game pigeon raised in almost every part of Türkiye, one that dives toward its loft, tumbles, and shoots back up into the sky.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-misiri">
+        <a class="dizin-bag" href="/en/breeds/misiri/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-misiri.webp" width="640" height="800" loading="lazy" alt="Turkish Misiri (Mısıri) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">04</span>
+            <h3>Turkish Misiri (Mısıri) pigeon</h3>
+            <p>A small, delicate ornamental pigeon that has long been raised in and around Istanbul.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-adana-dalicisi">
+        <a class="dizin-bag" href="/en/breeds/adana-dalicisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-adana-dalicisi.webp" width="640" height="800" loading="lazy" alt="Adana Dewlap (Adana dalıcısı) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">05</span>
+            <h3>Adana Dewlap (Adana dalıcısı) pigeon</h3>
+            <p>The dewlap diver of Çukurova (the plain around Adana).</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-ankut">
+        <a class="dizin-bag" href="/en/breeds/ankut/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-ankut.webp" width="640" height="800" loading="lazy" alt="Ankut (Angut) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">06</span>
+            <h3>Ankut (Angut) pigeon</h3>
+            <p>A solid-colored, medium-sized pigeon with an upright feathered crest running from ear to ear at the back of its head.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-iskenderun">
+        <a class="dizin-bag" href="/en/breeds/iskenderun/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-iskenderun.webp" width="640" height="800" loading="lazy" alt="Scandaroon (Iskenderun pigeon) engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">07</span>
+            <h3>Scandaroon (Iskenderun pigeon)</h3>
+            <p>A large, long-necked pigeon named after a Mediterranean port city.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-kelebek">
+        <a class="dizin-bag" href="/en/breeds/kelebek/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-kelebek.webp" width="640" height="800" loading="lazy" alt="Kelebek pigeon (Edremit Kelebek) engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">08</span>
+            <h3>Kelebek pigeon (Edremit Kelebek)</h3>
+            <p>An Anatolian pigeon that spins around itself in flight, on an axis running from its beak to its tail.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-tavuskuyruk">
+        <a class="dizin-bag" href="/en/breeds/tavuskuyruk/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-tavuskuyruk.webp" width="640" height="800" loading="lazy" alt="Turkish Fantail (Tavuskuyruk) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">09</span>
+            <h3>Turkish Fantail (Tavuskuyruk) pigeon</h3>
+            <p>In Yılmaz and Boz&#x27;s 2012 compilation in Turkish, Tavuskuyruk is the ornamental pigeon given as the equivalent of the fantail in English, that is, pigeons with a fan-shaped tail.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-ankara-taklacisi">
+        <a class="dizin-bag" href="/en/breeds/ankara-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-ankara-taklacisi.webp" width="640" height="800" loading="lazy" alt="Ankara Tumbler (Ankara taklacısı) pigeon engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">10</span>
+            <h3>Ankara Tumbler (Ankara taklacısı) pigeon</h3>
+            <p>A flight pigeon raised in Ankara that tumbles in the air and has leg feathering (paça).</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-bursa-oynari">
+        <a class="dizin-bag" href="/en/breeds/bursa-oynari/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-bursa-oynari.webp" width="640" height="800" loading="lazy" alt="Bursa Roller (Bursa Oynarı) engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">11</span>
+            <h3>Bursa Roller (Bursa Oynarı)</h3>
+            <p>A flight pigeon from Bursa, typically black-bodied with white wings and a white tail.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-urfa-taklacisi">
+        <a class="dizin-bag" href="/en/breeds/urfa-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-urfa-taklacisi.webp" width="640" height="800" loading="lazy" alt="Urfa Tumbler (Yapışan) engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">12</span>
+            <h3>Urfa Tumbler (Yapışan)</h3>
+            <p>A feather-footed tumbler pigeon known in Şanlıurfa as &quot;Yapışan.&quot;</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+      <li class="dizin-kart" id="liste-sivas-taklacisi">
+        <a class="dizin-bag" href="/en/breeds/sivas-taklacisi/">
+          <figure class="dizin-plaka">
+            <img src="/assets/g3d/plaka-sivas-taklacisi.webp" width="640" height="800" loading="lazy" alt="Sivas Tumbler engraved plate">
+          </figure>
+          <div class="dizin-metin">
+            <span class="dizin-no">13</span>
+            <h3>Sivas Tumbler</h3>
+            <p>The Sivas tumbler (Sivas taklacısı) is a tumbler said to be kept by thousands of people in the city whose name it bears.</p>
+            <span class="dizin-git">Open breed page</span>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <nav class="oda bolum site-baglar" data-no="ATLAS" aria-label="Site links">
+    <ul class="bag-serit">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/breeds/">Breed Atlas</a></li>
+      <li><a href="/en/plates/">Plates</a></li>
+      <li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li>
+      <li><a href="https://guvercinatlasi.itch.io/seven-wings" rel="noopener">Seven Wings</a></li>
+      <li><a href="/" hreflang="tr" lang="tr">Türkçe</a></li>
+    </ul>
+  </nav>
+</main>
+
+<footer class="alt">
+  <a class="logo" href="/en/"><img src="/guvercinlik/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="3000" height="491"></a>
+  <div class="alt-kanallar">Documentaries: <a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube @guvercinatlasi</a> · Flight game: <a href="https://guvercinatlasi.itch.io/seven-wings" rel="noopener">Seven Wings</a></div>
+  <p>© 2026 Atlas of Pigeons · <span class="baglar"><a href="/en/breeds/">Breed Atlas</a> · <a href="/en/plates/">Plates</a> · <a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/" hreflang="tr" lang="tr">Türkçe</a></span></p>
+</footer>
+
+<script type="application/json" id="irk-verisi">[{"index": 0, "slug": "hunkari", "ad": "Hunkari (Classic Oriental Frill)", "kisa": "Hunkari", "cumle": "A rosette of frilled feathers on the chest, a pointed crest at the back of the head, and dense leg feathering.", "href": "/en/breeds/hunkari/", "plaka": "/guvercinlik/plaka-hunkari.webp", "y": 2.52, "genis": true, "ozelGenis": true, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 1, "slug": "sebap", "ad": "Turkish Sebap (Şebap) pigeon", "kisa": "Turkish Sebap", "cumle": "An ornamental pigeon native to Şanlıurfa, with a large head and fluffy plumage.", "href": "/en/breeds/sebap/", "plaka": "/assets/g3d/plaka-sebap.webp", "y": 3.24, "genis": true, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 2, "slug": "mardin-takla", "ad": "Mardin Clap Tumbler (Takla) pigeon", "kisa": "Mardin Tumbler", "cumle": "A game pigeon raised in almost every part of Türkiye, one that dives toward its loft, tumbles, and shoots back up into the sky.", "href": "/en/breeds/mardin-takla/", "plaka": "/assets/g3d/plaka-mardin-takla.webp", "y": 1.8, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 3, "slug": "misiri", "ad": "Turkish Misiri (Mısıri) pigeon", "kisa": "Turkish Misiri", "cumle": "A small, delicate ornamental pigeon that has long been raised in and around Istanbul.", "href": "/en/breeds/misiri/", "plaka": "/assets/g3d/plaka-misiri.webp", "y": 2.9, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 4, "slug": "adana-dalicisi", "ad": "Adana Dewlap (Adana dalıcısı) pigeon", "kisa": "Adana Dewlap", "cumle": "The dewlap diver of Çukurova (the plain around Adana).", "href": "/en/breeds/adana-dalicisi/", "plaka": "/assets/g3d/plaka-adana-dalicisi.webp", "y": 3.56, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 5, "slug": "ankut", "ad": "Ankut (Angut) pigeon", "kisa": "Ankut", "cumle": "A solid-colored, medium-sized pigeon with an upright feathered crest running from ear to ear at the back of its head.", "href": "/en/breeds/ankut/", "plaka": "/assets/g3d/plaka-ankut.webp", "y": 2.04, "genis": true, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 6, "slug": "iskenderun", "ad": "Scandaroon (Iskenderun pigeon)", "kisa": "Scandaroon", "cumle": "A large, long-necked pigeon named after a Mediterranean port city.", "href": "/en/breeds/iskenderun/", "plaka": "/assets/g3d/plaka-iskenderun.webp", "y": 3.12, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 7, "slug": "kelebek", "ad": "Kelebek pigeon (Edremit Kelebek)", "kisa": "Kelebek", "cumle": "An Anatolian pigeon that spins around itself in flight, on an axis running from its beak to its tail.", "href": "/en/breeds/kelebek/", "plaka": "/assets/g3d/plaka-kelebek.webp", "y": 1.48, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 8, "slug": "tavuskuyruk", "ad": "Turkish Fantail (Tavuskuyruk) pigeon", "kisa": "Turkish Fantail", "cumle": "In Yılmaz and Boz's 2012 compilation in Turkish, Tavuskuyruk is the ornamental pigeon given as the equivalent of the fantail in English, that is, pigeons with a fan-shaped tail.", "href": "/en/breeds/tavuskuyruk/", "plaka": "/assets/g3d/plaka-tavuskuyruk.webp", "y": 2.58, "genis": true, "ozelGenis": false, "uzunKol": true, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 9, "slug": "ankara-taklacisi", "ad": "Ankara Tumbler (Ankara taklacısı) pigeon", "kisa": "Ankara Tumbler", "cumle": "A flight pigeon raised in Ankara that tumbles in the air and has leg feathering (paça).", "href": "/en/breeds/ankara-taklacisi/", "plaka": "/assets/g3d/plaka-ankara-taklacisi.webp", "y": 3.58, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 10, "slug": "bursa-oynari", "ad": "Bursa Roller (Bursa Oynarı)", "kisa": "Bursa Roller", "cumle": "A flight pigeon from Bursa, typically black-bodied with white wings and a white tail.", "href": "/en/breeds/bursa-oynari/", "plaka": "/assets/g3d/plaka-bursa-oynari.webp", "y": 1.72, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 11, "slug": "urfa-taklacisi", "ad": "Urfa Tumbler (Yapışan)", "kisa": "Urfa Tumbler", "cumle": "A feather-footed tumbler pigeon known in Şanlıurfa as \"Yapışan.\"", "href": "/en/breeds/urfa-taklacisi/", "plaka": "/assets/g3d/plaka-urfa-taklacisi.webp", "y": 3.06, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}, {"index": 12, "slug": "sivas-taklacisi", "ad": "Sivas Tumbler", "kisa": "Sivas Tumbler", "cumle": "The Sivas tumbler (Sivas taklacısı) is a tumbler said to be kept by thousands of people in the city whose name it bears.", "href": "/en/breeds/sivas-taklacisi/", "plaka": "/assets/g3d/plaka-sivas-taklacisi.webp", "y": 2.12, "genis": false, "ozelGenis": false, "uzunKol": false, "yayinda": true, "modelVar": true, "geciciVar": false, "geciciYon": 0}]</script>
+<script type="application/json" id="atlas-verisi">[{"index": 0, "slug": "fasikul-1", "ad": "Fascicle 1: Sebap & Misiri", "tur": "fasikul", "yayinda": true, "pdf": "/assets/indir/GuvercinAtlasi_Cilt1_Fasikul1_TR.pdf", "kapak": "/assets/img/fasikul1-b3-kapak.webp", "onizleme": ["/assets/img/fasikul1-b3-s07.webp", "/assets/img/fasikul1-b3-s09.webp", "/assets/img/fasikul1-b3-s20.webp"], "sayfa": 28, "boyutBayt": 9467712, "boyutMetin": "9.5 MB · Turkish PDF", "sirt_renk": "#732428", "href": "/fasikul/"}, {"index": 1, "slug": "tuy-rengi-karti", "ad": "Plumage Color Chart", "tur": "kart", "yayinda": true, "pdf": "/assets/indir/GuvercinAtlasi_TuyRengiKarti_A4.pdf", "kapak": "/assets/img/tuy-rengi-karti-s1.webp", "onizleme": ["/assets/img/tuy-rengi-karti-s1.webp", "/assets/img/tuy-rengi-karti-s2.webp"], "sayfa": 2, "boyutBayt": 1419756, "boyutMetin": "1.4 MB · Turkish PDF", "sirt_renk": "#1F444A", "href": "/tuy-rengi-karti/"}, {"index": 2, "slug": "hunkari", "ad": "Hunkari", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/guvercinlik/plaka-hunkari.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/en/breeds/hunkari/"}, {"index": 3, "slug": "sebap", "ad": "Turkish Sebap", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-sebap.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/en/breeds/sebap/"}, {"index": 4, "slug": "mardin-takla", "ad": "Mardin Tumbler", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-mardin-takla.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/en/breeds/mardin-takla/"}, {"index": 5, "slug": "misiri", "ad": "Turkish Misiri", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-misiri.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#732428", "href": "/en/breeds/misiri/"}, {"index": 6, "slug": "adana-dalicisi", "ad": "Adana Dewlap", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-adana-dalicisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#1F444A", "href": "/en/breeds/adana-dalicisi/"}, {"index": 7, "slug": "ankut", "ad": "Ankut", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-ankut.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/en/breeds/ankut/"}, {"index": 8, "slug": "iskenderun", "ad": "Scandaroon", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-iskenderun.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/en/breeds/iskenderun/"}, {"index": 9, "slug": "kelebek", "ad": "Kelebek", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-kelebek.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/en/breeds/kelebek/"}, {"index": 10, "slug": "tavuskuyruk", "ad": "Turkish Fantail", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-tavuskuyruk.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#732428", "href": "/en/breeds/tavuskuyruk/"}, {"index": 11, "slug": "ankara-taklacisi", "ad": "Ankara Tumbler", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-ankara-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#1F444A", "href": "/en/breeds/ankara-taklacisi/"}, {"index": 12, "slug": "bursa-oynari", "ad": "Bursa Roller", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-bursa-oynari.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#6B3A26", "href": "/en/breeds/bursa-oynari/"}, {"index": 13, "slug": "urfa-taklacisi", "ad": "Urfa Tumbler", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-urfa-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#555D32", "href": "/en/breeds/urfa-taklacisi/"}, {"index": 14, "slug": "sivas-taklacisi", "ad": "Sivas Tumbler", "tur": "irk", "yayinda": true, "pdf": null, "kapak": "/assets/g3d/plaka-sivas-taklacisi.webp", "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": "#9E782E", "href": "/en/breeds/sivas-taklacisi/"}, {"index": 15, "slug": "bos-yuva", "ad": "Empty nest", "tur": "bos", "yayinda": true, "pdf": null, "kapak": null, "onizleme": [], "sayfa": null, "boyutBayt": null, "boyutMetin": null, "sirt_renk": null, "href": null}]</script>
+<script type="module" src="/guvercinlik/sahne.js"></script>
+</body>
+</html>

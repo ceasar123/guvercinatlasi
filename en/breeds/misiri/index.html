@@ -22,31 +22,97 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-misiri.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/misiri/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/misiri/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/misiri/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/misiri/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="misiri" data-irk-veri="/assets/irk3d/veri/en/misiri.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
-<h1>Turkish Misiri (Mısıri) pigeon</h1>
-<span class="etiket">Breed Atlas</span>
-<figure class="irk-levha"><img src="/assets/img/portre-misiri.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled feathers down the breast, and bare red legs."></figure>
-<p class="giris">A small, delicate ornamental pigeon that has long been raised in and around Istanbul. It is recognized by its cube-shaped head, its large eyes, and, according to researchers, the shortest beak recorded in Türkiye to date.</p>
-<p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#misiri" data-i3d-don>← Back to the Loft</a>
+    <h1>Turkish Misiri (Mısıri) pigeon</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-misiri.webp" width="760" height="760" fetchpriority="high" alt="Turkish Misiri (Mısıri) pigeon 3D model on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun" hidden>, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Head · 1 / 5</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra" aria-label="Next feature">Next: Eye →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-dayanak">The measurements below are based on 66 birds (37 males, 29 females) that Erdem and Savaş randomly selected at the 2021 Istanbul Mısıri and Baska Pigeon Exhibition <a href="#k1">[1]</a>. In the authors' words, the Mısıri is "small and delicate"; compared with the other native breeds, its body remains small <a href="#k1">[1]</a>. According to this study, the Mısıri can be recognized by the following features:</p>
+    <ul>
+      <li data-durak="bas" class="i3d-aktif"><strong>Head:</strong> Cube-shaped; because the beak is very short, this structure is even more pronounced.</li>
+      <li data-durak="goz"><strong>Eye:</strong> Large; the eyeball protrudes slightly from the eye socket, which let the researchers measure it with calipers. Its diameter averages between 16.16 and 17.11 mm (right and left eye, female and male), with no significant difference between the sexes. Its color ranges from brown to dark brown.</li>
+      <li data-durak="gaga"><strong>Beak:</strong> Measured from the root of the nose to the tip, an average of 9.8 mm, that is, less than a centimeter. Its width, measured along the mouth opening, is greater than its length. Beak and nails are dark yellowish pink.</li>
+      <li data-durak="gogus"><strong>Chest:</strong> An ornament made of feathers that open and curl to the right and left along a line running down from the neck. No leg feathering on the feet, no crest on the head.</li>
+      <li data-durak="kuyruk"><strong>Tail:</strong> 12 feathers.</li>
+    </ul>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
+    <span class="etiket">Breed Atlas</span>
+  </div>
+  <p class="giris">A small, delicate ornamental pigeon that has long been raised in and around Istanbul. It is recognized by its cube-shaped head, its large eyes, and, according to researchers, the shortest beak recorded in Türkiye to date.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-misiri.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled feathers down the breast, and bare red legs."></figure>
+  <p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<p>According to the Özbaşer Bulut team, this chest ornament is sparser in the Mısıri than in breeds such as the Turbit and the Oriental Frill <a href="#k2">[2]</a>. Males are larger than females: body length 31.11 and 29.50 cm, wingspan 61.68 and 58.96 cm; the difference is also seen in body proportions <a href="#k1">[1]</a>.</p>
+<h3>The shortest beak: the authors' conclusion</h3>
+<p>According to values that Erdem and Savaş relay from another study (Savaş et al. 2023), among three native breeds counted as short-beaked, the average beak is 13.3 mm in the Denizli Azmanı, 15.2 in the Hünkâri, and 15.3 mm in the Manisa Azmanı; in the Mısıri it is 9.8 mm <a href="#k1">[1]</a>. Erdem and Savaş's conclusion: the Mısıri is the shortest-beaked pigeon breed determined in Türkiye to date. It is clearly distinguished from similar short-beaked breeds by its eye and head structure; the Manisa Azmanı also has a chest ornament, but its feet are feathered <a href="#k1">[1]</a>. In the Özbaşer Bulut team's measurement, however, the Mısıri's average beak came out at 8.08 mm <a href="#k2">[2]</a>. The averages of the two studies do not match, and the papers do not explain why.</p>
+<h3>Pattern and color</h3>
+<p>In the wing-tail pattern, the feathers on the wing and the tail are the same color, and the rest of the body, flight feathers included, is white; in the tail pattern, only the tail is colored. There are also entirely white Mısıris. Colored spots in the white areas are considered a fault. No significant difference was found between the wing-tail and tail patterns in any measured trait; according to the authors, the patterns are not mated only among themselves <a href="#k1">[1]</a>.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -68,6 +134,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-misiri.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: one bird, many names</h2>
 <p>The Mısıri does not have a single name. Breeders also call it İstanbul Bango, İstanbul Mısırlısı, or just Bango. But Bango is not the name of a single breed; it is a general name given to short-beaked breeds in Türkiye, and it is used as the equivalent of the word "owl" in English <a href="#k1">[1]</a>. According to Savaş and Erdem, especially in and around İzmir, breeds such as Baska, Polska, Azman, Bulgar Mısırisi, Mısırlı, and İstanbul Mısırisi are all called Bango <a href="#k3">[3]</a>. In the Balıkesir region, on the other hand, almost all pigeons with a white body are called "Martı" ("gull"); Mısıris are also called Martı there <a href="#k3">[3]</a>.</p>
 <p>The authors write that this confusion has led to crossbreeding among similar breeds, and that because some of these breeds are native breeds, their continuity is a cause for concern <a href="#k3">[3]</a>. For example, the İstanbul Mısırisi, with colored wing covers and tail, is confused with the Bulgar Mısırisi, which has only colored wing covers <a href="#k3">[3]</a>. A study that measured a hundred birds each under the names Bango, Mısıri, and Baska in Istanbul in 2020 found the Mısıri and the Bango very similar; the difference was the curly feathers on the Mısıri's chest <a href="#k2">[2]</a>. According to Erdem and Savaş, that "Bango" had probably been mistaken for a separate breed because of misleading information from breeders; the birds were actually Bulgar Mısırisi and its crosses with the Mısıri <a href="#k1">[1]</a>.</p>
@@ -84,27 +151,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>The measurements below are based on 66 birds (37 males, 29 females) that Erdem and Savaş randomly selected at the 2021 Istanbul Mısıri and Baska Pigeon Exhibition <a href="#k1">[1]</a>. In the authors' words, the Mısıri is "small and delicate"; compared with the other native breeds, its body remains small <a href="#k1">[1]</a>. According to this study, the Mısıri can be recognized by the following features:</p>
-<ul>
-  <li><strong>Head:</strong> Cube-shaped; because the beak is very short, this structure is even more pronounced.</li>
-  <li><strong>Eye:</strong> Large; the eyeball protrudes slightly from the eye socket, which let the researchers measure it with calipers. Its diameter averages between 16.16 and 17.11 mm (right and left eye, female and male), with no significant difference between the sexes. Its color ranges from brown to dark brown.</li>
-  <li><strong>Beak:</strong> Measured from the root of the nose to the tip, an average of 9.8 mm, that is, less than a centimeter. Its width, measured along the mouth opening, is greater than its length. Beak and nails are dark yellowish pink.</li>
-  <li><strong>Chest:</strong> An ornament made of feathers that open and curl to the right and left along a line running down from the neck. No leg feathering on the feet, no crest on the head.</li>
-  <li><strong>Tail:</strong> 12 feathers.</li>
-</ul>
-<p>According to the Özbaşer Bulut team, this chest ornament is sparser in the Mısıri than in breeds such as the Turbit and the Oriental Frill <a href="#k2">[2]</a>. Males are larger than females: body length 31.11 and 29.50 cm, wingspan 61.68 and 58.96 cm; the difference is also seen in body proportions <a href="#k1">[1]</a>.</p>
-
-
-<h3>The shortest beak: the authors' conclusion</h3>
-<p>According to values that Erdem and Savaş relay from another study (Savaş et al. 2023), among three native breeds counted as short-beaked, the average beak is 13.3 mm in the Denizli Azmanı, 15.2 in the Hünkâri, and 15.3 mm in the Manisa Azmanı; in the Mısıri it is 9.8 mm <a href="#k1">[1]</a>. Erdem and Savaş's conclusion: the Mısıri is the shortest-beaked pigeon breed determined in Türkiye to date. It is clearly distinguished from similar short-beaked breeds by its eye and head structure; the Manisa Azmanı also has a chest ornament, but its feet are feathered <a href="#k1">[1]</a>. In the Özbaşer Bulut team's measurement, however, the Mısıri's average beak came out at 8.08 mm <a href="#k2">[2]</a>. The averages of the two studies do not match, and the papers do not explain why.</p>
-
-<h3>Pattern and color</h3>
-<p>In the wing-tail pattern, the feathers on the wing and the tail are the same color, and the rest of the body, flight feathers included, is white; in the tail pattern, only the tail is colored. There are also entirely white Mısıris. Colored spots in the white areas are considered a fault. No significant difference was found between the wing-tail and tail patterns in any measured trait; according to the authors, the patterns are not mated only among themselves <a href="#k1">[1]</a>.</p>
-
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Short beak and reproduction</h2>
 <p>Savaş, Erdem, and Tölü's 2026 study investigated possible hatching problems and chick survival in short-beaked pigeons. What follows is based on the study's published abstract. According to the abstract, extreme traits that deviate from the ancestral norm, such as the short beak in pigeons, can harm welfare; the abstract also notes that the beak performs essential functions such as taking feed and breaking the eggshell <a href="#k4">[4]</a>.</p>
 <p>The researchers compared the breeding records of the short-beaked Mısıri, the medium-beaked Baska, and the normal-beaked Turkish Dönek. Hatching was 60.05% in the Mısıri, 74.34% in the Baska, and 84.62% in the Dönek; chick survival was 77.82%, 76.99%, and 89.39%, respectively. The effect of breed is significant in both traits. In a breeding season, the largest loss item in the Mısıri's incubation is death in the shell at 20.00%; chick deaths are seen most in the first ten days (26.79%). The authors find the Mısıri's results below what they should be compared with the Turkish Dönek <a href="#k4">[4]</a>.</p>
@@ -117,7 +163,7 @@
 <p>The same authors count six officially registered native pigeon breeds: Bursa, Hünkâri, Edremit Kelebek, Alabadem, Trakya, and Muğla. The Mısıri is not on this list <a href="#k5">[5]</a>.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="04">
+<section class="oda bolum acik-dosya" data-no="03">
 <h2>Open file</h2>
 <p>What the sources state firmly about this breed, and questions not yet studied.</p>
 <h3>Known</h3>
@@ -138,7 +184,7 @@
 <p class="kucuk">If you have a federation or association standard, a measurement, an old photograph, or a published study on this breed, <a href="/iletisim/">write to us</a>; we add to the page the information whose source we can verify.</p>
 </section>
 
-<section class="bolum sinema" data-no="05">
+<section class="bolum sinema" data-no="04">
 <h2>Documentary</h2>
 <p>Our Breed File documentary on the Misiri (in Turkish, with Turkish subtitles):</p>
 <div class="video">
@@ -148,8 +194,10 @@
 <ul class="kisa-videolar"><li><a href="https://www.youtube.com/shorts/vAog_a-h-Sc" rel="noopener" lang="tr">Mısıri Güvercini: Beşte İkisinden Yavru Çıkmamış, Sebebi Gaga</a></li><li><a href="https://www.youtube.com/shorts/GX6abu3fyDk" rel="noopener" lang="tr">Mısıri&#x27;nin Yavrusunu Bakıcı Güvercin Büyütüyor, Sebebi Gaga</a></li><li><a href="https://www.youtube.com/shorts/AGviTrnuL-c" rel="noopener" lang="tr">Bango Dediğin Güvercin Tek Bir Irk Değil, Kanadına ve Kuyruğuna Bak</a></li></ul>
 <p class="kucuk">The video loads from youtube-nocookie.com; YouTube cookies may come into play when it is played. Details are on the <a href="/gizlilik/">Privacy</a> page.</p>
 </section>
+
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620527878" rel="noopener"><img src="/assets/g3d/plaka-misiri.webp" width="640" height="800" loading="lazy" alt="Atlas plate VIII: a small pigeon in side view with a white body, blue-grey wing shields and tail, a very short pink beak, a large dark eye, curled feathers down the breast, and bare red legs."></a><div><p class="etiket">Atlas plate VIII</p><h2>Hang this plate on your wall</h2><p>The engraving on this page is available in our Etsy shop as a high-resolution printable file: five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620527878" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="06">
+
+<section class="oda bolum" data-no="05">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Erdem, H., Savaş, T. (2025). Morphological and morphometric characterization of an extremely short-beaked Turkish pigeon. <i>Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi</i>, 35(3), 475-487. <a href="https://doi.org/10.29133/yyutbd.1675061" rel="noopener">doi:10.29133/yyutbd.1675061</a></li>
@@ -163,21 +211,21 @@
 <p class="kucuk">The images are AI-generated drawings; written sources should be the basis for the breed standard.</p>
 </section>
 
-<section class="oda bolum" data-no="07">
+<section class="oda bolum" data-no="06">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
   <li><a href="/en/breeds/sebap/">Turkish Sebap (Şebap)</a></li>
-  <li>Adana Dewlap <span class="yakinda">Coming soon</span></li>
-  <li>Turkish Fantail (Tavuskuyruk) <span class="yakinda">Coming soon</span></li>
+  <li><a href="/en/breeds/adana-dalicisi/">Adana Dewlap</a></li>
+  <li><a href="/en/breeds/tavuskuyruk/">Turkish Fantail (Tavuskuyruk)</a></li>
 </ul>
 <p class="dugme-satir"><a class="dugme" href="/fasikul/">Şebap and Mısıri: free PDF fascicle</a></p>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#misiri" data-i3d-don>Back to the Loft</a></p>
 <p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
-  
-  <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/misiri/" hreflang="tr" lang="tr">Türkçe</a></span></p>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
+  <p>© 2026 Atlas of Pigeons · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/misiri/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>
 </body>
 </html>

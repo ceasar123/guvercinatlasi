@@ -22,31 +22,123 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-sebap.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sebap/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sebap/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sebap/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/detay.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/sebap/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="sebap" data-irk-veri="/assets/irk3d/veri/en/sebap.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
-<h1>Turkish Sebap (Şebap) pigeon</h1>
-<span class="etiket">Breed File · Volume 1</span>
-<figure class="irk-levha"><img src="/assets/g3d/levha-sebap.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white feathered feet standing on engraved ground."></figure>
-<p class="giris">An ornamental pigeon native to Şanlıurfa, with a large head and fluffy plumage. Today it is judged not by its movement in the sky but by its appearance on the ground.</p>
-<p class="kucuk">A Sebap of the Miski variety. An AI-generated engraving-style drawing; not a photograph.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#sebap" data-i3d-don>← Back to the Loft</a>
+    <h1>Turkish Sebap (Şebap) pigeon</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-sebap.webp" width="760" height="760" fetchpriority="high" alt="Turkish Sebap (Şebap) pigeon 3D model on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun">, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Beak · 1 / 6</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra" aria-label="Next feature">Next: Head and eye →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <ol class="detay-liste" aria-label="Feature details">
+      <li id="dn-gaga" data-n="1" tabindex="-1" class="i3d-aktif"><p class="detay-baslik"><strong>Beak</strong></p><p>Average length 17.80 mm. Color varies by variety: vivid pink in Miski, Kürenk, and Arap; bluish gray in Çakmaklı and Gök <a href="#k1">[1]</a>.</p></li>
+      <li id="dn-bas" data-n="2" tabindex="-1"><p class="detay-baslik"><strong>Head and eye</strong></p><p>Large head; head length and width are significantly larger in males <a href="#k1">[1]</a>. The eye is pearl to straw yellow in Miski and Çakmaklı, amber-toned in Kürenk and Gök, and pearl-white in Arap <a href="#k1">[1]</a>. In Miski, the federation requires an eye close to white and assigns 15 of 150 points to the eye; a crest, tuft, or mustache is grounds for disqualification <a href="#k5">[5]</a>.</p></li>
+      <li id="dn-gogus" data-n="3" tabindex="-1"><p class="detay-baslik"><strong>Breast and neck</strong></p><p>Thick neck <a href="#k1">[1]</a>. In Miski, the federation requires the breast to be a reddish, vivid orange, extending toward the feet in males; 20 points are given to breast color. Yellow or purple color on the nape is grounds for disqualification <a href="#k5">[5]</a>.</p></li>
+      <li id="dn-kanat" data-n="4" tabindex="-1"><p class="detay-baslik"><strong>Wing and scale</strong></p><p>In Miski, a dark, vivid brown, large and symmetrical scale on the wing <a href="#k1">[1]</a>; 20 points are given to the scale <a href="#k5">[5]</a>. The wing feather formula is 10-1-10 in 80.3% of birds <a href="#k1">[1]</a>. Whiteness other than the main color on the wing and wing drop are grounds for disqualification <a href="#k5">[5]</a>.</p></li>
+      <li id="dn-kuyruk" data-n="5" tabindex="-1"><p class="detay-baslik"><strong>Tail feathers</strong></p><p>Most have 12 feathers (78.8%), range 12 to 14 <a href="#k1">[1]</a>; under federation criteria, more than 16 disqualifies the bird <a href="#k5">[5]</a>. Up to four white feathers in the middle, with colored feathers arranged symmetrically on both sides; the tail cannot be entirely white, and in Arap it is entirely black <a href="#k1">[1]</a>. Çelik uses the term "toka" ("buckle") in describing the tail <a href="#k1">[1]</a>. The federation scores the tail under "ayna" ("mirror"); evenly distributed mirrors earn 10 points <a href="#k5">[5]</a>.</p></li>
+      <li id="dn-paca" data-n="6" tabindex="-1"><p class="detay-baslik"><strong>Leg feathering</strong></p><p>All Şebaps have soft, curled, overlapping feathers covering the foot. The paça (leg feathering) is black in the Arap variety and white in the others <a href="#k1">[1]</a>.</p></li>
+    </ol>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
+    <span class="etiket">Breed File · Volume 1</span>
+  </div>
+  <p class="giris">An ornamental pigeon native to Şanlıurfa, with a large head and fluffy plumage. Today it is judged not by its movement in the sky but by its appearance on the ground.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/g3d/levha-sebap.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white feathered feet standing on engraved ground."></figure>
+  <p class="kucuk">A Sebap of the Miski variety. An AI-generated engraving-style drawing; not a photograph.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<p>The most detailed known measurement is based on 132 birds (66 males, 66 females) that Romedi Çelik collected in Şanlıurfa from an association and five breeders <a href="#k1">[1]</a>. According to this study, you can recognize the Şebap by the following features:</p>
+<ul>
+  <li><strong>Body:</strong> Medium-sized, with fluffy and soft plumage, a large head, and a thick neck. Beak length averages 17.8 mm.</li>
+  <li><strong>Tail:</strong> Up to four white feathers in the middle, with the colored feathers on both sides arranged symmetrically. The tail cannot be entirely white. In the Arap variety the tail is entirely black. Breeders call the dark section near the tip of the light-colored feathers the "toka" ("buckle").</li>
+  <li><strong>Paça (leg feathering):</strong> All Şebaps have soft, curled, overlapping feathers covering the foot. The paça is black in the Arap variety and white in the others.</li>
+  <li><strong>Beak color:</strong> Bluish gray in Çakmaklı and Gök; vivid pink in Miski, Kürenk, and Arap.</li>
+  <li><strong>Eye:</strong> In Miski and Çakmaklı, a pearl-colored eye turning straw yellow toward the outside; in Kürenk and Gök, a slightly orange, amber tone toward the outside; in Arap, a pearl-white iris.</li>
+</ul>
+<p>The measurements also show differences by sex and age. The average weight of males is about 361 g, and that of females 350 g. Males are also statistically significantly larger in body length (average 37.28 cm, females 36.70 cm), wingspan (73.87 cm, females 72.52 cm), and head measurements. In the youngest age group the average weight is about 340 g, rising to 365 g in the oldest group <a href="#k1">[1]</a>. For comparison: the Şebap's body length is greater than that of the Ankara tumbler and the Trakya makaracı; its weight is close to the Bursa roller and lighter than the filo pigeon. According to the researcher, this picture confirms the federation's definition of a "medium-sized breed" <a href="#k1">[1]</a>.</p>
+<h3>Five color varieties</h3>
+<p>The federation and associations define five basic varieties. Breeders call the pattern on the wing "pul" ("scale"). In the Arap variety the whole body is black. In the other four varieties the ground is a light, bright cream or bluish white, and the pattern falls on this ground <a href="#k1">[1]</a>:</p>
+<ul class="serit-5">
+  <li><strong>Miski:</strong> A dark, vivid brown, large and symmetrical scale on the wing.</li>
+  <li><strong>Çakmaklı:</strong> A black scale.</li>
+  <li><strong>Kürenk:</strong> A brown column pattern instead of a scale.</li>
+  <li><strong>Gök:</strong> A black column pattern.</li>
+  <li><strong>Arap:</strong> Black from head to tail.</li>
+</ul>
+<p>Of the birds in the study, 57.5% were Miski, 16.7% Kürenk, 11.4% Çakmaklı, 11.4% Gök, and 3.0% Arap <a href="#k1">[1]</a>. These proportions reflect a single sample; they are not a count of all Şebaps in Türkiye. The federation criteria add to these Abalı Miski and Abalı Çakmaklı, in which the scale covers the ground almost entirely; the most desirable is the one with "tam sıvama" (roughly "full coating") <a href="#k5">[5]</a>.</p>
+<figure class="bant">
+  <img src="/assets/img/sebap-cakmakli.webp" width="1200" height="670" loading="lazy" alt="Engraving-style drawing: a Şebap pigeon of the Çakmaklı variety, with cream plumage, a black scale pattern on the wing, and a bluish gray beak, standing on a brass tray against a dark background, with white leg feathers.">
+  <figcaption>Çakmaklı variety: black scale on a cream ground. An AI-generated drawing.</figcaption>
+</figure>
+<h3>Scoring table and disqualification</h3>
+<p>According to the federation's written criteria, the Miski variety is judged under 11 headings out of 150 points: 25 points are given to general build, 20 to the scale, 20 to breast color, and 15 to the eye. In the Arap variety, which has no scale, the table has 7 headings and 110 points. In the Miski, the breast is required to be a reddish, vivid orange, the eye close to white, and the head as large as possible. The white feathers in the tail are called "ayna" ("mirror"); evenly distributed mirrors earn a full 10 points for the tail <a href="#k5">[5]</a>.</p>
+<p>Some faults put a bird directly out of the competition: more than 16 tail feathers, whiteness other than the main color on the wing or head, a crest, tuft, or mustache, yellow or purple color on the nape, wing drop, missing or pulled feathers, and alterations made to mislead the judge. Sick, injured, blind, or lame birds are also not admitted to competition <a href="#k5">[5]</a>.</p>
+<figure class="bant">
+  <img src="/assets/img/sebap-arap.webp" width="1200" height="670" loading="lazy" alt="Engraving-style drawing: a Şebap pigeon of the Arap variety, with glossy black plumage from head to foot, a pearl-white eye, and feet covered with black leg feathers, seen from the side against a dark reddish-brown background.">
+  <figcaption>Arap variety: body, tail, and paça black. An AI-generated drawing.</figcaption>
+</figure>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -67,6 +159,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-sebap.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: from the tumbler family to the runway</h2>
 <p>The Şebap's story begins in Şanlıurfa. Researchers describe it as a breed native to this region and stress that keeping pigeons in the city is a tradition passed down from generation to generation. Pigeon enthusiasts are numerous in Şanlıurfa; the city has places where pigeon exhibitions and trading take place <a href="#k1">[1]</a>. It is also often relayed in scientific papers that Şanlıurfa is named as one of the centers where the pigeon was domesticated <a href="#k2">[2]</a> <a href="#k4">[4]</a>. This is a view relayed by the papers; it is not a definitive archaeological finding. Pigeons in the city are also measured scientifically: in 2022 the yapışan tumblers of Şanlıurfa were studied <a href="#k4">[4]</a>, and a year later the Şebap <a href="#k1">[1]</a>.</p>
 <p>In color and size, the Şebap closely resembles the Turkish tumbler. According to Çelik's 2023 study, the breed separated from the tumblers at some point and has kept its own characteristics for about a century <a href="#k1">[1]</a>. Its relatives known as Takla are also called Mardin, oyun kuşu ("game bird"), or damcı in different regions; these birds dive toward the loft at an angle between 25 and 30 degrees, tumble, and then climb steeply. Breeders call this climb "fişekleme" (roughly "rocketing") <a href="#k3">[3]</a>.</p>
@@ -89,51 +182,13 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>The most detailed known measurement is based on 132 birds (66 males, 66 females) that Romedi Çelik collected in Şanlıurfa from an association and five breeders <a href="#k1">[1]</a>. According to this study, you can recognize the Şebap by the following features:</p>
-<ul>
-  <li><strong>Body:</strong> Medium-sized, with fluffy and soft plumage, a large head, and a thick neck. Beak length averages 17.8 mm.</li>
-  <li><strong>Tail:</strong> Up to four white feathers in the middle, with the colored feathers on both sides arranged symmetrically. The tail cannot be entirely white. In the Arap variety the tail is entirely black. Breeders call the dark section near the tip of the light-colored feathers the "toka" ("buckle").</li>
-  <li><strong>Paça (leg feathering):</strong> All Şebaps have soft, curled, overlapping feathers covering the foot. The paça is black in the Arap variety and white in the others.</li>
-  <li><strong>Beak color:</strong> Bluish gray in Çakmaklı and Gök; vivid pink in Miski, Kürenk, and Arap.</li>
-  <li><strong>Eye:</strong> In Miski and Çakmaklı, a pearl-colored eye turning straw yellow toward the outside; in Kürenk and Gök, a slightly orange, amber tone toward the outside; in Arap, a pearl-white iris.</li>
-</ul>
-<p>The measurements also show differences by sex and age. The average weight of males is about 361 g, and that of females 350 g. Males are also statistically significantly larger in body length (average 37.28 cm, females 36.70 cm), wingspan (73.87 cm, females 72.52 cm), and head measurements. In the youngest age group the average weight is about 340 g, rising to 365 g in the oldest group <a href="#k1">[1]</a>. For comparison: the Şebap's body length is greater than that of the Ankara tumbler and the Trakya makaracı; its weight is close to the Bursa roller and lighter than the filo pigeon. According to the researcher, this picture confirms the federation's definition of a "medium-sized breed" <a href="#k1">[1]</a>.</p>
-
-<h3>Five color varieties</h3>
-<p>The federation and associations define five basic varieties. Breeders call the pattern on the wing "pul" ("scale"). In the Arap variety the whole body is black. In the other four varieties the ground is a light, bright cream or bluish white, and the pattern falls on this ground <a href="#k1">[1]</a>:</p>
-<ul class="serit-5">
-  <li><strong>Miski:</strong> A dark, vivid brown, large and symmetrical scale on the wing.</li>
-  <li><strong>Çakmaklı:</strong> A black scale.</li>
-  <li><strong>Kürenk:</strong> A brown column pattern instead of a scale.</li>
-  <li><strong>Gök:</strong> A black column pattern.</li>
-  <li><strong>Arap:</strong> Black from head to tail.</li>
-</ul>
-<p>Of the birds in the study, 57.5% were Miski, 16.7% Kürenk, 11.4% Çakmaklı, 11.4% Gök, and 3.0% Arap <a href="#k1">[1]</a>. These proportions reflect a single sample; they are not a count of all Şebaps in Türkiye. The federation criteria add to these Abalı Miski and Abalı Çakmaklı, in which the scale covers the ground almost entirely; the most desirable is the one with "tam sıvama" (roughly "full coating") <a href="#k5">[5]</a>.</p>
-
-<figure class="bant">
-  <img src="/assets/img/sebap-cakmakli.webp" width="1200" height="670" loading="lazy" alt="Engraving-style drawing: a Şebap pigeon of the Çakmaklı variety, with cream plumage, a black scale pattern on the wing, and a bluish gray beak, standing on a brass tray against a dark background, with white leg feathers.">
-  <figcaption>Çakmaklı variety: black scale on a cream ground. An AI-generated drawing.</figcaption>
-</figure>
-
-<h3>Scoring table and disqualification</h3>
-<p>According to the federation's written criteria, the Miski variety is judged under 11 headings out of 150 points: 25 points are given to general build, 20 to the scale, 20 to breast color, and 15 to the eye. In the Arap variety, which has no scale, the table has 7 headings and 110 points. In the Miski, the breast is required to be a reddish, vivid orange, the eye close to white, and the head as large as possible. The white feathers in the tail are called "ayna" ("mirror"); evenly distributed mirrors earn a full 10 points for the tail <a href="#k5">[5]</a>.</p>
-<p>Some faults put a bird directly out of the competition: more than 16 tail feathers, whiteness other than the main color on the wing or head, a crest, tuft, or mustache, yellow or purple color on the nape, wing drop, missing or pulled feathers, and alterations made to mislead the judge. Sick, injured, blind, or lame birds are also not admitted to competition <a href="#k5">[5]</a>.</p>
-
-<figure class="bant">
-  <img src="/assets/img/sebap-arap.webp" width="1200" height="670" loading="lazy" alt="Engraving-style drawing: a Şebap pigeon of the Arap variety, with glossy black plumage from head to foot, a pearl-white eye, and feet covered with black leg feathers, seen from the side against a dark reddish-brown background.">
-  <figcaption>Arap variety: body, tail, and paça black. An AI-generated drawing.</figcaption>
-</figure>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>A breed? Measurement, DNA, and community decision</h2>
 <p>Çelik writes that the findings support the view that the Şebap is a separate breed, but that it would be meaningful for this to be supported by genetic studies as well <a href="#k1">[1]</a>. A study published in 2025 took the first step in this direction: the team read the Şebap's mitochondrial DNA from start to finish with next-generation sequencing. The sequence is 17,232 base pairs long; it contains 37 genes, made up of 13 protein genes, 2 ribosomal RNA genes, and 22 transfer RNA genes, and the proportion of the letters A and T is 54.1%. On the phylogenetic tree, the Şebap fell within the lineage of the rock pigeon (<i>Columba livia</i>) <a href="#k2">[2]</a>. This is an expected result, because all domestic pigeons are the domestic form of the rock pigeon.</p>
 <p>Savaş and Erdem, on the other hand, look at the definition of breed from another angle. According to them, breeders calling a group with certain traits a breed is the easy side of the definition; genetic evidence is the hard side. The authors argue that molecular methods are useful for understanding kinship relations but are not strictly necessary to define a breed, and that looking only at DNA would leave out the cultural and historical side of a breed. The same review states that although the Şebap is thought to be of tumbler origin, it now has characteristics that allow it to be considered a breed in its own right <a href="#k3">[3]</a>.</p>
 <p>In the federation's charter, securing the Şebap's registration is written as one of the aims <a href="#k5">[5]</a>. In preparing this page, we could not find a record that the Şebap has been registered as a breed by an official body. It must also be noted that the detailed measurements today rest on a single study and 132 birds.</p>
 </section>
 
-<section class="bolum sinema" data-no="04">
+<section class="bolum sinema" data-no="03">
 <h2>Documentary</h2>
 <p>Our Breed File documentary on the Şebap:</p>
 <div class="video">
@@ -145,7 +200,8 @@
 </section>
 
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620290006" rel="noopener"><img src="/assets/g3d/plaka-sebap.webp" width="640" height="800" loading="lazy" alt="Atlas plate IX: a cream-white pigeon in side view with a soft orange breast, brown scale-patterned wings, a pink beak, pale eye, and long white feathered feet standing on engraved ground."></a><div><p class="etiket">Atlas Plate IX</p><h2>Hang this plate on your wall</h2><p>The engraving on the page is in our Etsy shop as a high-resolution file that can be printed at home or at a print shop. Five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620290006" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="05">
+
+<section class="oda bolum" data-no="04">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Çelik, R. (2023). Morphological characteristics of Şebap pigeons (<i>Columba livia domestica</i>). <i>Journal of Istanbul Veterinary Sciences</i>, 7(1), 27-33. <a href="https://doi.org/10.30704/http-www-jivs-net.1246662" rel="noopener">doi:10.30704/http-www-jivs-net.1246662</a></li>
@@ -160,7 +216,7 @@
 <p class="kucuk">Images other than the historical plates are AI-generated drawings; written sources should be the basis for the breed standard.</p>
 </section>
 
-<section class="oda bolum" data-no="06">
+<section class="oda bolum" data-no="05">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
   <li><a href="/en/breeds/mardin-takla/">Mardin Clap Tumbler (Mardin Takla)</a></li>
@@ -168,13 +224,13 @@
   <li><a href="/en/breeds/iskenderun/">Scandaroon (Iskenderun)</a></li>
 </ul>
 <p class="dugme-satir"><a class="dugme" href="/fasikul/">Şebap and Mısıri: free PDF fascicle</a></p>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#sebap" data-i3d-don>Back to the Loft</a></p>
 <p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
-  
-  <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/sebap/" hreflang="tr" lang="tr">Türkçe</a></span></p>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
+  <p>© 2026 Atlas of Pigeons · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/sebap/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>
 </body>
 </html>

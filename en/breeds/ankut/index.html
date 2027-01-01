@@ -22,31 +22,106 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-ankut.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/ankut/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/ankut/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/ankut/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/ankut/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="ankut" data-irk-veri="/assets/irk3d/veri/en/ankut.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
-<h1>Ankut (Angut) pigeon</h1>
-<span class="etiket">Breed Atlas</span>
-<figure class="irk-levha"><img src="/assets/img/portre-ankut.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and long dark reddish-brown feathered feet."></figure>
-<p class="giris">A solid-colored, medium-sized pigeon with an upright feathered crest running from ear to ear at the back of its head. Çelik (2023) describes this appearance under the name Angut; compilations that use the name Ankut, on the other hand, draw attention to its song. The sources do not say outright that the two names are the same bird.</p>
-<p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#ankut" data-i3d-don>← Back to the Loft</a>
+    <h1>Ankut (Angut) pigeon</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-ankut.webp" width="760" height="760" fetchpriority="high" alt="Ankut (Angut) pigeon 3D model on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun" hidden>, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Crest · 1 / 6</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra" aria-label="Next feature">Next: Forelock →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-dayanak">The detailed measurement comes from Çelik's study of 146 birds (72 male, 74 female) raised in Şanlıurfa. The birds were divided into four age groups, from 6 months old to over 3 years <a href="#k1">[1]</a>. According to breeders' statements and the researcher's observation, the angut is a form pigeon; the main criterion is that the color and body features are as desired <a href="#k1">[1]</a>. According to this study, you can recognize the angut by the following features:</p>
+    <ul>
+      <li data-durak="tepe" class="i3d-aktif"><strong>Crest:</strong> In all colors there is an upright feathered crest at the back of the head, starting where the nape ends and running from ear to ear. Called "kepez" in the paper, this rear crest completely covers the nape.</li>
+      <li data-durak="percem"><strong>Forelock:</strong> The front crown, which appears in the paper under the name "ciga," is not fully round and does not grow long enough to cover the eye and beak.</li>
+      <li data-durak="gaga"><strong>Beak:</strong> Medium-sized, thin and elegant; average length 18.7 mm. Beak, claw, and eye color can vary with the bird's color.</li>
+      <li data-durak="beden"><strong>Body:</strong> Medium-sized. The neck is thick and short; the chest is slightly curved forward, round and wide. The short body feathers form a flat surface and are not coarse or messy.</li>
+      <li data-durak="kanat-kuyruk"><strong>Wing and tail:</strong> The wings are carried over the tail and do not cross over the tail. The tail is not as long as the Demkeş's.</li>
+      <li data-durak="ayak"><strong>Feet:</strong> All anguts have long paça (leg feathering) curled backward. The feet are a little shorter than normal, and the stance is distinctive.</li>
+    </ul>
+    <p class="kucuk i3d-dayanak">Source: Çelik 2023 <a href="#k1">[1]</a>.</p>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
+    <span class="etiket">Breed Atlas</span>
+  </div>
+  <p class="giris">A solid-colored, medium-sized pigeon with an upright feathered crest running from ear to ear at the back of its head. Çelik (2023) describes this appearance under the name Angut; compilations that use the name Ankut, on the other hand, draw attention to its song. The sources do not say outright that the two names are the same bird.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-ankut.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and long dark reddish-brown feathered feet."></figure>
+  <p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<h3>Four solid colors</h3>
+<p>Four color varieties were identified in the study. Anguts have only solid colors; the variegated colors seen in the Demkeş and other trumpeter breeds are not found <a href="#k1">[1]</a>:</p>
+<ul>
+  <li><strong>Yellow angut:</strong> 41.1% (60 birds)</li>
+  <li><strong>Red angut:</strong> 35.6% (52 birds)</li>
+  <li><strong>White angut:</strong> 13.7% (20 birds)</li>
+  <li><strong>Black angut:</strong> 9.6% (14 birds)</li>
+</ul>
+<p>These proportions reflect a single sample; they are not a count of all anguts in Türkiye.</p>
+<h3>Measurements</h3>
+<p>The angut's average weight is 361.47 g; 358.6 g in females and 364.4 g in males. Unlike in many breeds, this difference did not turn out to be statistically significant. Weight rises with age: about 349 g in the youngest group and 371 g in the oldest. Average body length is about 34 cm, wingspan about 68 cm, wing length 29.3 cm, and tail length 13.3 cm. Males are significantly larger than females in wing length, wingspan, tail length, and head width. 89% of the birds have 12 tail feathers; birds with 13 and 14 are few <a href="#k1">[1]</a>.</p>
+<p>For comparison: the angut is lighter than the filo (squadron flyer) pigeon (428.85 g) and the Çakal (374.02 g); and heavier than the Şanlıurfa Yapışanı (317.38 g), the Alabadem, the Ankara Tumbler (321.62 g), the Mülakat, and the Trakya Roller (335.58 g) <a href="#k1">[1]</a>. Çelik interprets that, when the angut's measurements are compared with the standard measurements of its wild ancestor, the rock pigeon, the angut still retains traits resembling its ancestors <a href="#k1">[1]</a>.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -66,6 +141,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-ankut.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: from the courtyard bird to the first measurement</h2>
 <p>The most visible trace of the Angut in history is its place in Şanlıurfa's pigeon culture. A compilation published in 2012, grouping the pigeons raised in the city, counts the Angut among the "house pigeons" together with the Çiçi, Karagöz, and Kumru. According to the compilation, these birds are domestic; they are fed in a cage with its door open or in a high, open kuş takası (bird loft) of the house, and once accustomed to the house they never leave again <a href="#k3">[3]</a>. Kuş takası is the name of the bird houses above the courtyard-facing room windows in traditional Şanlıurfa houses <a href="#k3">[3]</a>. In the city's bird-keepers' coffeehouses, the birds are generally watched and their songs listened to <a href="#k3">[3]</a>.</p>
 <p>Romedi Çelik's study, published in 2023, describes the angut as a breed specific to Şanlıurfa and writes that it has been bred for many years in Anatolia, especially in Şanlıurfa. The same article also relays that Şanlıurfa is cited as one of the centers where the pigeon was domesticated <a href="#k1">[1]</a>. This is a view the article relays; it is not a firm archaeological determination. According to Çelik, the study is the first research to examine the morphological characteristics of the angut <a href="#k1">[1]</a>.</p>
@@ -73,35 +149,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>The detailed measurement comes from Çelik's study of 146 birds (72 male, 74 female) raised in Şanlıurfa. The birds were divided into four age groups, from 6 months old to over 3 years <a href="#k1">[1]</a>. According to breeders' statements and the researcher's observation, the angut is a form pigeon; the main criterion is that the color and body features are as desired <a href="#k1">[1]</a>. According to this study, you can recognize the angut by the following features:</p>
-<ul>
-  <li><strong>Crest:</strong> In all colors there is an upright feathered crest at the back of the head, starting where the nape ends and running from ear to ear. Called "kepez" in the paper, this rear crest completely covers the nape.</li>
-  <li><strong>Forelock:</strong> The front crown, which appears in the paper under the name "ciga," is not fully round and does not grow long enough to cover the eye and beak.</li>
-  <li><strong>Beak:</strong> Medium-sized, thin and elegant; average length 18.7 mm. Beak, claw, and eye color can vary with the bird's color.</li>
-  <li><strong>Body:</strong> Medium-sized. The neck is thick and short; the chest is slightly curved forward, round and wide. The short body feathers form a flat surface and are not coarse or messy.</li>
-  <li><strong>Wing and tail:</strong> The wings are carried over the tail and do not cross over the tail. The tail is not as long as the Demkeş's.</li>
-  <li><strong>Feet:</strong> All anguts have long paça (leg feathering) curled backward. The feet are a little shorter than normal, and the stance is distinctive.</li>
-</ul>
-<p class="kucuk">Source: Çelik 2023 <a href="#k1">[1]</a>.</p>
-
-<h3>Four solid colors</h3>
-<p>Four color varieties were identified in the study. Anguts have only solid colors; the variegated colors seen in the Demkeş and other trumpeter breeds are not found <a href="#k1">[1]</a>:</p>
-<ul>
-  <li><strong>Yellow angut:</strong> 41.1% (60 birds)</li>
-  <li><strong>Red angut:</strong> 35.6% (52 birds)</li>
-  <li><strong>White angut:</strong> 13.7% (20 birds)</li>
-  <li><strong>Black angut:</strong> 9.6% (14 birds)</li>
-</ul>
-<p>These proportions reflect a single sample; they are not a count of all anguts in Türkiye.</p>
-
-
-<h3>Measurements</h3>
-<p>The angut's average weight is 361.47 g; 358.6 g in females and 364.4 g in males. Unlike in many breeds, this difference did not turn out to be statistically significant. Weight rises with age: about 349 g in the youngest group and 371 g in the oldest. Average body length is about 34 cm, wingspan about 68 cm, wing length 29.3 cm, and tail length 13.3 cm. Males are significantly larger than females in wing length, wingspan, tail length, and head width. 89% of the birds have 12 tail feathers; birds with 13 and 14 are few <a href="#k1">[1]</a>.</p>
-<p>For comparison: the angut is lighter than the filo (squadron flyer) pigeon (428.85 g) and the Çakal (374.02 g); and heavier than the Şanlıurfa Yapışanı (317.38 g), the Alabadem, the Ankara Tumbler (321.62 g), the Mülakat, and the Trakya Roller (335.58 g) <a href="#k1">[1]</a>. Çelik interprets that, when the angut's measurements are compared with the standard measurements of its wild ancestor, the rock pigeon, the angut still retains traits resembling its ancestors <a href="#k1">[1]</a>.</p>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Two names, two descriptions: a song pigeon or a form bird?</h2>
 <p>In Türkiye, pigeons are grouped by the purpose for which they are raised. The song of song pigeons is called "dem çekme" (drawing out a long note), and these birds are judged by the beauty of their dem çekme. In ornamental or form pigeons, on the other hand, performance is not looked at; the bird is raised solely for its outward appearance and beauty <a href="#k2">[2]</a>.</p>
 <p>The compilations count the Ankut among the song pigeons. A 2014 compilation shows it, together with the Bayburt and Kumru, among the breeds that stand out for their song <a href="#k5">[5]</a>. The classification in a 2024 article also lists the "Ankut trumpeter" in the same song group with the Demkeş and Kumru <a href="#k4">[4]</a>. According to the 2012 compilation, the Ankut has a distinctive song called "dem çekme," and a good Ankut should be able to draw a dem for at least 40 to 45 minutes. The same compilation gives the same duration for the Demkeş as well; the basis of both pieces of information is internet sites <a href="#k2">[2]</a>.</p>
@@ -112,7 +159,7 @@
 <p>Çelik's study was carried out as part of the preliminary work required for registering the angut as a local genetic resource <a href="#k1">[1]</a>. According to what the article relays, for registration an application file in which the breed is defined phenotypically and genetically is submitted to the Domestic Animal Registration Committee, and the committee's approval is published in the Resmî Gazete (Official Gazette). Çelik writes that genetic studies following the morphological measurements will support the breed definition <a href="#k1">[1]</a>. No record of the angut being officially registered, or of a published genetic study, is found.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="04">
+<section class="oda bolum acik-dosya" data-no="03">
 <h2>Open file</h2>
 <p>What the sources state firmly about this breed, and questions not yet studied.</p>
 <h3>Known</h3>
@@ -134,7 +181,8 @@
 </section>
 
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620368703" rel="noopener"><img src="/assets/g3d/plaka-ankut.webp" width="640" height="800" loading="lazy" alt="Atlas plate III: a solid deep reddish-brown pigeon in side view with an upright crest at the back of the head, a small tuft above the beak, and long dark reddish-brown feathered feet."></a><div><p class="etiket">Atlas plate III</p><h2>Hang this plate on your wall</h2><p>The engraving on this page is available in our Etsy shop as a high-resolution printable file: five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620368703" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="05">
+
+<section class="oda bolum" data-no="04">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Çelik, R. (2023). Morphological characteristics of Angut pigeons (<i>Columba livia domestica</i>). <i>Pakistan Journal of Zoology</i>, 55(6), 2911-2916. <a href="https://doi.org/10.17582/journal.pjz/20220708190754" rel="noopener">doi:10.17582/journal.pjz/20220708190754</a></li>
@@ -148,20 +196,20 @@
 <p class="kucuk">The images on this page are AI-generated drawings; written sources should be the basis for the breed standard.</p>
 </section>
 
-<section class="oda bolum" data-no="06">
+<section class="oda bolum" data-no="05">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
-  <li>Turkish Sebap <span class="yakinda">Coming soon</span></li>
-  <li>Urfa Tumbler <span class="yakinda">Coming soon</span></li>
-  <li>Turkish Fantail (Tavuskuyruk) <span class="yakinda">Coming soon</span></li>
+  <li><a href="/en/breeds/sebap/">Turkish Sebap</a></li>
+  <li><a href="/en/breeds/urfa-taklacisi/">Urfa Tumbler</a></li>
+  <li><a href="/en/breeds/tavuskuyruk/">Turkish Fantail (Tavuskuyruk)</a></li>
 </ul>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#ankut" data-i3d-don>Back to the Loft</a></p>
 <p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
-  
-  <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/ankut/" hreflang="tr" lang="tr">Türkçe</a></span></p>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
+  <p>© 2026 Atlas of Pigeons · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/ankut/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>
 </body>
 </html>

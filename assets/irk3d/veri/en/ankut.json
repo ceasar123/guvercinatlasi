@@ -1,0 +1,164 @@
+{
+  "slug": "ankut",
+  "ad": "Ankut (Angut) pigeon",
+  "model": {
+    "web": "/guvercinlik/modeller/ankut.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.78,
+    "derinlik": 0.5,
+    "kalinlik": 0.062,
+    "zKaydir": 0.13
+  },
+  "acilis": {
+    "yaw": 0.62,
+    "hedef": [
+      0.0,
+      0.3,
+      0.04
+    ],
+    "mesafe": 1.85,
+    "yukseklik": 0.06
+  },
+  "duraklar": [
+    {
+      "id": "tepe",
+      "no": 1,
+      "ad": "Crest",
+      "secici": "[data-durak='tepe']",
+      "yaw": 2.15,
+      "hedef": [
+        0.0,
+        0.64,
+        0.16
+      ],
+      "mesafe": 0.68,
+      "yukseklik": 0.02,
+      "kirpilmis": true
+    },
+    {
+      "id": "percem",
+      "no": 2,
+      "ad": "Forelock",
+      "secici": "[data-durak='percem']",
+      "yaw": 0.42,
+      "hedef": [
+        0.0,
+        0.63,
+        0.25
+      ],
+      "mesafe": 0.64,
+      "yukseklik": 0.03,
+      "kirpilmis": true
+    },
+    {
+      "id": "gaga",
+      "no": 3,
+      "ad": "Beak",
+      "secici": "[data-durak='gaga']",
+      "yaw": 1.45,
+      "hedef": [
+        0.0,
+        0.62,
+        0.26
+      ],
+      "mesafe": 0.58,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "beden",
+      "no": 4,
+      "ad": "Body",
+      "secici": "[data-durak='beden']",
+      "yaw": 0.85,
+      "hedef": [
+        0.0,
+        0.28,
+        0.03
+      ],
+      "mesafe": 1.98,
+      "yukseklik": 0.06,
+      "tamKus": true
+    },
+    {
+      "id": "kanat-kuyruk",
+      "no": 5,
+      "ad": "Wing and tail",
+      "secici": "[data-durak='kanat-kuyruk']",
+      "yaw": 1.86,
+      "hedef": [
+        0.0,
+        0.07,
+        0.09
+      ],
+      "mesafe": 1.78,
+      "yukseklik": -0.07,
+      "kirpilmis": true
+    },
+    {
+      "id": "ayak",
+      "no": 6,
+      "ad": "Feet",
+      "secici": "[data-durak='ayak']",
+      "yaw": 0.68,
+      "hedef": [
+        0.0,
+        0.06,
+        0.08
+      ],
+      "mesafe": 1.84,
+      "yukseklik": 0.16,
+      "kirpilmis": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-ankut.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "sebap",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "urfa-taklacisi",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "tavuskuyruk",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "sebap",
+      "yaw": 0.76
+    },
+    {
+      "slug": "urfa-taklacisi",
+      "yaw": -0.82
+    },
+    {
+      "slug": "tavuskuyruk",
+      "yaw": 0.62
+    }
+  ]
+}

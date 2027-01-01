@@ -22,32 +22,93 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-sivas-taklacisi.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/sivas-taklacisi/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/sivas-taklacisi/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/sivas-taklacisi/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="sivas-taklacisi" data-irk-veri="/assets/irk3d/veri/en/sivas-taklacisi.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Tumblers</p>
-<h1>Sivas Tumbler</h1>
-<span class="etiket">Breed Atlas</span>
-<figure class="irk-levha"><img src="/assets/img/portre-sivas-taklacisi.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short grey feathering on the shanks and red feet."></figure>
-<p class="giris">The Sivas tumbler (Sivas taklacısı) is a tumbler said to be kept by thousands of people in the city whose name it bears. News stories have been written about it, but its trace in scientific publications is limited.</p>
-<p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
-<p class="kucuk">This page is based on information in written sources; what the sources do not say is collected in the Open file section at the end of the page.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#sivas-taklacisi" data-i3d-don>← Back to the Loft</a>
+    <h1>Sivas Tumbler</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-sivas-taklacisi.webp" width="760" height="760" fetchpriority="high" alt="Sivas Tumbler 3D model, on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun" hidden>, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Size · 1 / 4</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra">Next: Color →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-uyari">No published measurement or written breed standard that could be consulted to recognize the Sivas tumbler was found. The description we have rests on a statement made to the press in 2021 by Taner Daştan, of the university team studying the breed <a href="#k4">[4]</a>. These are researcher statements; they are not an article supported by numbers.</p>
+    <ul>
+      <li data-durak="beden" class="i3d-aktif"><strong>Size:</strong> According to Taner Daştan of the team, the Sivas pigeon is, in build, slightly larger than the Mardin pigeon and slightly smaller than the Urfa pigeon <a href="#k4">[4]</a>.</li>
+      <li data-durak="renk"><strong>Color:</strong> According to Daştan, nearly 11 colors have been identified in the birds; dark colors are encountered more often <a href="#k4">[4]</a>.</li>
+      <li data-durak="kanat"><strong>Wing:</strong> The researcher had said that the wing tips show a reddish tinge they had not seen in other pigeons, and that the team would explain after laboratory work whether this has a genetic basis <a href="#k4">[4]</a>.</li>
+      <li data-durak="ucus"><strong>Flight:</strong> According to the researcher's statement, in fieldwork the birds can stay in the air for 8 to 10 hours once they start flying; some breeders said they had flown them for 14 hours. The researchers attribute this to lung capacity <a href="#k4">[4]</a>. This is an attempted explanation, not a measured finding.</li>
+    </ul>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Tumblers</p>
+    <span class="etiket">Breed Atlas</span>
+  </div>
+  <p class="giris">The Sivas tumbler (Sivas taklacısı) is a tumbler said to be kept by thousands of people in the city whose name it bears. News stories have been written about it, but its trace in scientific publications is limited.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-sivas-taklacisi.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short grey feathering on the shanks and red feet."></figure>
+  <p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+  <p class="kucuk">This page is based on information in written sources; what the sources do not say is collected in the Open file section at the end of the page.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<p>The characters the team examined are, however, on record: many characters such as body and wing length, wingspan, leg length, head structure, beak length and depth, chest circumference, and chest width <a href="#k4">[4]</a>. In February 2021, the association chairman said that 180 nests had been visited and nearly 600 birds examined <a href="#k6">[6]</a>. In August 2022, the team announced that the morphological study was finished, that they had also researched flight performance and vocal characteristics, and that genetic analysis was continuing with feather samples <a href="#k7">[7]</a>.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -67,6 +128,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-sivas-taklacisi.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: a single row in a table</h2>
 <p>In the peer-reviewed publications examined, the breed appears most clearly in a table: a review published in 2025, listing the native pigeon breeds of Türkiye, gives the name "Sivas Taklacısı" its own row and lists its region as Sivas. The same table also lists the Mardin, Urfa, Kayseri, and Konya tumblers in their own rows <a href="#k1">[1]</a>. According to the review, there are about 800 pigeon breeds in the world, and about 100 of them are raised in Türkiye <a href="#k1">[1]</a>.</p>
 <p>An older compilation, from 2012, describes a breed called "Takla" and names Sivas, along with Mardin and Şanlıurfa, among the provinces where this breed is mostly raised (citing Gürsu, 2010) <a href="#k2">[2]</a>. The names and flight of Takla are described on the <a href="/en/breeds/mardin-takla/">Mardin Clap Tumbler (Takla)</a> page; for a description that sets the Sivas tumbler's tumbling apart from other tumblers, see the Open file section.</p>
@@ -75,18 +137,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>No published measurement or written breed standard that could be consulted to recognize the Sivas tumbler was found. The description we have rests on a statement made to the press in 2021 by Taner Daştan, of the university team studying the breed <a href="#k4">[4]</a>. These are researcher statements; they are not an article supported by numbers.</p>
-<ul>
-  <li><strong>Size:</strong> According to Taner Daştan of the team, the Sivas pigeon is, in build, slightly larger than the Mardin pigeon and slightly smaller than the Urfa pigeon <a href="#k4">[4]</a>.</li>
-  <li><strong>Color:</strong> According to Daştan, nearly 11 colors have been identified in the birds; dark colors are encountered more often <a href="#k4">[4]</a>.</li>
-  <li><strong>Wing:</strong> The researcher had said that the wing tips show a reddish tinge they had not seen in other pigeons, and that the team would explain after laboratory work whether this has a genetic basis <a href="#k4">[4]</a>.</li>
-  <li><strong>Flight:</strong> According to the researcher's statement, in fieldwork the birds can stay in the air for 8 to 10 hours once they start flying; some breeders said they had flown them for 14 hours. The researchers attribute this to lung capacity <a href="#k4">[4]</a>. This is an attempted explanation, not a measured finding.</li>
-</ul>
-<p>The characters the team examined are, however, on record: many characters such as body and wing length, wingspan, leg length, head structure, beak length and depth, chest circumference, and chest width <a href="#k4">[4]</a>. In February 2021, the association chairman said that 180 nests had been visited and nearly 600 birds examined <a href="#k6">[6]</a>. In August 2022, the team announced that the morphological study was finished, that they had also researched flight performance and vocal characteristics, and that genetic analysis was continuing with feather samples <a href="#k7">[7]</a>.</p>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Registration: what is said versus what is documented</h2>
 <p>The common subject of the news reports we found on the Sivas tumbler is registration. In 2019, academics who are members of the Sivas Pigeons Research, Development and Conservation Association (Sivas Güvercinleri Araştırma Geliştirme ve Koruma Derneği) started work to register the "taklacı ve oyuncu" ["tumbler and performer"] pigeon breed. The team included Sevgi Durna Daştan, Yusuf Ziya Oğrak, and Taner Daştan of Sivas Cumhuriyet University and Faruk Balcı of Uludağ University <a href="#k5">[5]</a>.</p>
 <p>The statements do not agree with each other over time. In a 2019 university announcement, the team says an application was made to the Ministry of Agriculture and Forestry's Breed Registration Commission <a href="#k5">[5]</a>. In February 2021, the association chairman says that, by the chairman's estimate, the registration procedures would be carried out at the end of that year <a href="#k6">[6]</a>. In August 2022, however, the team says the application will be made after the experiments are finished; the same statement also says that "bugüne kadar" ["until now"] no morphological or genetic study had been carried out on the breed and that the breed had not been registered <a href="#k7">[7]</a>.</p>
@@ -94,7 +144,7 @@
 <p>Savaş and Erdem add a general warning about such processes: in their view, pigeon fanciers attach more importance to the name of their locality coming to the fore than to the biological and historical facts about the breed. The authors argue that defining a breed requires biological, cultural, and historical data together <a href="#k9">[9]</a>.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="04">
+<section class="oda bolum acik-dosya" data-no="03">
 <h2>Open file</h2>
 <p>What the sources say with certainty about this breed, and questions not yet studied.</p>
 <h3>Known</h3>
@@ -117,7 +167,8 @@
 </section>
 
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620103367" rel="noopener"><img src="/assets/g3d/plaka-sivas-taklacisi.webp" width="640" height="800" loading="lazy" alt="Atlas plate X: a dark slate blue-grey pigeon in side view with two dark wing bars, a dark tail tip, an orange eye, a plain smooth head, and short grey feathering on the shanks and red feet."></a><div><p class="etiket">Atlas plate X</p><h2>Hang this plate on your wall</h2><p>The engraving on this page is available in our Etsy shop as a high-resolution printable file: five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620103367" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="05">
+
+<section class="oda bolum" data-no="04">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Çalışlar, S., Yeter, B., Çiçek, T. (2025). Examination of Native Pigeon Breeds in Türkiye and Some Morphological Characteristics. <i>International Journal of Poultry-Ornamental Birds Science and Technology (IJAPOB)</i>, 6(1), 13-25. Çizelge 1, s. 16. <a href="https://doi.org/10.24925/ijapob.52" rel="noopener">doi:10.24925/ijapob.52</a></li>
@@ -133,18 +184,19 @@
 <p class="kucuk">The images are representative drawings produced with artificial intelligence.</p>
 </section>
 
-<section class="oda bolum" data-no="06">
+<section class="oda bolum" data-no="05">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
-  <li>Mardin Clap Tumbler (Takla) <span class="yakinda">Coming soon</span></li>
-  <li>Urfa Tumbler <span class="yakinda">Coming soon</span></li>
-  <li>Ankara Tumbler <span class="yakinda">Coming soon</span></li>
+  <li><a href="/en/breeds/mardin-takla/">Mardin Clap Tumbler (Takla)</a></li>
+  <li><a href="/en/breeds/urfa-taklacisi/">Urfa Tumbler</a></li>
+  <li><a href="/en/breeds/ankara-taklacisi/">Ankara Tumbler</a></li>
 </ul>
-<p class="dugme-satir"><a href="/en/breeds/">The Breed Atlas for all breeds</a></p>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#sivas-taklacisi" data-i3d-don>Back to the Loft</a></p>
+<p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
   
   <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/sivas-taklacisi/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>

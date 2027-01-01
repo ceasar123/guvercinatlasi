@@ -22,31 +22,106 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-iskenderun.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/iskenderun/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/iskenderun/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/iskenderun/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/iskenderun/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="iskenderun" data-irk-veri="/assets/irk3d/veri/en/iskenderun.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
-<h1>Scandaroon (Iskenderun pigeon)</h1>
-<span class="etiket">Breed Atlas</span>
-<figure class="irk-levha"><img src="/assets/img/portre-iskenderun.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and wings, a long downward-curved pale pink beak, red eye rings, and bare red legs."></figure>
-<p class="giris">A large, long-necked pigeon named after a Mediterranean port city. In Europe it is known as the Scandaroon; it is also raised in Hatay. Where it comes from, however, is disputed.</p>
-<p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#iskenderun" data-i3d-don>← Back to the Loft</a>
+    <h1>Scandaroon (Iskenderun pigeon)</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-iskenderun.webp" width="760" height="760" fetchpriority="high" alt="Scandaroon (Iskenderun pigeon) 3D model, on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun" hidden>, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Size · 1 / 5</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra">Next: Head and beak →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-dayanak">The detailed measurements rest on 224 birds (122 males, 102 females) that Yıldırım, Doğan and Cımrın measured at six farms in Hatay in 2016 <a href="#k2">[2]</a>. According to this study:</p>
+    <ul>
+      <li data-durak="beden" class="i3d-aktif"><strong>Size:</strong> Average weight 496.21 g, body length 40.31 cm, wingspan 71.40 cm, wing length 31.82 cm, tail length 13.78 cm.</li>
+      <li data-durak="bas-gaga"><strong>Head and beak:</strong> Head length 66.33 mm, width 27.93 mm. Beak length 31.54 mm, depth 8.02 mm.</li>
+      <li data-durak="goz"><strong>Eye:</strong> Red in 95.17% of the birds, orange in 4.83%.</li>
+      <li data-durak="biyik"><strong>Mustache (bıyık):</strong> A mark extending from under the eye toward the beak. The authors cite it as an important breeding trait in Scandaroons, but it was seen in only 13.53% of the birds.</li>
+      <li data-durak="telek"><strong>Flight feathers and tail feathers (telek):</strong> 89.26% of the birds have 12 flight feathers in the wing. The number of tail feathers varies between 10 and 14; the most frequent number is 12 (53.78%).</li>
+    </ul>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Form and ornamental breeds</p>
+    <span class="etiket">Breed Atlas</span>
+  </div>
+  <p class="giris">A large, long-necked pigeon named after a Mediterranean port city. In Europe it is known as the Scandaroon; it is also raised in Hatay. Where it comes from, however, is disputed.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-iskenderun.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and wings, a long downward-curved pale pink beak, red eye rings, and bare red legs."></figure>
+  <p class="kucuk">Engraving-style drawing made with AI; not a photograph.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<p>Males averaged 516.84 g and females 457.59 g; wingspan was 72.64 cm in males and 70.15 cm in females. The effect of sex was significant in all measurements except beak length and shank diameter. Birds aged 6 to 12 months averaged 452.25 g, while birds aged 37 months and older weigh 520.24 g; the authors attribute this to the birds' continued development <a href="#k2">[2]</a>.</p>
+<p>For comparison: the average weight of the Şebap is 355.49 g, and that of flight-flock (filo) pigeons is 428.85 g <a href="#k9">[9]</a>. In wingspan, the İskenderun's 71.40 cm is greater than the Muradiye Dönek's 67.57 cm, the Ankara tumbler's 68.82 cm and the flight-flock (filo) pigeons' 67.67 cm <a href="#k10">[10]</a>. Çelik, who measured the Şebap, notes that the Şebap's wingspan is close to that of a large İskenderun pigeon <a href="#k9">[9]</a>.</p>
+<h3>The description published in Europe</h3>
+<p>The same study also passes on a published European description of the İskenderun <a href="#k2">[2]</a>:</p>
+<ul>
+  <li><strong>Posture:</strong> Strong, very upright and proud.</li>
+  <li><strong>Head and beak:</strong> The head is long, narrow and arched. The beak is very strong, both mandibles thick, the tip blunt; the forehead, skull and nape form an arc greater than a semicircle. The beak is whitish pink; in blue, blue-checker and solid-colored birds it can be light horn color.</li>
+  <li><strong>Eye and cere:</strong> The eye is large; dark in whites and pied birds, in yellow tones in the other colors. The skin above the beak is bright red.</li>
+  <li><strong>Body:</strong> The neck is long and sharply curved. The chest is broad and forward-projecting, the back broad and slightly arched.</li>
+  <li><strong>Wing, tail, leg:</strong> The wing is of medium length, sits loosely on the body and rests against the tail; the primary flight feathers are short. The tail is short and closed. The legs are strong, featherless and red.</li>
+</ul>
+<p>This description and the Hatay measurement do not match at every point (the comparison is this page's own observation; the article does not make it): while the European description gives eyes in yellow tones for colors other than white and pied birds, the eyes of the birds measured in Hatay came out predominantly red <a href="#k2">[2]</a>.</p>
+<h3>Colors</h3>
+<p>Five color varieties were distinguished in the Hatay study. 29.32% of the birds were red, 23.78% yellow, 20.13% black, 15.21% white and 11.56% blue-gray (gök) <a href="#k2">[2]</a>. These proportions reflect a single sample; they are not a count of all İskenderun pigeons in Türkiye.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -67,6 +142,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-iskenderun.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: one port name, two continents</h2>
 <p>This pigeon is known in Europe as the Scandaroon in English, Nürnberger Bagdetten in German and Bagadais de Nuremberg in French <a href="#k1">[1]</a>. Savaş and Erdem note that the names of some Turkish port cities appear in foreign pigeon names: the İzmir roller (Smyrna roller) and the İskenderun (Scandaroon) are examples. According to the authors, however, whether these breeds really came from these cities is disputed. That the İskenderun pigeon originates from this city is claimed because of its English name <a href="#k1">[1]</a>.</p>
 <p>Old European pigeon books describe birds called Scanderoon and birds regarded as close to it. Darwin placed the bird called Scanderoon among the Runt breeds, which have long, massive beaks and very large bodies, and wrote that inextricable confusion reigns in the classification of this group. According to him, the Scanderoon of French authors was the bird that Boitard and Corbié called pigeon cygne and pigeon bagadais <a href="#k5">[5]</a>. In 1824 these two authors had described the bagadais breed as timid birds recognized at first sight by their long, hooked beak, large body and extraordinarily long neck and legs <a href="#k6">[6]</a>. According to Darwin's own description, the Scanderoon's tail was very short and carried up, its wings were very short, its neck long and distinctly curved, its beak long and slightly bent downward; its legs were long and its feet very large. According to Darwin, its main difference from the Bagadotten that comes from Germany was that the Scanderoon's beak was much less curved downward and that the skin around the eye and above the nostrils was almost entirely free of fleshy protrusions <a href="#k5">[5]</a>. Another French book published in 1883 writes that the variety called the swan-necked bagadais has a neck that curves like a swan's, that its plumage is generally white, and that in the best birds the head forms a single curve from the nape to the tip of the beak <a href="#k7">[7]</a>.</p>
@@ -75,34 +151,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>The detailed measurements rest on 224 birds (122 males, 102 females) that Yıldırım, Doğan and Cımrın measured at six farms in Hatay in 2016 <a href="#k2">[2]</a>. According to this study:</p>
-<ul>
-  <li><strong>Size:</strong> Average weight 496.21 g, body length 40.31 cm, wingspan 71.40 cm, wing length 31.82 cm, tail length 13.78 cm.</li>
-  <li><strong>Head and beak:</strong> Head length 66.33 mm, width 27.93 mm. Beak length 31.54 mm, depth 8.02 mm.</li>
-  <li><strong>Eye:</strong> Red in 95.17% of the birds, orange in 4.83%.</li>
-  <li><strong>Mustache (bıyık):</strong> A mark extending from under the eye toward the beak. The authors cite it as an important breeding trait in Scandaroons, but it was seen in only 13.53% of the birds.</li>
-  <li><strong>Flight feathers and tail feathers (telek):</strong> 89.26% of the birds have 12 flight feathers in the wing. The number of tail feathers varies between 10 and 14; the most frequent number is 12 (53.78%).</li>
-</ul>
-<p>Males averaged 516.84 g and females 457.59 g; wingspan was 72.64 cm in males and 70.15 cm in females. The effect of sex was significant in all measurements except beak length and shank diameter. Birds aged 6 to 12 months averaged 452.25 g, while birds aged 37 months and older weigh 520.24 g; the authors attribute this to the birds' continued development <a href="#k2">[2]</a>.</p>
-<p>For comparison: the average weight of the Şebap is 355.49 g, and that of flight-flock (filo) pigeons is 428.85 g <a href="#k9">[9]</a>. In wingspan, the İskenderun's 71.40 cm is greater than the Muradiye Dönek's 67.57 cm, the Ankara tumbler's 68.82 cm and the flight-flock (filo) pigeons' 67.67 cm <a href="#k10">[10]</a>. Çelik, who measured the Şebap, notes that the Şebap's wingspan is close to that of a large İskenderun pigeon <a href="#k9">[9]</a>.</p>
-
-<h3>The description published in Europe</h3>
-<p>The same study also passes on a published European description of the İskenderun <a href="#k2">[2]</a>:</p>
-<ul>
-  <li><strong>Posture:</strong> Strong, very upright and proud.</li>
-  <li><strong>Head and beak:</strong> The head is long, narrow and arched. The beak is very strong, both mandibles thick, the tip blunt; the forehead, skull and nape form an arc greater than a semicircle. The beak is whitish pink; in blue, blue-checker and solid-colored birds it can be light horn color.</li>
-  <li><strong>Eye and cere:</strong> The eye is large; dark in whites and pied birds, in yellow tones in the other colors. The skin above the beak is bright red.</li>
-  <li><strong>Body:</strong> The neck is long and sharply curved. The chest is broad and forward-projecting, the back broad and slightly arched.</li>
-  <li><strong>Wing, tail, leg:</strong> The wing is of medium length, sits loosely on the body and rests against the tail; the primary flight feathers are short. The tail is short and closed. The legs are strong, featherless and red.</li>
-</ul>
-<p>This description and the Hatay measurement do not match at every point (the comparison is this page's own observation; the article does not make it): while the European description gives eyes in yellow tones for colors other than white and pied birds, the eyes of the birds measured in Hatay came out predominantly red <a href="#k2">[2]</a>.</p>
-
-<h3>Colors</h3>
-<p>Five color varieties were distinguished in the Hatay study. 29.32% of the birds were red, 23.78% yellow, 20.13% black, 15.21% white and 11.56% blue-gray (gök) <a href="#k2">[2]</a>. These proportions reflect a single sample; they are not a count of all İskenderun pigeons in Türkiye.</p>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Pure or local? One measurement, two readings</h2>
 <p>The team that made the measurement ends its results with a warning. Under traditional breeder conditions, İskenderun pigeons differ morphologically from one another; according to the authors, the cause is random mating and breeders' lack of knowledge. The authors state that they determined, by subjective assessment, that the birds in the breeders' hands are not morphologically pure. They say the low proportion of the mustache mark could also be explained by the genetic makeup not being pure <a href="#k2">[2]</a>. Their recommendations are to purify the birds' genetic makeup, to set up production stations at universities and research institutes for this, and to determine the breed's characteristics at the DNA level <a href="#k2">[2]</a>.</p>
 <p>Savaş and Erdem, on the other hand, approach this study critically. According to them, concrete information on the claims in this area is lacking; the birds in the first and last photographs in the paper belong to the "Carrier" breed <a href="#k1">[1]</a>. The researcher who ran the project, for his part, said in 2015 that morphologically very different birds are raised under the name İskenderun in the region and that there is no scientific work to fix a breed or type <a href="#k8">[8]</a>. The project aimed to produce in pure form the birds whose genetics had changed through mixing with other breeds; it started with six birds and reached 25, and some were given to the İskenderun Chamber of Commerce <a href="#k11">[11]</a>. According to the researcher, in an observation made with a camera placed in a room, contrary to the rumor that they cannot feed their young because of the structure of their beak, they were seen to care for their young with ease <a href="#k8">[8]</a>.</p>
@@ -111,7 +159,7 @@
 <p>As for registration: in the Ministry of Agriculture and Forestry's native breed registration communiqué, the Bursa Oynarı, Trakya Makaracısı, Edremit Kelebek, Alabadem, Muğla Dalıcı and Hünkâri pigeons appear; the İskenderun pigeon is not in this list <a href="#k15">[15]</a>. The phrase "koruma altına alındı" [placed under protection] in the AA news report, by the report's own account, describes the production project at the university <a href="#k11">[11]</a>; no official registration record has been found.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="04">
+<section class="oda bolum acik-dosya" data-no="03">
 <h2>Open file</h2>
 <p>What the sources state definitively about this breed, and questions not yet studied.</p>
 <h3>What is known</h3>
@@ -134,7 +182,8 @@
 </section>
 
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620517753" rel="noopener"><img src="/assets/g3d/plaka-iskenderun.webp" width="640" height="800" loading="lazy" alt="Atlas plate V: a black-and-white pied pigeon in side view with black markings on the head, neck, mantle, and tail tip, white body and wings, a long downward-curved pale pink beak, red eye rings, and bare red legs."></a><div><p class="etiket">Atlas plate V</p><h2>Hang this plate on your wall</h2><p>The engraving on this page is available in our Etsy shop as a high-resolution printable file: five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620517753" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="05">
+
+<section class="oda bolum" data-no="04">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Savaş, T., Erdem, H. (2021). Türkiye güvercin yetiştiriciliğinde "ırk" sorunu üzerine [in Turkish]. <i>International Journal of Poultry-Ornamental Birds Science and Technology (IJAPOB)</i>, 2(1), 23-29. <a href="http://ijapob.com/index.php/IJAPOB/article/download/13/12" rel="noopener">ijapob.com</a></li>
@@ -156,18 +205,19 @@
 <p class="kucuk">The images are AI-generated illustrations; the written sources should be taken as the basis for the breed standard. News sources were used only as secondary sources for the project and for statements.</p>
 </section>
 
-<section class="oda bolum" data-no="06">
+<section class="oda bolum" data-no="05">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
   <li><a href="/en/breeds/sebap/">Şebap</a></li>
-  <li>Bursa Roller <span class="yakinda">Coming soon</span></li>
-  <li>Mardin Clap Tumbler <span class="yakinda">Coming soon</span></li>
+  <li><a href="/en/breeds/bursa-oynari/">Bursa Roller</a></li>
+  <li><a href="/en/breeds/mardin-takla/">Mardin Clap Tumbler</a></li>
 </ul>
-<p class="dugme-satir"><a href="/en/breeds/">Breed Atlas for all breeds</a></p>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#iskenderun" data-i3d-don>Back to the Loft</a></p>
+<p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
   
   <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/iskenderun/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>

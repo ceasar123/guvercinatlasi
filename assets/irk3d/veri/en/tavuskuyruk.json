@@ -1,0 +1,163 @@
+{
+  "slug": "tavuskuyruk",
+  "ad": "Turkish Fantail (Tavuskuyruk) pigeon",
+  "model": {
+    "web": "/guvercinlik/modeller/tavuskuyruk.glb",
+    "yakin": "/assets/irk3d/tavuskuyruk_yakin.glb"
+  },
+  "tunek": {
+    "genislik": 0.64,
+    "derinlik": 0.62,
+    "kalinlik": 0.062
+  },
+  "acilis": {
+    "yaw": 0.68,
+    "hedef": [
+      0.0,
+      0.35,
+      -0.05
+    ],
+    "mesafe": 1.85,
+    "yukseklik": 0.07
+  },
+  "duraklar": [
+    {
+      "id": "kuyruk",
+      "no": 1,
+      "ad": "Tail",
+      "secici": "[data-durak='kuyruk']",
+      "yaw": 2.48,
+      "hedef": [
+        0.0,
+        0.36,
+        -0.02
+      ],
+      "mesafe": 2.12,
+      "yukseklik": 0.08,
+      "tamKus": true
+    },
+    {
+      "id": "durus",
+      "no": 2,
+      "ad": "Carriage",
+      "secici": "[data-durak='durus']",
+      "yaw": 1.57,
+      "hedef": [
+        0.0,
+        0.33,
+        0.0
+      ],
+      "mesafe": 1.98,
+      "yukseklik": 0.07,
+      "tamKus": true
+    },
+    {
+      "id": "titreme",
+      "no": 3,
+      "ad": "Trembling",
+      "secici": "[data-durak='titreme']",
+      "yaw": 0.58,
+      "hedef": [
+        0.0,
+        0.57,
+        -0.05
+      ],
+      "mesafe": 1.66,
+      "yukseklik": 0.04,
+      "kirpilmis": true
+    },
+    {
+      "id": "beden",
+      "no": 4,
+      "ad": "Size",
+      "secici": "[data-durak='beden']",
+      "yaw": -1.18,
+      "hedef": [
+        0.0,
+        0.33,
+        0.0
+      ],
+      "mesafe": 1.98,
+      "yukseklik": 0.07,
+      "tamKus": true
+    },
+    {
+      "id": "renk",
+      "no": 5,
+      "ad": "Color",
+      "secici": "[data-durak='renk']",
+      "yaw": 0.05,
+      "hedef": [
+        0.0,
+        0.33,
+        0.0
+      ],
+      "mesafe": 1.98,
+      "yukseklik": 0.08,
+      "tamKus": true
+    },
+    {
+      "id": "disi",
+      "no": 6,
+      "ad": "Hen",
+      "secici": "[data-durak='disi']",
+      "yaw": 3.08,
+      "hedef": [
+        0.0,
+        0.34,
+        -0.02
+      ],
+      "mesafe": 2.06,
+      "yukseklik": 0.08,
+      "tamKus": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-tavuskuyruk.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "sebap",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "misiri",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "iskenderun",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "sebap",
+      "yaw": 0.76
+    },
+    {
+      "slug": "misiri",
+      "yaw": -0.82
+    },
+    {
+      "slug": "iskenderun",
+      "yaw": 0.62
+    }
+  ]
+}

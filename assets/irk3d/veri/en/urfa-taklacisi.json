@@ -1,0 +1,149 @@
+{
+  "slug": "urfa-taklacisi",
+  "ad": "Urfa Tumbler (Yapışan)",
+  "model": {
+    "web": "/guvercinlik/modeller/urfa-taklacisi.glb",
+    "yakin": null
+  },
+  "tunek": {
+    "genislik": 0.58,
+    "derinlik": 0.46,
+    "kalinlik": 0.062,
+    "zKaydir": 0.16
+  },
+  "acilis": {
+    "yaw": 0.58,
+    "hedef": [
+      0.0,
+      0.37,
+      0.02
+    ],
+    "mesafe": 2.18,
+    "yukseklik": 0.06
+  },
+  "duraklar": [
+    {
+      "id": "beden",
+      "no": 1,
+      "ad": "Size",
+      "secici": "[data-durak='beden']",
+      "yaw": 1.54,
+      "hedef": [
+        0.0,
+        0.37,
+        0.0
+      ],
+      "mesafe": 2.2,
+      "yukseklik": 0.01,
+      "tamKus": true
+    },
+    {
+      "id": "paca",
+      "no": 2,
+      "ad": "Leg feathering",
+      "secici": "[data-durak='paca']",
+      "yaw": -0.52,
+      "hedef": [
+        0.0,
+        0.09,
+        0.16
+      ],
+      "mesafe": 1.48,
+      "yukseklik": 0.14,
+      "kirpilmis": true
+    },
+    {
+      "id": "gaga",
+      "no": 3,
+      "ad": "Beak",
+      "secici": "[data-durak='gaga']",
+      "yaw": 0.85,
+      "hedef": [
+        0.0,
+        0.81,
+        0.3
+      ],
+      "mesafe": 0.74,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    },
+    {
+      "id": "telek",
+      "no": 4,
+      "ad": "Flight feathers",
+      "secici": "[data-durak='telek']",
+      "yaw": 2.12,
+      "hedef": [
+        0.0,
+        0.12,
+        -0.02
+      ],
+      "mesafe": 1.8,
+      "yukseklik": -0.04,
+      "kirpilmis": true
+    },
+    {
+      "id": "goz",
+      "no": 5,
+      "ad": "Eye",
+      "secici": "[data-durak='goz']",
+      "yaw": -1.48,
+      "hedef": [
+        0.0,
+        0.81,
+        0.29
+      ],
+      "mesafe": 0.76,
+      "yukseklik": 0.01,
+      "kirpilmis": true
+    }
+  ],
+  "ilgiliDirek": {
+    "gorsel": "/assets/irk3d/cikis-direk-urfa-taklacisi.webp",
+    "en": 720,
+    "boy": 840,
+    "kuslar": [
+      {
+        "slug": "sebap",
+        "dir": "sol",
+        "yaw": 0.76,
+        "kusX": 33.57,
+        "kusY": 26.64,
+        "etiketX": 33.59,
+        "etiketY": 41.01
+      },
+      {
+        "slug": "mardin-takla",
+        "dir": "sag",
+        "yaw": -0.82,
+        "kusX": 66.24,
+        "kusY": 46.35,
+        "etiketX": 66.22,
+        "etiketY": 60.29
+      },
+      {
+        "slug": "ankara-taklacisi",
+        "dir": "sol",
+        "yaw": 0.62,
+        "kusX": 32.7,
+        "kusY": 65.49,
+        "etiketX": 32.72,
+        "etiketY": 79.42
+      }
+    ]
+  },
+  "ilgili": [
+    {
+      "slug": "sebap",
+      "yaw": 0.76
+    },
+    {
+      "slug": "mardin-takla",
+      "yaw": -0.82
+    },
+    {
+      "slug": "ankara-taklacisi",
+      "yaw": 0.62
+    }
+  ]
+}

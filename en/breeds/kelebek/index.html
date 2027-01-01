@@ -22,31 +22,112 @@
 <link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ebgaramond-italik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bodonimoda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/irk3d/acilis-kelebek.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="alternate" hreflang="tr" href="https://guvercinatlasi.com/irklar/kelebek/">
 <link rel="alternate" hreflang="en" href="https://guvercinatlasi.com/en/breeds/kelebek/">
 <link rel="alternate" hreflang="x-default" href="https://guvercinatlasi.com/irklar/kelebek/">
 <link rel="stylesheet" href="/assets/site.css?v=30ara2">
+<link rel="stylesheet" href="/assets/irk3d/irk3d.css?v=30ara">
+<script>(function(){try{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=navigator.connection;if(c&&(c.saveData||c.effectiveType==='2g'||c.effectiveType==='slow-2g'))return;var t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')||t.getContext('experimental-webgl')))return;document.documentElement.classList.add('i3d-on');}catch(e){}})();</script>
+<script type="module" src="/assets/irk3d/irk3d.js?v=30ara"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1154b5a1437413bbabcf7afa70e0815"}'></script>
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
 <header class="ust">
   <nav class="menu" aria-label="Main menu">
-    <ul class="sol"><li class="ev"><a href="/">Home (Turkish)</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
-    <a class="logo" href="/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></picture></a>
+    <ul class="sol"><li class="ev"><a href="/en/">Home</a></li><li><a href="/en/breeds/" aria-current="page">Breed Atlas</a></li><li><a href="/en/plates/">Plates</a></li></ul>
+    <a class="logo" href="/en/"><picture><source media="(min-width:768px) and (max-width:1079px)" srcset="/assets/marka/GA_logo_kucuk_ikisatir_acik.svg" width="112" height="49"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></picture></a>
     <ul class="sag"><li><a href="https://www.youtube.com/@guvercinatlasi" rel="noopener">YouTube</a></li><li class="dil"><a href="/irklar/kelebek/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </nav>
 </header>
-<main id="icerik">
+<main id="icerik" data-irk="kelebek" data-irk-veri="/assets/irk3d/veri/en/kelebek.json">
 <section class="sahne irk-bas" aria-label="Introduction">
 <div class="sahne-ic">
-<p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Spinners</p>
-<h1>Kelebek pigeon (Edremit Kelebek)</h1>
-<span class="etiket">Breed Atlas</span>
-<figure class="irk-levha"><img src="/assets/img/portre-kelebek.webp" width="1024" height="1024" fetchpriority="high" alt="Engraving-style drawing: a white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered feet."></figure>
-<p class="giris">An Anatolian pigeon that spins around itself in flight, on an axis running from its beak to its tail. This page focuses on the Edremit Kelebek, the one among the breeds bearing the name Kelebek that was registered in the Official Gazette; other Kelebek types such as the Kemalpaşa, Kafa Kuyruk and Muradiye are covered in section 04, as far as the sources write about them.</p>
-<p class="kucuk">The images are AI-generated engraving-style illustrations; they are not photographs.</p>
+<div class="i3d-tur-izgara">
+  <div class="i3d-tur-bas">
+    <a class="i3d-don-bag i3d-yalniz" href="/en/#kelebek" data-i3d-don>← Back to the Loft</a>
+    <h1>Kelebek pigeon (Edremit Kelebek)</h1>
+    <h2 class="i3d-tur-baslik">How to recognize it</h2>
+  </div>
+
+  <div class="i3d-tur-sahne" id="i3d-sahne">
+    <div class="i3d-tuval-kap">
+      <img class="i3d-poster" src="/assets/irk3d/acilis-kelebek.webp" width="760" height="760" fetchpriority="high" alt="Kelebek pigeon (Edremit Kelebek) 3D model, on its wooden perch">
+    </div>
+    <div class="i3d-pin-kat" aria-hidden="true"></div>
+    <span class="i3d-ipucu i3d-yalniz">Drag to turn<span class="i3d-ipucu-dokun" hidden>, tap the bird</span></span>
+  </div>
+
+  <div class="i3d-durak-ust i3d-yalniz" role="navigation" aria-label="Select feature">
+    <div class="i3d-durak-sec-kap">
+      <button type="button" class="i3d-durak-sec" aria-expanded="false" aria-haspopup="listbox">
+        <span class="i3d-durak-metin" id="i3d-durak-gosterge">Size · 1 / 6</span>
+        <span class="i3d-durak-ok-alt" aria-hidden="true">▾</span>
+      </button>
+      <ul class="i3d-durak-liste" role="listbox" aria-label="Feature list" hidden></ul>
+    </div>
+  </div>
+
+  <div class="i3d-durak-eylem i3d-yalniz">
+    <button type="button" class="i3d-durak-once" aria-label="Previous feature" disabled>‹</button>
+    <button type="button" class="i3d-durak-sonra">Next: Chest and posture →</button>
+  </div>
+
+  <div class="i3d-tani-metin">
+    <p class="i3d-dayanak">The measurements in this section rest on the study that Erdem and his team made in Edremit on 83 birds (36 females, 47 males) from ten breeders <a href="#k1">[1]</a>. According to this study and the official description, the Edremit Kelebek is described with the following features:</p>
+    <ul>
+      <li data-durak="beden" class="i3d-aktif"><strong>Size:</strong> Medium-sized. Body length is about 36 cm in males and 35 cm in females. Wingspan is quite high relative to body size <a href="#k1">[1]</a>.</li>
+      <li data-durak="gogus-durus"><strong>Chest and posture:</strong> The chest is not broad, slender compared with other breeds. The posture is relatively tall and slim. The wing tips are level with the tail tip <a href="#k2">[2]</a>.</li>
+      <li data-durak="gaga"><strong>Beak:</strong> Considered long; according to the article, about 23 mm on average <a href="#k1">[1]</a>.</li>
+      <li data-durak="paca"><strong>Feathered feet (paça):</strong> All birds are feather-footed. According to the article, the feathering is wanted to cover the toes but not to grow too long; feathering that extends sideways is called "kılıç paça" (sword feathering) <a href="#k1">[1]</a>. The official description, on the other hand, writes that the feathering reaches the tips of the toes and spreads out to the sides <a href="#k2">[2]</a>.</li>
+      <li data-durak="goz"><strong>Eye:</strong> Usually black in white-feathered birds. The eye called "çakır" is very light, greenish white, with a pinkish surround. There are also birds with one black eye and the other çakır <a href="#k1">[1]</a>. According to the official description, yellow and red eyes are not wanted <a href="#k2">[2]</a>.</li>
+      <li data-durak="tepe"><strong>Crest (tepe):</strong> 46% of the measured birds were crested. The crest is not very large, covering the nape; according to the authors, crested birds have been especially popular in recent years <a href="#k1">[1]</a>.</li>
+    </ul>
+  </div>
+  <div class="i3d-canli-duyuru" aria-live="polite" aria-atomic="true"></div>
 </div>
+
+<div class="i3d-tur-sonrasi">
+  <div class="i3d-meta-satir">
+    <p class="ekmek"><a href="/en/breeds/">Breed Atlas</a> › Spinners</p>
+    <span class="etiket">Breed Atlas</span>
+  </div>
+  <p class="giris">An Anatolian pigeon that spins around itself in flight, on an axis running from its beak to its tail. This page focuses on the Edremit Kelebek, the one among the breeds bearing the name Kelebek that was registered in the Official Gazette; other Kelebek types such as the Kemalpaşa, Kafa Kuyruk and Muradiye are covered in section 04, as far as the sources write about them.</p>
+  <div class="i3d-acilis-eylem i3d-yalniz">
+    <a class="i3d-gravur-btn" href="#gravur-levha" data-i3d-gravur>View engraving</a>
+  </div>
+  <p class="i3d-model-not i3d-yalniz">AI-generated 3D model; not a photograph.</p>
+</div>
+
+<div class="i3d-duvar-bolum" id="gravur-levha">
+  <p class="i3d-duvar-baslik i3d-yalniz">Wall engraving</p>
+  <figure class="irk-levha"><img src="/assets/img/portre-kelebek.webp" width="1024" height="1024" loading="lazy" alt="Engraving-style drawing: a white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered feet."></figure>
+  <p class="kucuk">The images are AI-generated engraving-style illustrations; they are not photographs.</p>
+</div>
+</div>
+</section>
+
+<section class="oda bolum i3d-tani-devam">
+<h3>Color varieties</h3>
+<p>In most birds the body is white, and the color is either in the feathers in the middle of the tail or in the back of the neck, in the region extending from the nape to the head. In birds with a black neck, a white chest and throat are especially wanted <a href="#k1">[1]</a>. The distribution of the 83 measured birds <a href="#k1">[1]</a>:</p>
+<ul>
+  <li><strong>Siyah tel kuyruk (black wire tail):</strong> 28%</li>
+  <li><strong>Sarı boyun (yellow neck):</strong> 23%; the color is yellowish orange</li>
+  <li><strong>Siyah boyun (black neck):</strong> 20%</li>
+  <li><strong>Kırmızı boyun (red neck):</strong> 13%; the color is brownish red</li>
+  <li><strong>Şeş:</strong> 7%; large black spots on white</li>
+  <li><strong>Mor boyun (purple neck):</strong> 4% · <strong>Mor tel kuyruk (purple wire tail):</strong> 2% · <strong>Düz siyah (Arap) (solid black):</strong> around 2%</li>
+</ul>
+<p>The color called "mor" (purple) in Edremit is called blue in many other breeds <a href="#k1">[1]</a>; the official description also writes this color as Mavi Boyun (blue neck) and Mavi Tel Kuyruk (blue wire tail). Solid white or pied birds are also rarely seen <a href="#k2">[2]</a>. These proportions reflect a single sample; they are not a count of all Edremit Kelebeks.</p>
+<h3>Flight and spinning</h3>
+<p>Edremit Kelebeks are known as "solo" flyers. When flown together, they fly in a jumble like a swarm of bees, in the article's comparison <a href="#k1">[1]</a>. According to the official description, each bird released into the air chooses a direction for itself and usually finds its direction by the birds flying below it. Depending on training, a flight lasts between half an hour and two hours; the birds rise very quickly after being released <a href="#k2">[2]</a>. The article's methods section states that Edremit pigeon fanciers were interviewed about flight characteristics <a href="#k1">[1]</a>.</p>
+<p>According to the official description, the breed's main breeding purpose is the spinning movement in flight: the bird spins around itself on the axis between the beak and the tail <a href="#k1">[1]</a> <a href="#k2">[2]</a>. According to Savaş and Erdem, these birds spin mostly by diving or heading toward a pigeon they see below them <a href="#k3">[3]</a>. The official description describes two spinning styles <a href="#k2">[2]</a>:</p>
+<ul>
+  <li><strong>Spin with the head (kafa ile dönüş):</strong> Flying parallel to the ground with the beak in front, the bird first closes the head and then one wing and makes a full turn with its whole body; it beats its wings once or twice in between and spins again.</li>
+  <li><strong>Spin with the wing (kanat ile dönüş):</strong> The bird does not close its wings; throwing one wing over its head and pulling it back from the tail, it hangs in the air and spins to the side on which it threw the wing.</li>
+</ul>
+<p>Among the sources of this page, these two styles are described only in the official description. No published study measuring the number, speed or height of the spins has been found.</p>
 </section>
 
 <h2 class="ara-kart" id="kimlik-baslik">Identity card</h2>
@@ -69,6 +150,7 @@
 </section>
 
 <section class="oda bolum" data-no="01">
+<figure class="i3d-kenar-tunek i3d-yalniz" aria-hidden="true"><img src="/assets/irk3d/kenar-kelebek.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></figure>
 <h2>History: the name's explanation is a guess, the trail goes back to 1940</h2>
 <p>The first part of the name is a place. According to the official description, the breed is raised mainly in the Edremit district of Balıkesir and its surrounding area, and also in some provinces of Western Anatolia <a href="#k2">[2]</a>. The explanation of the second part rests on a guess. According to Savaş and Erdem of Çanakkale Onsekiz Mart University, it is "supposed" that Kelebek pigeons were given this name because, when flown in large numbers, their flight resembles butterflies <a href="#k3">[3]</a>. So, a guess. The same sentence appears in a 2018 article and in the official description of the breed: the wing beats resemble the wing beats of a butterfly <a href="#k1">[1]</a> <a href="#k2">[2]</a>. Neither text ties the name to this resemblance.</p>
 <p>On origin, according to Erdem, Konyalı and Savaş, there is not enough written information; a 2002 local book describing pigeon keeping in Edremit could trace the history of the breed back only to the year 1940 <a href="#k1">[1]</a>. The authors of the article think the history of the breed probably goes back quite far <a href="#k1">[1]</a>; this is an assessment, not a document.</p>
@@ -77,40 +159,6 @@
 </section>
 
 <section class="oda bolum" data-no="02">
-<h2>How to recognize it</h2>
-<p>The measurements in this section rest on the study that Erdem and his team made in Edremit on 83 birds (36 females, 47 males) from ten breeders <a href="#k1">[1]</a>. According to this study and the official description, the Edremit Kelebek is described with the following features:</p>
-<ul>
-  <li><strong>Size:</strong> Medium-sized. Body length is about 36 cm in males and 35 cm in females. Wingspan is quite high relative to body size <a href="#k1">[1]</a>.</li>
-  <li><strong>Chest and posture:</strong> The chest is not broad, slender compared with other breeds. The posture is relatively tall and slim. The wing tips are level with the tail tip <a href="#k2">[2]</a>.</li>
-  <li><strong>Beak:</strong> Considered long; according to the article, about 23 mm on average <a href="#k1">[1]</a>.</li>
-  <li><strong>Feathered feet (paça):</strong> All birds are feather-footed. According to the article, the feathering is wanted to cover the toes but not to grow too long; feathering that extends sideways is called "kılıç paça" (sword feathering) <a href="#k1">[1]</a>. The official description, on the other hand, writes that the feathering reaches the tips of the toes and spreads out to the sides <a href="#k2">[2]</a>.</li>
-  <li><strong>Eye:</strong> Usually black in white-feathered birds. The eye called "çakır" is very light, greenish white, with a pinkish surround. There are also birds with one black eye and the other çakır <a href="#k1">[1]</a>. According to the official description, yellow and red eyes are not wanted <a href="#k2">[2]</a>.</li>
-  <li><strong>Crest (tepe):</strong> 46% of the measured birds were crested. The crest is not very large, covering the nape; according to the authors, crested birds have been especially popular in recent years <a href="#k1">[1]</a>.</li>
-</ul>
-
-<h3>Color varieties</h3>
-<p>In most birds the body is white, and the color is either in the feathers in the middle of the tail or in the back of the neck, in the region extending from the nape to the head. In birds with a black neck, a white chest and throat are especially wanted <a href="#k1">[1]</a>. The distribution of the 83 measured birds <a href="#k1">[1]</a>:</p>
-<ul>
-  <li><strong>Siyah tel kuyruk (black wire tail):</strong> 28%</li>
-  <li><strong>Sarı boyun (yellow neck):</strong> 23%; the color is yellowish orange</li>
-  <li><strong>Siyah boyun (black neck):</strong> 20%</li>
-  <li><strong>Kırmızı boyun (red neck):</strong> 13%; the color is brownish red</li>
-  <li><strong>Şeş:</strong> 7%; large black spots on white</li>
-  <li><strong>Mor boyun (purple neck):</strong> 4% · <strong>Mor tel kuyruk (purple wire tail):</strong> 2% · <strong>Düz siyah (Arap) (solid black):</strong> around 2%</li>
-</ul>
-<p>The color called "mor" (purple) in Edremit is called blue in many other breeds <a href="#k1">[1]</a>; the official description also writes this color as Mavi Boyun (blue neck) and Mavi Tel Kuyruk (blue wire tail). Solid white or pied birds are also rarely seen <a href="#k2">[2]</a>. These proportions reflect a single sample; they are not a count of all Edremit Kelebeks.</p>
-
-<h3>Flight and spinning</h3>
-<p>Edremit Kelebeks are known as "solo" flyers. When flown together, they fly in a jumble like a swarm of bees, in the article's comparison <a href="#k1">[1]</a>. According to the official description, each bird released into the air chooses a direction for itself and usually finds its direction by the birds flying below it. Depending on training, a flight lasts between half an hour and two hours; the birds rise very quickly after being released <a href="#k2">[2]</a>. The article's methods section states that Edremit pigeon fanciers were interviewed about flight characteristics <a href="#k1">[1]</a>.</p>
-<p>According to the official description, the breed's main breeding purpose is the spinning movement in flight: the bird spins around itself on the axis between the beak and the tail <a href="#k1">[1]</a> <a href="#k2">[2]</a>. According to Savaş and Erdem, these birds spin mostly by diving or heading toward a pigeon they see below them <a href="#k3">[3]</a>. The official description describes two spinning styles <a href="#k2">[2]</a>:</p>
-<ul>
-  <li><strong>Spin with the head (kafa ile dönüş):</strong> Flying parallel to the ground with the beak in front, the bird first closes the head and then one wing and makes a full turn with its whole body; it beats its wings once or twice in between and spins again.</li>
-  <li><strong>Spin with the wing (kanat ile dönüş):</strong> The bird does not close its wings; throwing one wing over its head and pulling it back from the tail, it hangs in the air and spins to the side on which it threw the wing.</li>
-</ul>
-<p>Among the sources of this page, these two styles are described only in the official description. No published study measuring the number, speed or height of the spins has been found.</p>
-</section>
-
-<section class="oda bolum" data-no="03">
 <h2>Where do the numbers in the official description come from?</h2>
 <p>Annex 49 has a table of numbers: average weight of 336.9 g in males and 304.2 g in females; body length of 36.0 and 35.1 cm; beak of 23.6 and 23.5 mm; wingspan of 66.4 and 64.8 cm <a href="#k2">[2]</a>. The description does not say where these numbers come from.</p>
 <p>In their 2018 article, Erdem and his team gave the results in four groups: crested and crestless, female and male <a href="#k1">[1]</a>. We combined these four groups according to the number of birds in each group. The resulting averages, together with the smallest and largest values, are the same as the table in Annex 49: 33 of the 36 values match exactly, and in the remaining three the difference is only 0.1. When a plain average is taken without accounting for the number of birds, the weights do not match. This calculation is ours; it is written neither in the article nor in the official description. So the measurements in the official description most likely come from the measurements of these 83 birds. </p>
@@ -123,7 +171,7 @@
 <p>Note: Most of the numbers on this page for the Edremit Kelebek come from a single measurement study and from the official description that most likely rests on it. All the measured birds are from Edremit; 16 birds were measured from one breeder and 2 from another <a href="#k1">[1]</a>. For this reason we do not generalize these numbers to all Kelebeks.</p>
 </section>
 
-<section class="oda bolum" data-no="04">
+<section class="oda bolum" data-no="03">
 <h2>One name, several Kelebeks</h2>
 <p>In the sources, the name Kelebek does not stay only in Edremit. According to Savaş and Erdem, because the Kelebek breed is raised "locally" over a quite wide geography, differences in color and type have emerged mostly by city <a href="#k3">[3]</a>. The same authors write that, even though there is not enough research, the Kelebeks have many varieties, some of which can probably be classified as breeds <a href="#k3">[3]</a>. Erdem and colleagues also write that Kelebek pigeons are raised in various regions of Türkiye and show morphological differences according to the regions where they are raised <a href="#k5">[5]</a>. In the five sources of this page, the following Kelebek names appear besides Edremit: Kemalpaşa, Kafa Kuyruk, Muradiye and, with only its name listed, Spotted Kelebek. Below, for each of them, only what is written in the source is given; details that are not in the sources are collected in section 05, the Open file.</p>
 
@@ -162,7 +210,7 @@
 <p class="kucuk">The measurements and percentages in this section are from the 2024 article for the Muradiye; the Edremit numbers are not applied to the other types.</p>
 </section>
 
-<section class="oda bolum acik-dosya" data-no="05">
+<section class="oda bolum acik-dosya" data-no="04">
 <h2>Open file</h2>
 <p>What the sources state definitively about this breed, and questions not yet studied.</p>
 <h3>What is known</h3>
@@ -184,7 +232,7 @@
 <p class="kucuk">If you have a federation or association standard, a measurement, an old photograph or a published study about this breed, <a href="/iletisim/">write to us</a>; we add to the page the information whose source we can verify.</p>
 </section>
 
-<section class="bolum sinema" data-no="06">
+<section class="bolum sinema" data-no="05">
 <h2>Documentary</h2>
 <p>Our Breed File documentary on the Kelebek (in Turkish, with Turkish subtitles):</p>
 <div class="video">
@@ -194,8 +242,10 @@
 <ul class="kisa-videolar"><li><a href="https://www.youtube.com/shorts/tfQXYwcMPVE" rel="noopener" lang="tr">Edremit Kelebeği: Uçarken Kendi Ekseninde Tam Tur Atar</a></li></ul>
 <p class="kucuk">The video loads from youtube-nocookie.com; YouTube cookies may come into play when it is played. Details are on the <a href="/gizlilik/">Privacy</a> page.</p>
 </section>
+
 <aside class="oda etsy-kutu" aria-label="Atlas plate"><a class="etsy-levha" href="https://atlasofpigeons.etsy.com/listing/4620303288" rel="noopener"><img src="/assets/g3d/plaka-kelebek.webp" width="640" height="800" loading="lazy" alt="Atlas plate VI: a white pigeon in side view with a black tail tip, dark eye, pale pink beak, plain smooth head, and white feathered feet."></a><div><p class="etiket">Atlas plate VI</p><h2>Hang this plate on your wall</h2><p>The engraving on this page is available in our Etsy shop as a high-resolution printable file: five frame ratios, 300 dpi, instant download.</p><p class="dugme-satir"><a class="dugme" href="https://atlasofpigeons.etsy.com/listing/4620303288" rel="noopener">See the plate on Etsy</a></p></div></aside>
-<section class="oda bolum" data-no="07">
+
+<section class="oda bolum" data-no="06">
 <h2>Sources</h2>
 <ol class="kaynaklar">
   <li id="k1">Erdem, H., Konyalı, C., Savaş, T. (2018). Edremit Kelebek güvercinlerinin morfolojik karakterizasyonu [in Turkish]. <i>ÇOMÜ Ziraat Fakültesi Dergisi</i>, 6(2), 93-100. <a href="https://dergipark.org.tr/tr/pub/comuagri/article/412131" rel="noopener">dergipark.org.tr</a></li>
@@ -207,18 +257,19 @@
 <p class="kucuk">The images are AI-generated illustrations; the written sources should be taken as the basis for the breed standard.</p>
 </section>
 
-<section class="oda bolum" data-no="08">
+<section class="oda bolum" data-no="07">
 <h2>Related breeds</h2>
 <ul class="ilgili-3">
-  <li>Mardin Clap Tumbler <span class="yakinda">Coming soon</span></li>
-  <li>Adana Dewlap <span class="yakinda">Coming soon</span></li>
-  <li>Bursa Roller <span class="yakinda">Coming soon</span></li>
+  <li><a href="/en/breeds/mardin-takla/">Mardin Clap Tumbler</a></li>
+  <li><a href="/en/breeds/adana-dalicisi/">Adana Dewlap</a></li>
+  <li><a href="/en/breeds/bursa-oynari/">Bursa Roller</a></li>
 </ul>
-<p class="dugme-satir"><a href="/en/breeds/">Breed Atlas for all breeds</a></p>
+<p class="dugme-satir i3d-cikis-eylem i3d-yalniz"><a class="dugme kanal" href="/en/#kelebek" data-i3d-don>Back to the Loft</a></p>
+<p class="dugme-satir"><a href="/en/breeds/">All breeds in the Breed Atlas</a></p>
 </section>
 </main>
 <footer class="alt">
-  <a class="logo" href="/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Güvercin Atlası" width="192" height="31"></a>
+  <a class="logo" href="/en/"><img src="/assets/marka/GA_logo_kucuk_teksatir_acik.svg" alt="Atlas of Pigeons" width="192" height="31"></a>
   
   <p>© 2026 Güvercin Atlası · <span class="baglar"><a href="/gizlilik/">Privacy (Turkish)</a> · <a href="/iletisim/">Contact</a> · <a href="/irklar/kelebek/" hreflang="tr" lang="tr">Türkçe</a></span></p>
 </footer>
